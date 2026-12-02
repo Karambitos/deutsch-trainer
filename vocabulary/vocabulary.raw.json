@@ -1,0 +1,2500 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "Scanned Documents.pdf",
+  "pageCount": 9,
+  "extraction": {
+    "method": "No text layer in the PDF (scanned images). Transcribed visually from page renders; cross-checked against macOS Vision OCR.",
+    "normalization": "none: values are verbatim, including footnote asterisks"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "contentType": "verb-table",
+      "orientation": "portrait",
+      "columns": [
+        "Infinitiv (Präsens)",
+        "Präteritum",
+        "Perfekt",
+        "Sprachniveau",
+        "Meine Sprache"
+      ],
+      "headings": [
+        "GRAMMATIK A1-C2",
+        "starke und unregelmäßige Verben",
+        "starke und unregelmäßige Verben",
+        "nach Sprachniveau A1-C2"
+      ],
+      "remarks": [
+        "Handwritten scribble in the top margin, no text content."
+      ],
+      "printedPageLabel": null,
+      "rows": [
+        {
+          "rawId": "raw-p1-r01",
+          "row": 1,
+          "infinitivPraesens": "beginnen (beginnt)",
+          "praeteritum": "begann",
+          "perfekt": "hat begonnen",
+          "sprachniveau": "A1",
+          "meineSprache": "починатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r02",
+          "row": 2,
+          "infinitivPraesens": "bleiben (bleibt)",
+          "praeteritum": "blieb",
+          "perfekt": "ist geblieben",
+          "sprachniveau": "A1",
+          "meineSprache": "залишатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r03",
+          "row": 3,
+          "infinitivPraesens": "bringen (bringt)",
+          "praeteritum": "brachte",
+          "perfekt": "hat gebracht",
+          "sprachniveau": "A1",
+          "meineSprache": "приносити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r04",
+          "row": 4,
+          "infinitivPraesens": "denken (denkt)",
+          "praeteritum": "dachte",
+          "perfekt": "hat gedacht",
+          "sprachniveau": "A1",
+          "meineSprache": "думати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r05",
+          "row": 5,
+          "infinitivPraesens": "essen (isst)",
+          "praeteritum": "aß",
+          "perfekt": "hat gegessen",
+          "sprachniveau": "A1",
+          "meineSprache": "їсти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r06",
+          "row": 6,
+          "infinitivPraesens": "fahren (fährt)",
+          "praeteritum": "fuhr",
+          "perfekt": "hat/ist gefahren",
+          "sprachniveau": "A1",
+          "meineSprache": "їхати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r07",
+          "row": 7,
+          "infinitivPraesens": "fangen (fängt)",
+          "praeteritum": "fing",
+          "perfekt": "hat gefangen",
+          "sprachniveau": "A1",
+          "meineSprache": "ловити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r08",
+          "row": 8,
+          "infinitivPraesens": "finden (findet)",
+          "praeteritum": "fand",
+          "perfekt": "hat gefunden",
+          "sprachniveau": "A1",
+          "meineSprache": "знаходити, вважати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r09",
+          "row": 9,
+          "infinitivPraesens": "fliegen (fliegt)",
+          "praeteritum": "flog",
+          "perfekt": "hat/ist geflogen",
+          "sprachniveau": "A1",
+          "meineSprache": "літати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r10",
+          "row": 10,
+          "infinitivPraesens": "geben (gibt)",
+          "praeteritum": "gab",
+          "perfekt": "hat gegeben",
+          "sprachniveau": "A1",
+          "meineSprache": "давати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r11",
+          "row": 11,
+          "infinitivPraesens": "gehen (geht)",
+          "praeteritum": "ging",
+          "perfekt": "ist gegangen",
+          "sprachniveau": "A1",
+          "meineSprache": "іти, ходити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r12",
+          "row": 12,
+          "infinitivPraesens": "haben (hat)",
+          "praeteritum": "hatte",
+          "perfekt": "hat gehabt",
+          "sprachniveau": "A1",
+          "meineSprache": "мати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r13",
+          "row": 13,
+          "infinitivPraesens": "heißen (heißt)",
+          "praeteritum": "hieß",
+          "perfekt": "hat geheißen",
+          "sprachniveau": "A1",
+          "meineSprache": "називатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r14",
+          "row": 14,
+          "infinitivPraesens": "helfen (hilft)",
+          "praeteritum": "half",
+          "perfekt": "hat geholfen",
+          "sprachniveau": "A1",
+          "meineSprache": "допомагати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r15",
+          "row": 15,
+          "infinitivPraesens": "kennen (kennt)",
+          "praeteritum": "kannte",
+          "perfekt": "hat gekannt",
+          "sprachniveau": "A1",
+          "meineSprache": "знати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r16",
+          "row": 16,
+          "infinitivPraesens": "kommen (kommt)",
+          "praeteritum": "kam",
+          "perfekt": "ist gekommen",
+          "sprachniveau": "A1",
+          "meineSprache": "приходити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r17",
+          "row": 17,
+          "infinitivPraesens": "können (kann)",
+          "praeteritum": "konnte",
+          "perfekt": "hat gekonnt",
+          "sprachniveau": "A1",
+          "meineSprache": "могти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r18",
+          "row": 18,
+          "infinitivPraesens": "lesen (liest)",
+          "praeteritum": "las",
+          "perfekt": "hat gelesen",
+          "sprachniveau": "A1",
+          "meineSprache": "читати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r19",
+          "row": 19,
+          "infinitivPraesens": "mögen (mag)",
+          "praeteritum": "mochte",
+          "perfekt": "hat gemocht",
+          "sprachniveau": "A1",
+          "meineSprache": "любити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r20",
+          "row": 20,
+          "infinitivPraesens": "müssen (muss)",
+          "praeteritum": "musste",
+          "perfekt": "hat gemusst",
+          "sprachniveau": "A1",
+          "meineSprache": "мусити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r21",
+          "row": 21,
+          "infinitivPraesens": "nehmen (nimmt)",
+          "praeteritum": "nahm",
+          "perfekt": "hat genommen",
+          "sprachniveau": "A1",
+          "meineSprache": "брати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r22",
+          "row": 22,
+          "infinitivPraesens": "rufen (ruft)",
+          "praeteritum": "rief",
+          "perfekt": "hat gerufen",
+          "sprachniveau": "A1",
+          "meineSprache": "кликати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r23",
+          "row": 23,
+          "infinitivPraesens": "schlafen (schläft)",
+          "praeteritum": "schlief",
+          "perfekt": "hat geschlafen",
+          "sprachniveau": "A1",
+          "meineSprache": "спати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r24",
+          "row": 24,
+          "infinitivPraesens": "schreiben (schreibt)",
+          "praeteritum": "schrieb",
+          "perfekt": "hat geschrieben",
+          "sprachniveau": "A1",
+          "meineSprache": "писати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p1-r25",
+          "row": 25,
+          "infinitivPraesens": "schwimmen (schwimmt)",
+          "praeteritum": "schwamm",
+          "perfekt": "hat/ist geschwommen",
+          "sprachniveau": "A1",
+          "meineSprache": "плавати",
+          "footnoteMarkedColumns": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "contentType": "verb-table",
+      "orientation": "portrait",
+      "columns": [
+        "Infinitiv (Präsens)",
+        "Präteritum",
+        "Perfekt",
+        "Sprachniveau",
+        "Meine Sprache"
+      ],
+      "headings": [],
+      "remarks": [],
+      "printedPageLabel": "2/7",
+      "rows": [
+        {
+          "rawId": "raw-p2-r01",
+          "row": 1,
+          "infinitivPraesens": "sehen (sieht)",
+          "praeteritum": "sah",
+          "perfekt": "hat gesehen",
+          "sprachniveau": "A1",
+          "meineSprache": "бачити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r02",
+          "row": 2,
+          "infinitivPraesens": "sein (ist)",
+          "praeteritum": "war",
+          "perfekt": "ist gewesen",
+          "sprachniveau": "A1",
+          "meineSprache": "бути",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r03",
+          "row": 3,
+          "infinitivPraesens": "singen (singt)",
+          "praeteritum": "sang",
+          "perfekt": "hat gesungen",
+          "sprachniveau": "A1",
+          "meineSprache": "співати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r04",
+          "row": 4,
+          "infinitivPraesens": "sprechen (spricht)",
+          "praeteritum": "sprach",
+          "perfekt": "hat gesprochen",
+          "sprachniveau": "A1",
+          "meineSprache": "говорити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r05",
+          "row": 5,
+          "infinitivPraesens": "stehen (steht)",
+          "praeteritum": "stand",
+          "perfekt": "hat gestanden",
+          "sprachniveau": "A1",
+          "meineSprache": "стояти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r06",
+          "row": 6,
+          "infinitivPraesens": "treffen (trifft)",
+          "praeteritum": "traf",
+          "perfekt": "hat getroffen",
+          "sprachniveau": "A1",
+          "meineSprache": "зустрічати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r07",
+          "row": 7,
+          "infinitivPraesens": "trinken (trinkt)",
+          "praeteritum": "trank",
+          "perfekt": "hat getrunken",
+          "sprachniveau": "A1",
+          "meineSprache": "пити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r08",
+          "row": 8,
+          "infinitivPraesens": "tun (tut)",
+          "praeteritum": "tat",
+          "perfekt": "hat getan",
+          "sprachniveau": "A1",
+          "meineSprache": "робити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r09",
+          "row": 9,
+          "infinitivPraesens": "wissen (weiß)",
+          "praeteritum": "wusste",
+          "perfekt": "hat gewusst",
+          "sprachniveau": "A1",
+          "meineSprache": "знати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r10",
+          "row": 10,
+          "infinitivPraesens": "wollen (will)",
+          "praeteritum": "wollte",
+          "perfekt": "hat gewollt",
+          "sprachniveau": "A1",
+          "meineSprache": "хотіти (мати наміри)",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r11",
+          "row": 11,
+          "infinitivPraesens": "backen (backt)",
+          "praeteritum": "buk*",
+          "perfekt": "hat gebacken*",
+          "sprachniveau": "A2",
+          "meineSprache": "пекти",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p2-r12",
+          "row": 12,
+          "infinitivPraesens": "biegen (biegt)",
+          "praeteritum": "bog",
+          "perfekt": "hat/ist gebogen",
+          "sprachniveau": "A2",
+          "meineSprache": "гнути",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r13",
+          "row": 13,
+          "infinitivPraesens": "bieten (bietet)",
+          "praeteritum": "bot",
+          "perfekt": "hat geboten",
+          "sprachniveau": "A2",
+          "meineSprache": "пропонувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r14",
+          "row": 14,
+          "infinitivPraesens": "bitten (bittet)",
+          "praeteritum": "bat",
+          "perfekt": "hat gebeten",
+          "sprachniveau": "A2",
+          "meineSprache": "просити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r15",
+          "row": 15,
+          "infinitivPraesens": "braten (brät)",
+          "praeteritum": "briet",
+          "perfekt": "hat gebraten",
+          "sprachniveau": "A2",
+          "meineSprache": "смажити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r16",
+          "row": 16,
+          "infinitivPraesens": "fallen (fällt)",
+          "praeteritum": "fiel",
+          "perfekt": "ist gefallen",
+          "sprachniveau": "A2",
+          "meineSprache": "падати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r17",
+          "row": 17,
+          "infinitivPraesens": "gefallen (gefällt)",
+          "praeteritum": "gefiel",
+          "perfekt": "hat gefallen",
+          "sprachniveau": "A2",
+          "meineSprache": "подобатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r18",
+          "row": 18,
+          "infinitivPraesens": "gewinnen (gewinnt)",
+          "praeteritum": "gewann",
+          "perfekt": "hat gewonnen",
+          "sprachniveau": "A2",
+          "meineSprache": "вигравати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r19",
+          "row": 19,
+          "infinitivPraesens": "laden (lädt)",
+          "praeteritum": "lud",
+          "perfekt": "hat geladen",
+          "sprachniveau": "A2",
+          "meineSprache": "вантажити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r20",
+          "row": 20,
+          "infinitivPraesens": "laufen (läuft)",
+          "praeteritum": "lief",
+          "perfekt": "ist gelaufen",
+          "sprachniveau": "A2",
+          "meineSprache": "бігти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r21",
+          "row": 21,
+          "infinitivPraesens": "liegen (liegt)",
+          "praeteritum": "lag",
+          "perfekt": "hat gelegen",
+          "sprachniveau": "A2",
+          "meineSprache": "лежати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r22",
+          "row": 22,
+          "infinitivPraesens": "nennen (nennt)",
+          "praeteritum": "nannte",
+          "perfekt": "hat genannt",
+          "sprachniveau": "A2",
+          "meineSprache": "називати(ся)",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r23",
+          "row": 23,
+          "infinitivPraesens": "rennen (rennt)",
+          "praeteritum": "rannte",
+          "perfekt": "ist gerannt",
+          "sprachniveau": "A2",
+          "meineSprache": "мчати(ся)",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r24",
+          "row": 24,
+          "infinitivPraesens": "riechen (riecht)",
+          "praeteritum": "roch",
+          "perfekt": "hat gerochen",
+          "sprachniveau": "A2",
+          "meineSprache": "нюхати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r25",
+          "row": 25,
+          "infinitivPraesens": "schließen (schließt)",
+          "praeteritum": "schloss",
+          "perfekt": "hat geschlossen",
+          "sprachniveau": "A2",
+          "meineSprache": "закривати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r26",
+          "row": 26,
+          "infinitivPraesens": "sitzen (sitzt)",
+          "praeteritum": "saß",
+          "perfekt": "hat gesessen",
+          "sprachniveau": "A2",
+          "meineSprache": "сидіти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r27",
+          "row": 27,
+          "infinitivPraesens": "steigen (steigt)",
+          "praeteritum": "stieg",
+          "perfekt": "ist gestiegen",
+          "sprachniveau": "A2",
+          "meineSprache": "підніматися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r28",
+          "row": 28,
+          "infinitivPraesens": "sterben (stirbt)",
+          "praeteritum": "starb",
+          "perfekt": "ist gestorben",
+          "sprachniveau": "A2",
+          "meineSprache": "помирати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r29",
+          "row": 29,
+          "infinitivPraesens": "treiben (treibt)",
+          "praeteritum": "trieb",
+          "perfekt": "hat/ist getrieben",
+          "sprachniveau": "A2",
+          "meineSprache": "гнати; займатися (спортом)",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r30",
+          "row": 30,
+          "infinitivPraesens": "vergessen (vergisst)",
+          "praeteritum": "vergaß",
+          "perfekt": "hat vergessen",
+          "sprachniveau": "A2",
+          "meineSprache": "забувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r31",
+          "row": 31,
+          "infinitivPraesens": "verlieren (verliert)",
+          "praeteritum": "verlor",
+          "perfekt": "hat verloren",
+          "sprachniveau": "A2",
+          "meineSprache": "втрачати; губити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p2-r32",
+          "row": 32,
+          "infinitivPraesens": "wachsen (wächst)",
+          "praeteritum": "wuchs",
+          "perfekt": "ist gewachsen",
+          "sprachniveau": "A2",
+          "meineSprache": "рости",
+          "footnoteMarkedColumns": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "contentType": "verb-table",
+      "orientation": "portrait",
+      "columns": [
+        "Infinitiv (Präsens)",
+        "Präteritum",
+        "Perfekt",
+        "Sprachniveau",
+        "Meine Sprache"
+      ],
+      "headings": [],
+      "remarks": [],
+      "printedPageLabel": "3/7",
+      "rows": [
+        {
+          "rawId": "raw-p3-r01",
+          "row": 1,
+          "infinitivPraesens": "waschen (wäscht)",
+          "praeteritum": "wusch",
+          "perfekt": "hat gewaschen",
+          "sprachniveau": "A2",
+          "meineSprache": "мити; прати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r02",
+          "row": 2,
+          "infinitivPraesens": "werden (wird)",
+          "praeteritum": "wurde",
+          "perfekt": "ist geworden",
+          "sprachniveau": "A2",
+          "meineSprache": "ставати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r03",
+          "row": 3,
+          "infinitivPraesens": "werfen (wirft)",
+          "praeteritum": "warf",
+          "perfekt": "hat geworfen",
+          "sprachniveau": "A2",
+          "meineSprache": "кидати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r04",
+          "row": 4,
+          "infinitivPraesens": "ziehen (zieht)",
+          "praeteritum": "zog",
+          "perfekt": "hat/ist gezogen",
+          "sprachniveau": "A2",
+          "meineSprache": "тягти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r05",
+          "row": 5,
+          "infinitivPraesens": "befehlen (befiehlt)",
+          "praeteritum": "befahl",
+          "perfekt": "hat befohlen",
+          "sprachniveau": "B1",
+          "meineSprache": "наказувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r06",
+          "row": 6,
+          "infinitivPraesens": "beißen (beißt)",
+          "praeteritum": "biss",
+          "perfekt": "hat gebissen",
+          "sprachniveau": "B1",
+          "meineSprache": "кусати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r07",
+          "row": 7,
+          "infinitivPraesens": "binden (bindet)",
+          "praeteritum": "band",
+          "perfekt": "hat gebunden",
+          "sprachniveau": "B1",
+          "meineSprache": "в'язати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r08",
+          "row": 8,
+          "infinitivPraesens": "brechen (bricht)",
+          "praeteritum": "brach",
+          "perfekt": "hat/ist gebrochen",
+          "sprachniveau": "B1",
+          "meineSprache": "розбивати; ламати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r09",
+          "row": 9,
+          "infinitivPraesens": "brennen (brennt)",
+          "praeteritum": "brannte",
+          "perfekt": "hat gebrannt",
+          "sprachniveau": "B1",
+          "meineSprache": "горіти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r10",
+          "row": 10,
+          "infinitivPraesens": "empfehlen (empfiehlt)",
+          "praeteritum": "empfahl",
+          "perfekt": "hat empfohlen",
+          "sprachniveau": "B1",
+          "meineSprache": "рекомендувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r11",
+          "row": 11,
+          "infinitivPraesens": "erschrecken (erschrickt*)",
+          "praeteritum": "erschrak*",
+          "perfekt": "ist erschrocken*",
+          "sprachniveau": "B1",
+          "meineSprache": "жахатися",
+          "footnoteMarkedColumns": [
+            "infinitivPraesens",
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p3-r12",
+          "row": 12,
+          "infinitivPraesens": "fliehen (flieht)",
+          "praeteritum": "floh",
+          "perfekt": "ist geflohen",
+          "sprachniveau": "B1",
+          "meineSprache": "тікати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r13",
+          "row": 13,
+          "infinitivPraesens": "fließen (fließt)",
+          "praeteritum": "floss",
+          "perfekt": "ist geflossen",
+          "sprachniveau": "B1",
+          "meineSprache": "текти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r14",
+          "row": 14,
+          "infinitivPraesens": "fressen (frisst)",
+          "praeteritum": "fraß",
+          "perfekt": "hat gefressen",
+          "sprachniveau": "B1",
+          "meineSprache": "їсти (про тварин)",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r15",
+          "row": 15,
+          "infinitivPraesens": "frieren (friert)",
+          "praeteritum": "fror",
+          "perfekt": "hat/ist gefroren",
+          "sprachniveau": "B1",
+          "meineSprache": "мерзнути",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r16",
+          "row": 16,
+          "infinitivPraesens": "gelingen (gelingt)",
+          "praeteritum": "gelang",
+          "perfekt": "ist gelungen",
+          "sprachniveau": "B1",
+          "meineSprache": "вдаватися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r17",
+          "row": 17,
+          "infinitivPraesens": "gelten (gilt)",
+          "praeteritum": "galt",
+          "perfekt": "hat gegolten",
+          "sprachniveau": "B1",
+          "meineSprache": "вважатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r18",
+          "row": 18,
+          "infinitivPraesens": "genießen (genießt)",
+          "praeteritum": "genoss",
+          "perfekt": "hat genossen",
+          "sprachniveau": "B1",
+          "meineSprache": "насолоджуватися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r19",
+          "row": 19,
+          "infinitivPraesens": "geschehen (geschieht)",
+          "praeteritum": "geschah",
+          "perfekt": "ist geschehen",
+          "sprachniveau": "B1",
+          "meineSprache": "траплятися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r20",
+          "row": 20,
+          "infinitivPraesens": "gießen (gießt)",
+          "praeteritum": "goss",
+          "perfekt": "hat gegossen",
+          "sprachniveau": "B1",
+          "meineSprache": "лити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r21",
+          "row": 21,
+          "infinitivPraesens": "gleichen (gleicht)",
+          "praeteritum": "glich",
+          "perfekt": "hat geglichen",
+          "sprachniveau": "B1",
+          "meineSprache": "бути схожим",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r22",
+          "row": 22,
+          "infinitivPraesens": "graben (gräbt)",
+          "praeteritum": "grub",
+          "perfekt": "hat gegraben",
+          "sprachniveau": "B1",
+          "meineSprache": "копати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r23",
+          "row": 23,
+          "infinitivPraesens": "greifen (greift)",
+          "praeteritum": "griff",
+          "perfekt": "hat gegriffen",
+          "sprachniveau": "B1",
+          "meineSprache": "хапати; схопити; вдаватися (до чогось)",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r24",
+          "row": 24,
+          "infinitivPraesens": "halten (hält)",
+          "praeteritum": "hielt",
+          "perfekt": "hat gehalten",
+          "sprachniveau": "B1",
+          "meineSprache": "тримати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r25",
+          "row": 25,
+          "infinitivPraesens": "hängen (hängt)",
+          "praeteritum": "hing*",
+          "perfekt": "hat gehangen*",
+          "sprachniveau": "B1",
+          "meineSprache": "висіти",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p3-r26",
+          "row": 26,
+          "infinitivPraesens": "heben (hebt)",
+          "praeteritum": "hob",
+          "perfekt": "hat gehoben",
+          "sprachniveau": "B1",
+          "meineSprache": "піднімати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r27",
+          "row": 27,
+          "infinitivPraesens": "klingen (klingt)",
+          "praeteritum": "klang",
+          "perfekt": "hat geklungen",
+          "sprachniveau": "B1",
+          "meineSprache": "звучати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r28",
+          "row": 28,
+          "infinitivPraesens": "lassen (lässt)",
+          "praeteritum": "ließ",
+          "perfekt": "hat gelassen",
+          "sprachniveau": "B1",
+          "meineSprache": "залишати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r29",
+          "row": 29,
+          "infinitivPraesens": "leiden (leidet)",
+          "praeteritum": "litt",
+          "perfekt": "hat gelitten",
+          "sprachniveau": "B1",
+          "meineSprache": "страждати; хворіти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r30",
+          "row": 30,
+          "infinitivPraesens": "leihen (leiht)",
+          "praeteritum": "lieh",
+          "perfekt": "hat geliehen",
+          "sprachniveau": "B1",
+          "meineSprache": "позичати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r31",
+          "row": 31,
+          "infinitivPraesens": "lügen (lügt)",
+          "praeteritum": "log",
+          "perfekt": "hat gelogen",
+          "sprachniveau": "B1",
+          "meineSprache": "брехати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r32",
+          "row": 32,
+          "infinitivPraesens": "meiden (meidet)",
+          "praeteritum": "mied",
+          "perfekt": "hat gemieden",
+          "sprachniveau": "B1",
+          "meineSprache": "уникати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p3-r33",
+          "row": 33,
+          "infinitivPraesens": "messen (misst)",
+          "praeteritum": "maß",
+          "perfekt": "hat gemessen",
+          "sprachniveau": "B1",
+          "meineSprache": "міряти",
+          "footnoteMarkedColumns": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "contentType": "verb-table",
+      "orientation": "portrait",
+      "columns": [
+        "Infinitiv (Präsens)",
+        "Präteritum",
+        "Perfekt",
+        "Sprachniveau",
+        "Meine Sprache"
+      ],
+      "headings": [],
+      "remarks": [],
+      "printedPageLabel": "4/7",
+      "rows": [
+        {
+          "rawId": "raw-p4-r01",
+          "row": 1,
+          "infinitivPraesens": "raten (rät)",
+          "praeteritum": "riet",
+          "perfekt": "hat geraten",
+          "sprachniveau": "B1",
+          "meineSprache": "радити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r02",
+          "row": 2,
+          "infinitivPraesens": "reiben (reibt)",
+          "praeteritum": "rieb",
+          "perfekt": "hat gerieben",
+          "sprachniveau": "B1",
+          "meineSprache": "терти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r03",
+          "row": 3,
+          "infinitivPraesens": "reiten (reitet)",
+          "praeteritum": "ritt",
+          "perfekt": "hat/ist geritten",
+          "sprachniveau": "B1",
+          "meineSprache": "їздити верхи",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r04",
+          "row": 4,
+          "infinitivPraesens": "schaffen (schafft)",
+          "praeteritum": "schuf*",
+          "perfekt": "hat geschaffen*",
+          "sprachniveau": "B1",
+          "meineSprache": "створювати",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p4-r05",
+          "row": 5,
+          "infinitivPraesens": "scheiden (scheidet)",
+          "praeteritum": "schied",
+          "perfekt": "hat/ist geschieden",
+          "sprachniveau": "B1",
+          "meineSprache": "розділяти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r06",
+          "row": 6,
+          "infinitivPraesens": "scheinen (scheint)",
+          "praeteritum": "schien",
+          "perfekt": "hat geschienen",
+          "sprachniveau": "B1",
+          "meineSprache": "світити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r07",
+          "row": 7,
+          "infinitivPraesens": "schieben (schiebt)",
+          "praeteritum": "schob",
+          "perfekt": "hat geschoben",
+          "sprachniveau": "B1",
+          "meineSprache": "сунути",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r08",
+          "row": 8,
+          "infinitivPraesens": "schießen (schießt)",
+          "praeteritum": "schoss",
+          "perfekt": "hat/ist geschossen",
+          "sprachniveau": "B1",
+          "meineSprache": "стріляти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r09",
+          "row": 9,
+          "infinitivPraesens": "schlagen (schlägt)",
+          "praeteritum": "schlug",
+          "perfekt": "hat geschlagen",
+          "sprachniveau": "B1",
+          "meineSprache": "бити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r10",
+          "row": 10,
+          "infinitivPraesens": "schmeißen (schmeißt)",
+          "praeteritum": "schmiss",
+          "perfekt": "hat geschmissen",
+          "sprachniveau": "B1",
+          "meineSprache": "кидати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r11",
+          "row": 11,
+          "infinitivPraesens": "schneiden (schneidet)",
+          "praeteritum": "schnitt",
+          "perfekt": "hat geschnitten",
+          "sprachniveau": "B1",
+          "meineSprache": "різати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r12",
+          "row": 12,
+          "infinitivPraesens": "schreien (schreit)",
+          "praeteritum": "schrie",
+          "perfekt": "hat geschrien",
+          "sprachniveau": "B1",
+          "meineSprache": "кричати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r13",
+          "row": 13,
+          "infinitivPraesens": "senden (sendet)",
+          "praeteritum": "sandte*",
+          "perfekt": "hat gesandt*",
+          "sprachniveau": "B1",
+          "meineSprache": "транслювати; надсилати",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p4-r14",
+          "row": 14,
+          "infinitivPraesens": "sinken (sinkt)",
+          "praeteritum": "sank",
+          "perfekt": "ist gesunken",
+          "sprachniveau": "B1",
+          "meineSprache": "опускати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r15",
+          "row": 15,
+          "infinitivPraesens": "springen (springt)",
+          "praeteritum": "sprang",
+          "perfekt": "ist gesprungen",
+          "sprachniveau": "B1",
+          "meineSprache": "стрибати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r16",
+          "row": 16,
+          "infinitivPraesens": "stehlen (stiehlt)",
+          "praeteritum": "stahl",
+          "perfekt": "hat gestohlen",
+          "sprachniveau": "B1",
+          "meineSprache": "красти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r17",
+          "row": 17,
+          "infinitivPraesens": "stinken (stinkt)",
+          "praeteritum": "stank",
+          "perfekt": "hat gestunken",
+          "sprachniveau": "B1",
+          "meineSprache": "тхнути",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r18",
+          "row": 18,
+          "infinitivPraesens": "streiten (streitet)",
+          "praeteritum": "stritt",
+          "perfekt": "hat gestritten",
+          "sprachniveau": "B1",
+          "meineSprache": "сварити; сперечатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r19",
+          "row": 19,
+          "infinitivPraesens": "tragen (trägt)",
+          "praeteritum": "trug",
+          "perfekt": "hat getragen",
+          "sprachniveau": "B1",
+          "meineSprache": "носити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r20",
+          "row": 20,
+          "infinitivPraesens": "treten (tritt)",
+          "praeteritum": "trat",
+          "perfekt": "hat/ist getreten",
+          "sprachniveau": "B1",
+          "meineSprache": "ступати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r21",
+          "row": 21,
+          "infinitivPraesens": "trügen (trügt)",
+          "praeteritum": "trog",
+          "perfekt": "hat getrogen",
+          "sprachniveau": "B1",
+          "meineSprache": "обманювати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r22",
+          "row": 22,
+          "infinitivPraesens": "verzeihen (verzeiht)",
+          "praeteritum": "verzieh",
+          "perfekt": "hat verziehen",
+          "sprachniveau": "B1",
+          "meineSprache": "пробачати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r23",
+          "row": 23,
+          "infinitivPraesens": "weisen (weist)",
+          "praeteritum": "wies",
+          "perfekt": "hat gewiesen",
+          "sprachniveau": "B1",
+          "meineSprache": "вказувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r24",
+          "row": 24,
+          "infinitivPraesens": "werben (wirbt)",
+          "praeteritum": "warb",
+          "perfekt": "hat geworben",
+          "sprachniveau": "B1",
+          "meineSprache": "рекламувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r25",
+          "row": 25,
+          "infinitivPraesens": "wiegen (wiegt)",
+          "praeteritum": "wog",
+          "perfekt": "hat gewogen",
+          "sprachniveau": "B1",
+          "meineSprache": "важити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r26",
+          "row": 26,
+          "infinitivPraesens": "zwingen (zwingt)",
+          "praeteritum": "zwang",
+          "perfekt": "hat gezwungen",
+          "sprachniveau": "B1",
+          "meineSprache": "змушувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r27",
+          "row": 27,
+          "infinitivPraesens": "bergen (birgt)",
+          "praeteritum": "barg",
+          "perfekt": "hat geborgen",
+          "sprachniveau": "B2",
+          "meineSprache": "приховувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r28",
+          "row": 28,
+          "infinitivPraesens": "blasen (bläst)",
+          "praeteritum": "blies",
+          "perfekt": "hat geblasen",
+          "sprachniveau": "B2",
+          "meineSprache": "дути",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r29",
+          "row": 29,
+          "infinitivPraesens": "gebären (gebärt)",
+          "praeteritum": "gebar",
+          "perfekt": "hat geboren",
+          "sprachniveau": "B2",
+          "meineSprache": "народжувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r30",
+          "row": 30,
+          "infinitivPraesens": "pfeifen (pfeift)",
+          "praeteritum": "pfiff",
+          "perfekt": "hat gepfiffen",
+          "sprachniveau": "B2",
+          "meineSprache": "свистіти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r31",
+          "row": 31,
+          "infinitivPraesens": "reißen (reißt)",
+          "praeteritum": "riss",
+          "perfekt": "hat gerissen",
+          "sprachniveau": "B2",
+          "meineSprache": "рвати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p4-r32",
+          "row": 32,
+          "infinitivPraesens": "ringen (ringt)",
+          "praeteritum": "rang",
+          "perfekt": "hat gerungen",
+          "sprachniveau": "B2",
+          "meineSprache": "боротися",
+          "footnoteMarkedColumns": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "contentType": "verb-table",
+      "orientation": "portrait",
+      "columns": [
+        "Infinitiv (Präsens)",
+        "Präteritum",
+        "Perfekt",
+        "Sprachniveau",
+        "Meine Sprache"
+      ],
+      "headings": [],
+      "remarks": [],
+      "printedPageLabel": "5/7",
+      "rows": [
+        {
+          "rawId": "raw-p5-r01",
+          "row": 1,
+          "infinitivPraesens": "schmelzen (schmilzt)",
+          "praeteritum": "schmolz",
+          "perfekt": "hat/ist geschmolzen",
+          "sprachniveau": "B2",
+          "meineSprache": "танути",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r02",
+          "row": 2,
+          "infinitivPraesens": "schreiten (schreitet)",
+          "praeteritum": "schritt",
+          "perfekt": "ist geschritten",
+          "sprachniveau": "B2",
+          "meineSprache": "крокувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r03",
+          "row": 3,
+          "infinitivPraesens": "schweigen (schweigt)",
+          "praeteritum": "schwieg",
+          "perfekt": "hat geschwiegen",
+          "sprachniveau": "B2",
+          "meineSprache": "мовчати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r04",
+          "row": 4,
+          "infinitivPraesens": "schwellen (schwillt)",
+          "praeteritum": "schwoll",
+          "perfekt": "ist geschwollen",
+          "sprachniveau": "B2",
+          "meineSprache": "пухнути",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r05",
+          "row": 5,
+          "infinitivPraesens": "schwinden (schwindet)",
+          "praeteritum": "schwand",
+          "perfekt": "ist geschwunden",
+          "sprachniveau": "B2",
+          "meineSprache": "зникати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r06",
+          "row": 6,
+          "infinitivPraesens": "schwören (schwört)",
+          "praeteritum": "schwor",
+          "perfekt": "hat geschworen",
+          "sprachniveau": "B2",
+          "meineSprache": "клястися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r07",
+          "row": 7,
+          "infinitivPraesens": "spinnen (spinnt)",
+          "praeteritum": "spann",
+          "perfekt": "hat gesponnen",
+          "sprachniveau": "B2",
+          "meineSprache": "прясти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r08",
+          "row": 8,
+          "infinitivPraesens": "stechen (sticht)",
+          "praeteritum": "stach",
+          "perfekt": "hat gestochen",
+          "sprachniveau": "B2",
+          "meineSprache": "колоти; кусати (про комах)",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r09",
+          "row": 9,
+          "infinitivPraesens": "stoßen (stößt)",
+          "praeteritum": "stieß",
+          "perfekt": "hat/ist gestoßen",
+          "sprachniveau": "B2",
+          "meineSprache": "штовхати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r10",
+          "row": 10,
+          "infinitivPraesens": "streichen (streicht)",
+          "praeteritum": "strich",
+          "perfekt": "hat/ist gestrichen",
+          "sprachniveau": "B2",
+          "meineSprache": "фарбувати; мазати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r11",
+          "row": 11,
+          "infinitivPraesens": "verderben (verdirbt)",
+          "praeteritum": "verdarb",
+          "perfekt": "hat/ist verdorben",
+          "sprachniveau": "B2",
+          "meineSprache": "псуватися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r12",
+          "row": 12,
+          "infinitivPraesens": "weichen (weicht)",
+          "praeteritum": "wich",
+          "perfekt": "ist gewichen",
+          "sprachniveau": "B2",
+          "meineSprache": "відступати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r13",
+          "row": 13,
+          "infinitivPraesens": "sich wenden (wendet)",
+          "praeteritum": "wandte*",
+          "perfekt": "hat gewandt*",
+          "sprachniveau": "B2",
+          "meineSprache": "звертатися",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p5-r14",
+          "row": 14,
+          "infinitivPraesens": "winden (windet)",
+          "praeteritum": "wand",
+          "perfekt": "hat gewunden",
+          "sprachniveau": "B2",
+          "meineSprache": "мотати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r15",
+          "row": 15,
+          "infinitivPraesens": "bewegen (bewegt)",
+          "praeteritum": "bewog*",
+          "perfekt": "hat bewogen*",
+          "sprachniveau": "C1",
+          "meineSprache": "змушувати",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p5-r16",
+          "row": 16,
+          "infinitivPraesens": "dringen (dringt)",
+          "praeteritum": "drang",
+          "perfekt": "hat/ist gedrungen",
+          "sprachniveau": "C1",
+          "meineSprache": "вимагати; наполягати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r17",
+          "row": 17,
+          "infinitivPraesens": "erlöschen (erlischt)",
+          "praeteritum": "erlosch",
+          "perfekt": "ist erloschen",
+          "sprachniveau": "C1",
+          "meineSprache": "гаснути",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r18",
+          "row": 18,
+          "infinitivPraesens": "fechten (ficht)",
+          "praeteritum": "focht",
+          "perfekt": "hat gefochten",
+          "sprachniveau": "C1",
+          "meineSprache": "фехтувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r19",
+          "row": 19,
+          "infinitivPraesens": "gedeihen (gedeiht)",
+          "praeteritum": "gedieh",
+          "perfekt": "ist gediehen",
+          "sprachniveau": "C1",
+          "meineSprache": "процвітати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r20",
+          "row": 20,
+          "infinitivPraesens": "genesen (genest)",
+          "praeteritum": "genas",
+          "perfekt": "ist genesen",
+          "sprachniveau": "C1",
+          "meineSprache": "одужати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r21",
+          "row": 21,
+          "infinitivPraesens": "gleiten (gleitet)",
+          "praeteritum": "glitt",
+          "perfekt": "ist geglitten",
+          "sprachniveau": "C1",
+          "meineSprache": "ковзати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r22",
+          "row": 22,
+          "infinitivPraesens": "klimmen (klimmt)",
+          "praeteritum": "klomm*",
+          "perfekt": "ist geklommen*",
+          "sprachniveau": "C1",
+          "meineSprache": "викарабкатися",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p5-r23",
+          "row": 23,
+          "infinitivPraesens": "kneifen (kneift)",
+          "praeteritum": "kniff",
+          "perfekt": "hat gekniffen",
+          "sprachniveau": "C1",
+          "meineSprache": "щипати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r24",
+          "row": 24,
+          "infinitivPraesens": "kriechen (kriecht)",
+          "praeteritum": "kroch",
+          "perfekt": "ist gekrochen",
+          "sprachniveau": "C1",
+          "meineSprache": "повзти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r25",
+          "row": 25,
+          "infinitivPraesens": "melken (melkt)",
+          "praeteritum": "molk",
+          "perfekt": "hat gemolken",
+          "sprachniveau": "C1",
+          "meineSprache": "доїти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r26",
+          "row": 26,
+          "infinitivPraesens": "preisen (preist)",
+          "praeteritum": "pries",
+          "perfekt": "hat gepriesen",
+          "sprachniveau": "C1",
+          "meineSprache": "хвалити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r27",
+          "row": 27,
+          "infinitivPraesens": "quellen (quillt)",
+          "praeteritum": "quoll",
+          "perfekt": "ist gequollen",
+          "sprachniveau": "C1",
+          "meineSprache": "витікати; набухати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r28",
+          "row": 28,
+          "infinitivPraesens": "rinnen (rinnt)",
+          "praeteritum": "rann",
+          "perfekt": "ist geronnen",
+          "sprachniveau": "C1",
+          "meineSprache": "струминитися; точитися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r29",
+          "row": 29,
+          "infinitivPraesens": "saugen (saugt)",
+          "praeteritum": "sog*",
+          "perfekt": "hat gesogen*",
+          "sprachniveau": "C1",
+          "meineSprache": "смоктати",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p5-r30",
+          "row": 30,
+          "infinitivPraesens": "schleichen (schleicht)",
+          "praeteritum": "schlich",
+          "perfekt": "ist geschlichen",
+          "sprachniveau": "C1",
+          "meineSprache": "підкрадатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p5-r31",
+          "row": 31,
+          "infinitivPraesens": "schleifen (schleift)",
+          "praeteritum": "schliff*",
+          "perfekt": "hat geschliffen*",
+          "sprachniveau": "C1",
+          "meineSprache": "шліфувати",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p5-r32",
+          "row": 32,
+          "infinitivPraesens": "schlingen (schlingt)",
+          "praeteritum": "schlang",
+          "perfekt": "hat geschlungen",
+          "sprachniveau": "C1",
+          "meineSprache": "поглинати",
+          "footnoteMarkedColumns": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "contentType": "verb-table+notes",
+      "orientation": "portrait",
+      "columns": [
+        "Infinitiv (Präsens)",
+        "Präteritum",
+        "Perfekt",
+        "Sprachniveau",
+        "Meine Sprache"
+      ],
+      "headings": [],
+      "remarks": [],
+      "printedPageLabel": "6/7",
+      "rows": [
+        {
+          "rawId": "raw-p6-r01",
+          "row": 1,
+          "infinitivPraesens": "schwingen (schwingt)",
+          "praeteritum": "schwang",
+          "perfekt": "hat/ist geschwungen",
+          "sprachniveau": "C1",
+          "meineSprache": "махати; коливатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r02",
+          "row": 2,
+          "infinitivPraesens": "sinnen (sinnt)",
+          "praeteritum": "sann",
+          "perfekt": "hat gesonnen",
+          "sprachniveau": "C1",
+          "meineSprache": "замислити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r03",
+          "row": 3,
+          "infinitivPraesens": "sprießen (sprießt)",
+          "praeteritum": "spross",
+          "perfekt": "ist gesprossen",
+          "sprachniveau": "C1",
+          "meineSprache": "розпускатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r04",
+          "row": 4,
+          "infinitivPraesens": "wringen (wringt)",
+          "praeteritum": "wrang",
+          "perfekt": "hat gewrungen",
+          "sprachniveau": "C1",
+          "meineSprache": "викручувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r05",
+          "row": 5,
+          "infinitivPraesens": "bersten (birst)",
+          "praeteritum": "barst",
+          "perfekt": "ist geborsten",
+          "sprachniveau": "C2",
+          "meineSprache": "тріскати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r06",
+          "row": 6,
+          "infinitivPraesens": "bleichen (bleicht)",
+          "praeteritum": "blich*",
+          "perfekt": "ist geblichen*",
+          "sprachniveau": "C2",
+          "meineSprache": "бліднути; білити",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p6-r07",
+          "row": 7,
+          "infinitivPraesens": "dreschen (drischt)",
+          "praeteritum": "drosch",
+          "perfekt": "hat gedroschen",
+          "sprachniveau": "C2",
+          "meineSprache": "молотити",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r08",
+          "row": 8,
+          "infinitivPraesens": "flechten (flicht)",
+          "praeteritum": "flocht",
+          "perfekt": "hat geflochten",
+          "sprachniveau": "C2",
+          "meineSprache": "плести",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r09",
+          "row": 9,
+          "infinitivPraesens": "glimmen (glimmt)",
+          "praeteritum": "glomm*",
+          "perfekt": "hat geglommen*",
+          "sprachniveau": "C2",
+          "meineSprache": "тліти",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p6-r10",
+          "row": 10,
+          "infinitivPraesens": "hauen (haut)",
+          "praeteritum": "hieb*",
+          "perfekt": "hat gehauen*",
+          "sprachniveau": "C2",
+          "meineSprache": "стукати, рубати",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p6-r11",
+          "row": 11,
+          "infinitivPraesens": "schelten (schilt)",
+          "praeteritum": "schalt",
+          "perfekt": "hat gescholten",
+          "sprachniveau": "C2",
+          "meineSprache": "лаяти",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r12",
+          "row": 12,
+          "infinitivPraesens": "scheren (schert)",
+          "praeteritum": "schor*",
+          "perfekt": "hat geschoren*",
+          "sprachniveau": "C2",
+          "meineSprache": "стригти; підстригати (кущі)",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        },
+        {
+          "rawId": "raw-p6-r13",
+          "row": 13,
+          "infinitivPraesens": "speien (speit)",
+          "praeteritum": "spie",
+          "perfekt": "hat gespien",
+          "sprachniveau": "C2",
+          "meineSprache": "викидати (лаву)",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r14",
+          "row": 14,
+          "infinitivPraesens": "stieben (stiebt)",
+          "praeteritum": "stob",
+          "perfekt": "hat/ist gestoben",
+          "sprachniveau": "C2",
+          "meineSprache": "розпилятися, розлітатися",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r15",
+          "row": 15,
+          "infinitivPraesens": "verdrießen (verdrießt)",
+          "praeteritum": "verdross",
+          "perfekt": "hat verdrossen",
+          "sprachniveau": "C2",
+          "meineSprache": "дратувати",
+          "footnoteMarkedColumns": []
+        },
+        {
+          "rawId": "raw-p6-r16",
+          "row": 16,
+          "infinitivPraesens": "weben (webt)",
+          "praeteritum": "wob*",
+          "perfekt": "hat gewoben*",
+          "sprachniveau": "C2",
+          "meineSprache": "ткати",
+          "footnoteMarkedColumns": [
+            "praeteritum",
+            "perfekt"
+          ]
+        }
+      ],
+      "notesText": "ANMERKUNGEN\nPräsens:\nBesonderheiten:\nich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie sind\nich habe, du hast, er/sie/es hat\nich werde, du wirst, er/sie/es wird\nBei den folgenden Verben sind die erste und dritte Person identisch:\nich darf, du darfst, er/sie/es darf\nich kann, du kannst, er/sie/es kann\nich mag, du magst, er/sie/es mag\nich muss, du musst, er/sie/es muss\nich soll, du sollst, er/sie/es soll\nich weiß, du weißt, er/sie/es weiß\nich will, du willst, er/sie/es will\nPräteritum:\nIm Sprachniveau A1 müsst ihr nur das Präteritum der Modalverben und der Verben sein und haben lernen.\nIm Sprachniveau A2 müsst ihr auch das Präteritum der Verben werden, wissen und geben (es gab) können.\nAb Sprachniveau B1 solltet ihr dann das Präteritum aller Verben lernen.\nFolgende unregelmäßige Verben haben im Präteritum die Endungen -te/-test/-te/-ten/-tet/-ten:\nbrennen (brannte), bringen (brachte), denken (dachte), dürfen (durfte), haben (hatte), kennen (kannte), können (konnte), mögen (mochte), müssen (musste), nennen (nannte), rennen (rannte), senden (sandte), sollen (sollte), wissen (wusste), wollen (wollte)\nDas Verb werden im Präteritum:\nich wurde, du wurdest, er/sie/es wurde, wir wurden, ihr wurdet, sie wurden"
+    },
+    {
+      "page": 7,
+      "contentType": "footnote",
+      "orientation": "rotated 90° (landscape text on portrait scan)",
+      "printedPageLabel": null,
+      "headings": [
+        "Starke und schwache Verben",
+        "*Folgende Verben können sowohl stark als auch schwach sein (Fast immer gibt es Bedeutungsunterschiede):"
+      ],
+      "remarks": [
+        "Explains the * marks used on pages 2-6."
+      ],
+      "rows": [
+        {
+          "rawId": "raw-p7-r01",
+          "row": 1,
+          "text": "backen (Präteritum: backte (buk)/backte; Perfekt: hat gebacken/hat gebackt)",
+          "verb": "backen"
+        },
+        {
+          "rawId": "raw-p7-r02",
+          "row": 2,
+          "text": "bewegen (Präteritum: bewog/bewegte; Perfekt: hat bewogen/hat bewegt)",
+          "verb": "bewegen"
+        },
+        {
+          "rawId": "raw-p7-r03",
+          "row": 3,
+          "text": "bleichen (Präteritum: blich/bleichte; Perfekt: ist geblichen/hat gebleicht)",
+          "verb": "bleichen"
+        },
+        {
+          "rawId": "raw-p7-r04",
+          "row": 4,
+          "text": "erschrecken (Präsens: erschreckt/erschrickt; Präteritum: erschrak/erschreckte; Perfekt: ist erschrocken/hat erschreckt)",
+          "verb": "erschrecken"
+        },
+        {
+          "rawId": "raw-p7-r05",
+          "row": 5,
+          "text": "glimmen (Präteritum: glomm/glimmte; Perfekt: hat geglommen/hat geglimmt)",
+          "verb": "glimmen"
+        },
+        {
+          "rawId": "raw-p7-r06",
+          "row": 6,
+          "text": "hängen (Präteritum: hing/hängte; Perfekt: hat gehangen/hat gehängt)",
+          "verb": "hängen"
+        },
+        {
+          "rawId": "raw-p7-r07",
+          "row": 7,
+          "text": "hauen (Präteritum: hieb/haute; Perfekt: hat gehauen/hat gehaut)",
+          "verb": "hauen"
+        },
+        {
+          "rawId": "raw-p7-r08",
+          "row": 8,
+          "text": "klimmen (Präteritum: klomm/klimmte; Perfekt: ist geklommen/ist geklimmt)",
+          "verb": "klimmen"
+        },
+        {
+          "rawId": "raw-p7-r09",
+          "row": 9,
+          "text": "saugen (Präteritum: sog/saugte; Perfekt: hat gesogen/hat gesaugt)",
+          "verb": "saugen"
+        },
+        {
+          "rawId": "raw-p7-r10",
+          "row": 10,
+          "text": "schaffen (Präteritum: schuf/schaffte; Perfekt: hat geschaffen/hat geschafft)",
+          "verb": "schaffen"
+        },
+        {
+          "rawId": "raw-p7-r11",
+          "row": 11,
+          "text": "scheren (Präteritum: schor/scherte); Perfekt: hat geschoren/hat/ist geschert)",
+          "verb": "scheren"
+        },
+        {
+          "rawId": "raw-p7-r12",
+          "row": 12,
+          "text": "schleifen (Präteritum: schliff/schleifte); Perfekt: hat geschliffen/hat geschleift)",
+          "verb": "schleifen"
+        },
+        {
+          "rawId": "raw-p7-r13",
+          "row": 13,
+          "text": "senden (Präteritum: sandte/sendete); Perfekt: hat gesandt/hat gesendet)",
+          "verb": "senden"
+        },
+        {
+          "rawId": "raw-p7-r14",
+          "row": 14,
+          "text": "wenden (Präteritum: wandte/wendete); Perfekt: hat gewandt/hat gewendet)",
+          "verb": "wenden"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "contentType": "verb-table",
+      "orientation": "portrait",
+      "printedPageLabel": null,
+      "headings": [
+        "Основні форми сильних і неправильних дієслів"
+      ],
+      "columns": [
+        "Infinitiv (нозначена форма)",
+        "Präteritum (минулий час)",
+        "Partizip II (дієприкметник II)",
+        "Переклад"
+      ],
+      "remarks": [
+        "Separate source (different typeface). No CEFR level and no Perfekt auxiliary column.",
+        "Column header reads 'нозначена форма' in the scan; probably a misprint of 'неозначена форма'. Kept verbatim."
+      ],
+      "rows": [
+        {
+          "rawId": "raw-p8-r01",
+          "row": 1,
+          "infinitiv": "backen",
+          "praeteritum": "buk",
+          "partizipII": "gebacken",
+          "pereklad": "пекти"
+        },
+        {
+          "rawId": "raw-p8-r02",
+          "row": 2,
+          "infinitiv": "bieten",
+          "praeteritum": "bot",
+          "partizipII": "geboten",
+          "pereklad": "пропонувати"
+        },
+        {
+          "rawId": "raw-p8-r03",
+          "row": 3,
+          "infinitiv": "bleiben",
+          "praeteritum": "blieb",
+          "partizipII": "geblieben",
+          "pereklad": "залишатися"
+        },
+        {
+          "rawId": "raw-p8-r04",
+          "row": 4,
+          "infinitiv": "bringen",
+          "praeteritum": "brachte",
+          "partizipII": "gebracht",
+          "pereklad": "приносити"
+        },
+        {
+          "rawId": "raw-p8-r05",
+          "row": 5,
+          "infinitiv": "denken",
+          "praeteritum": "dachte",
+          "partizipII": "gedacht",
+          "pereklad": "думати"
+        },
+        {
+          "rawId": "raw-p8-r06",
+          "row": 6,
+          "infinitiv": "essen",
+          "praeteritum": "aß",
+          "partizipII": "gegessen",
+          "pereklad": "їсти"
+        },
+        {
+          "rawId": "raw-p8-r07",
+          "row": 7,
+          "infinitiv": "fahren",
+          "praeteritum": "fuhr",
+          "partizipII": "gefahren",
+          "pereklad": "їхати"
+        },
+        {
+          "rawId": "raw-p8-r08",
+          "row": 8,
+          "infinitiv": "fallen",
+          "praeteritum": "fiel",
+          "partizipII": "gefallen",
+          "pereklad": "падати"
+        },
+        {
+          "rawId": "raw-p8-r09",
+          "row": 9,
+          "infinitiv": "finden",
+          "praeteritum": "fand",
+          "partizipII": "gefunden",
+          "pereklad": "знаходити"
+        },
+        {
+          "rawId": "raw-p8-r10",
+          "row": 10,
+          "infinitiv": "fliegen",
+          "praeteritum": "flog",
+          "partizipII": "geflogen",
+          "pereklad": "літати"
+        },
+        {
+          "rawId": "raw-p8-r11",
+          "row": 11,
+          "infinitiv": "geben",
+          "praeteritum": "gab",
+          "partizipII": "gegeben",
+          "pereklad": "давати"
+        },
+        {
+          "rawId": "raw-p8-r12",
+          "row": 12,
+          "infinitiv": "gehen",
+          "praeteritum": "ging",
+          "partizipII": "gegangen",
+          "pereklad": "іти"
+        },
+        {
+          "rawId": "raw-p8-r13",
+          "row": 13,
+          "infinitiv": "haben",
+          "praeteritum": "hatte",
+          "partizipII": "gehabt",
+          "pereklad": "мати"
+        },
+        {
+          "rawId": "raw-p8-r14",
+          "row": 14,
+          "infinitiv": "helfen",
+          "praeteritum": "half",
+          "partizipII": "geholfen",
+          "pereklad": "допомагати"
+        },
+        {
+          "rawId": "raw-p8-r15",
+          "row": 15,
+          "infinitiv": "kennen",
+          "praeteritum": "kannte",
+          "partizipII": "gekannt",
+          "pereklad": "знати"
+        },
+        {
+          "rawId": "raw-p8-r16",
+          "row": 16,
+          "infinitiv": "kommen",
+          "praeteritum": "kam",
+          "partizipII": "gekommen",
+          "pereklad": "приходити"
+        },
+        {
+          "rawId": "raw-p8-r17",
+          "row": 17,
+          "infinitiv": "laufen",
+          "praeteritum": "lief",
+          "partizipII": "gelaufen",
+          "pereklad": "бігти"
+        },
+        {
+          "rawId": "raw-p8-r18",
+          "row": 18,
+          "infinitiv": "lesen",
+          "praeteritum": "las",
+          "partizipII": "gelesen",
+          "pereklad": "читати"
+        },
+        {
+          "rawId": "raw-p8-r19",
+          "row": 19,
+          "infinitiv": "liegen",
+          "praeteritum": "lag",
+          "partizipII": "gelegen",
+          "pereklad": "лежати"
+        },
+        {
+          "rawId": "raw-p8-r20",
+          "row": 20,
+          "infinitiv": "nehmen",
+          "praeteritum": "nahm",
+          "partizipII": "genommen",
+          "pereklad": "брати"
+        },
+        {
+          "rawId": "raw-p8-r21",
+          "row": 21,
+          "infinitiv": "schreiben",
+          "praeteritum": "schrieb",
+          "partizipII": "geschrieben",
+          "pereklad": "писати"
+        },
+        {
+          "rawId": "raw-p8-r22",
+          "row": 22,
+          "infinitiv": "schwimmen",
+          "praeteritum": "schwamm",
+          "partizipII": "geschwommen",
+          "pereklad": "плавати"
+        },
+        {
+          "rawId": "raw-p8-r23",
+          "row": 23,
+          "infinitiv": "sehen",
+          "praeteritum": "sah",
+          "partizipII": "gesehen",
+          "pereklad": "дивитися"
+        },
+        {
+          "rawId": "raw-p8-r24",
+          "row": 24,
+          "infinitiv": "sein",
+          "praeteritum": "war",
+          "partizipII": "gewesen",
+          "pereklad": "бути"
+        },
+        {
+          "rawId": "raw-p8-r25",
+          "row": 25,
+          "infinitiv": "singen",
+          "praeteritum": "sang",
+          "partizipII": "gesungen",
+          "pereklad": "співати"
+        },
+        {
+          "rawId": "raw-p8-r26",
+          "row": 26,
+          "infinitiv": "sitzen",
+          "praeteritum": "saß",
+          "partizipII": "gesessen",
+          "pereklad": "сидіти"
+        },
+        {
+          "rawId": "raw-p8-r27",
+          "row": 27,
+          "infinitiv": "sprechen",
+          "praeteritum": "sprach",
+          "partizipII": "gesprochen",
+          "pereklad": "говорити"
+        },
+        {
+          "rawId": "raw-p8-r28",
+          "row": 28,
+          "infinitiv": "springen",
+          "praeteritum": "sprang",
+          "partizipII": "gesprungen",
+          "pereklad": "стрибати"
+        },
+        {
+          "rawId": "raw-p8-r29",
+          "row": 29,
+          "infinitiv": "stehen",
+          "praeteritum": "stand",
+          "partizipII": "gestanden",
+          "pereklad": "стояти"
+        },
+        {
+          "rawId": "raw-p8-r30",
+          "row": 30,
+          "infinitiv": "sterben",
+          "praeteritum": "starb",
+          "partizipII": "gestorben",
+          "pereklad": "умирати"
+        },
+        {
+          "rawId": "raw-p8-r31",
+          "row": 31,
+          "infinitiv": "treffen",
+          "praeteritum": "traf",
+          "partizipII": "getroffen",
+          "pereklad": "зустріти"
+        },
+        {
+          "rawId": "raw-p8-r32",
+          "row": 32,
+          "infinitiv": "trinken",
+          "praeteritum": "trank",
+          "partizipII": "getrunken",
+          "pereklad": "пити"
+        },
+        {
+          "rawId": "raw-p8-r33",
+          "row": 33,
+          "infinitiv": "vergessen",
+          "praeteritum": "vergaß",
+          "partizipII": "vergessen",
+          "pereklad": "забувати"
+        },
+        {
+          "rawId": "raw-p8-r34",
+          "row": 34,
+          "infinitiv": "waschen",
+          "praeteritum": "wusch",
+          "partizipII": "gewaschen",
+          "pereklad": "мити"
+        },
+        {
+          "rawId": "raw-p8-r35",
+          "row": 35,
+          "infinitiv": "wissen",
+          "praeteritum": "wusste",
+          "partizipII": "gewusst",
+          "pereklad": "знати"
+        },
+        {
+          "rawId": "raw-p8-r36",
+          "row": 36,
+          "infinitiv": "wollen",
+          "praeteritum": "wollte",
+          "partizipII": "gewollt",
+          "pereklad": "хотіти"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "contentType": "perfekt-phrase-list",
+      "orientation": "portrait",
+      "printedPageLabel": null,
+      "headings": [
+        "Ich habe..."
+      ],
+      "remarks": [
+        "Each line completes the heading 'Ich habe...'. No CEFR level."
+      ],
+      "rows": [
+        {
+          "rawId": "raw-p9-r01",
+          "row": 1,
+          "text": "... aufgeräumt (aufräumen - прибирати)",
+          "perfektPhrase": "aufgeräumt",
+          "infinitives": [
+            "aufräumen"
+          ],
+          "ukrainian": "прибирати"
+        },
+        {
+          "rawId": "raw-p9-r02",
+          "row": 2,
+          "text": "... gefrühstückt (frühstücken - снідати)",
+          "perfektPhrase": "gefrühstückt",
+          "infinitives": [
+            "frühstücken"
+          ],
+          "ukrainian": "снідати"
+        },
+        {
+          "rawId": "raw-p9-r03",
+          "row": 3,
+          "text": "... ferngesehen (fernsehen - дивитися телевізор)",
+          "perfektPhrase": "ferngesehen",
+          "infinitives": [
+            "fernsehen"
+          ],
+          "ukrainian": "дивитися телевізор"
+        },
+        {
+          "rawId": "raw-p9-r04",
+          "row": 4,
+          "text": "... geschlafen (schlafen - спати)",
+          "perfektPhrase": "geschlafen",
+          "infinitives": [
+            "schlafen"
+          ],
+          "ukrainian": "спати"
+        },
+        {
+          "rawId": "raw-p9-r05",
+          "row": 5,
+          "text": "... eingekauft (einkaufen - робити покупки)",
+          "perfektPhrase": "eingekauft",
+          "infinitives": [
+            "einkaufen"
+          ],
+          "ukrainian": "робити покупки"
+        },
+        {
+          "rawId": "raw-p9-r06",
+          "row": 6,
+          "text": "... telefoniert (telefonieren - говорити тел.)",
+          "perfektPhrase": "telefoniert",
+          "infinitives": [
+            "telefonieren"
+          ],
+          "ukrainian": "говорити тел."
+        },
+        {
+          "rawId": "raw-p9-r07",
+          "row": 7,
+          "text": "... gearbeitet (arbeiten - працювати)",
+          "perfektPhrase": "gearbeitet",
+          "infinitives": [
+            "arbeiten"
+          ],
+          "ukrainian": "працювати"
+        },
+        {
+          "rawId": "raw-p9-r08",
+          "row": 8,
+          "text": "... eine Pause gemacht (machen - робити)",
+          "perfektPhrase": "eine Pause gemacht",
+          "infinitives": [
+            "machen"
+          ],
+          "ukrainian": "робити"
+        },
+        {
+          "rawId": "raw-p9-r09",
+          "row": 9,
+          "text": "... Deutsch gelernt (lernen - вчити)",
+          "perfektPhrase": "Deutsch gelernt",
+          "infinitives": [
+            "lernen"
+          ],
+          "ukrainian": "вчити"
+        },
+        {
+          "rawId": "raw-p9-r10",
+          "row": 10,
+          "text": "... gelesen (lesen - читати)",
+          "perfektPhrase": "gelesen",
+          "infinitives": [
+            "lesen"
+          ],
+          "ukrainian": "читати"
+        },
+        {
+          "rawId": "raw-p9-r11",
+          "row": 11,
+          "text": "... gekocht (kochen - готувати їжу)",
+          "perfektPhrase": "gekocht",
+          "infinitives": [
+            "kochen"
+          ],
+          "ukrainian": "готувати їжу"
+        },
+        {
+          "rawId": "raw-p9-r12",
+          "row": 12,
+          "text": "... gegessen (essen - їсти)",
+          "perfektPhrase": "gegessen",
+          "infinitives": [
+            "essen"
+          ],
+          "ukrainian": "їсти"
+        },
+        {
+          "rawId": "raw-p9-r13",
+          "row": 13,
+          "text": "... angerufen (anrufen - дзвонити)",
+          "perfektPhrase": "angerufen",
+          "infinitives": [
+            "anrufen"
+          ],
+          "ukrainian": "дзвонити"
+        },
+        {
+          "rawId": "raw-p9-r14",
+          "row": 14,
+          "text": "... Freunde getroffen/eingeladen (treffen/einladen - зустрічатися/запрошувати)",
+          "perfektPhrase": "Freunde getroffen/eingeladen",
+          "infinitives": [
+            "treffen",
+            "einladen"
+          ],
+          "ukrainian": "зустрічатися/запрошувати"
+        },
+        {
+          "rawId": "raw-p9-r15",
+          "row": 15,
+          "text": "... im Internet gesurft (surfen - шукати в інтернеті)",
+          "perfektPhrase": "im Internet gesurft",
+          "infinitives": [
+            "surfen"
+          ],
+          "ukrainian": "шукати в інтернеті"
+        },
+        {
+          "rawId": "raw-p9-r16",
+          "row": 16,
+          "text": "... Musik gehört (hören - слухати)",
+          "perfektPhrase": "Musik gehört",
+          "infinitives": [
+            "hören"
+          ],
+          "ukrainian": "слухати"
+        },
+        {
+          "rawId": "raw-p9-r17",
+          "row": 17,
+          "text": "... Fußball/Tennis gespielt (spielen - грати)",
+          "perfektPhrase": "Fußball/Tennis gespielt",
+          "infinitives": [
+            "spielen"
+          ],
+          "ukrainian": "грати"
+        },
+        {
+          "rawId": "raw-p9-r18",
+          "row": 18,
+          "text": "... gesungen (singen - співати)",
+          "perfektPhrase": "gesungen",
+          "infinitives": [
+            "singen"
+          ],
+          "ukrainian": "співати"
+        },
+        {
+          "rawId": "raw-p9-r19",
+          "row": 19,
+          "text": "... gemalt (malen - малювати)",
+          "perfektPhrase": "gemalt",
+          "infinitives": [
+            "malen"
+          ],
+          "ukrainian": "малювати"
+        },
+        {
+          "rawId": "raw-p9-r20",
+          "row": 20,
+          "text": "... fotografiert (fotografieren - фотографувати)",
+          "perfektPhrase": "fotografiert",
+          "infinitives": [
+            "fotografieren"
+          ],
+          "ukrainian": "фотографувати"
+        },
+        {
+          "rawId": "raw-p9-r21",
+          "row": 21,
+          "text": "... getanzt (tanzen - танцювати)",
+          "perfektPhrase": "getanzt",
+          "infinitives": [
+            "tanzen"
+          ],
+          "ukrainian": "танцювати"
+        }
+      ]
+    }
+  ]
+}

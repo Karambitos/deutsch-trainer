@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.0.0",
+  "sourcePdf": "Scanned Documents.pdf",
+  "processedPages": 9,
+  "files": [
+    {
+      "file": "A1.json",
+      "level": "A1",
+      "entryCount": 35,
+      "exampleCount": 5
+    },
+    {
+      "file": "A2.json",
+      "level": "A2",
+      "entryCount": 26,
+      "exampleCount": 0
+    },
+    {
+      "file": "B1.json",
+      "level": "B1",
+      "entryCount": 55,
+      "exampleCount": 0
+    },
+    {
+      "file": "B2.json",
+      "level": "B2",
+      "entryCount": 20,
+      "exampleCount": 0
+    },
+    {
+      "file": "C1.json",
+      "level": "C1",
+      "entryCount": 22,
+      "exampleCount": 0
+    },
+    {
+      "file": "C2.json",
+      "level": "C2",
+      "entryCount": 12,
+      "exampleCount": 0
+    },
+    {
+      "file": "unclassified.json",
+      "level": null,
+      "entryCount": 19,
+      "exampleCount": 18
+    }
+  ],
+  "rawFile": "vocabulary.raw.json",
+  "auditFile": "vocabulary-audit.md",
+  "totalUniqueEntries": 189,
+  "totalExamples": 23,
+  "totalNeedsReview": 2
+}
