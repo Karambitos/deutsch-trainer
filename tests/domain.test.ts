@@ -5,6 +5,9 @@ import index from '../vocabulary/index.json';
 import { formAnswers, learningTranslations, perfectAnswers, scoped, scopes, vocabulary } from '../src/vocabulary';
 import { acceptsAnswer, createSession } from '../src/quiz';
 import { DAY, schedule } from '../src/review';
+import { vocabulary as constructions, scoped as legacyScoped } from '../src/constructions';
+import { createSession as constructionSession } from '../src/constructionQuiz';
+import { eligibleCards, scheduleCard } from '../src/flashcardReview';
 import { makeBackup, TrainerDatabase, validateBackup } from '../src/database';
 
 const byId = (id: string) => vocabulary.find(entry => entry.id === id)!;
@@ -127,23 +130,26 @@ describe('progress persistence', () => {
     const old = schedule(legacyId, 'prep-choice', true, 0);
     const fresh = schedule(sinken.id, 'perfect', false, 0);
     expect(validateBackup({ format: 'deutsch-trainer', version: 1, scope: 'priority', progress: [old] }))
-      .toEqual({ scope: 'all', progress: [old] });
-    expect(validateBackup(makeBackup([old, fresh], 'B2'))).toEqual({ scope: 'B2', progress: [old, fresh] });
+      .toMatchObject({ scope: 'all', constructionScope: 'priority', progress: [old] });
+    expect(validateBackup(makeBackup([old, fresh], 'B2'))).toMatchObject({ scope: 'B2', progress: [old, fresh] });
     expect(() => validateBackup(makeBackup([old, old], 'all'))).toThrow();
     expect(() => validateBackup(makeBackup([{ ...fresh, id: 'verb-missing' }], 'all'))).toThrow();
     expect(() => validateBackup(makeBackup([{ ...fresh, exercise: 'case' }], 'all'))).toThrow();
   });
 
-  it.each([1, 2])('keeps historical exercises through schema migration from %d', async version => {
+  it.each([1, 2, 3])('keeps historical exercises through schema migration from %d', async version => {
     const name = `migration-test-${version}`;
     const old = new Dexie(name);
     old.version(version).stores({ progress: version === 1 ? '[id+exercise],id,due' : '[id+exercise],id,due,priority', settings: 'key' });
     const row = schedule(legacyId, 'uk-de', false, 1);
     await old.table('progress').put(row);
-    await old.table('settings').put({ key: 'scope', value: 'priority' });
+    await old.table('settings').put({ key: 'scope', value: version === 3 ? 'all' : 'priority' });
     old.close();
     const db = new TrainerDatabase(name);
     expect(await db.load()).toEqual({ progress: [row], scope: 'all' });
+    if (version < 3) expect(await db.settings.get('constructionScope')).toMatchObject({ value: 'priority' });
+    expect(await db.cards.count()).toBe(0);
+    expect(await db.personal.count()).toBe(0);
     await Promise.all([db.record(sinken.id, 'perfect', true, 2), db.record(sinken.id, 'perfect', true, 3)]);
     expect(await db.progress.get([sinken.id, 'perfect'])).toMatchObject({ correct: 2 });
     db.close();
@@ -155,4 +161,71 @@ describe('progress persistence', () => {
     expect(await reopened.importBackup(makeBackup(persisted.progress, 'B2'))).toEqual({ scope: 'B2', progress: persisted.progress });
     await reopened.delete();
   });
+});
+
+it('restores the original IDs, scopes, six exercises and mistake review', () => {
+  expect(constructions).toHaveLength(114);
+  expect(legacyScoped('priority')).toHaveLength(31);
+  for (const level of [1, 2, 3, 4, 5, 6]) {
+    expect(constructionSession(legacyScoped('priority'), level, 'mixed', 5, [], 0, rng)).toHaveLength(5);
+  }
+  const mistake = schedule(legacyId, 'prep-choice', false, 0);
+  expect(constructionSession(constructions, 6, 'mixed', 'all', [mistake], 0, rng, true))
+    .toMatchObject([{ entry: { id: legacyId }, type: 'prep-choice' }]);
+});
+
+it('uses only one of запрошувати / запросити and never distracts with a valid translation', () => {
+  const invite = byId('verb-einladen');
+  const pool = [invite, byId('verb-arbeiten'), byId('verb-kochen'), byId('verb-laufen'), byId('verb-rennen')];
+  for (const question of createSession(pool, 1, 'de-uk', 'all', [], 0, rng)) {
+    expect(question.options!.filter(option => ['запрошувати', 'запросити'].includes(option))).toHaveLength(1);
+    expect(question.options!.filter(option => acceptsAnswer(question, option))).toHaveLength(1);
+    if (question.entry.id === 'verb-laufen') expect(question.options).not.toContain('мчати(ся)');
+  }
+});
+
+it('does not infer Perfekt pairings from two unpaired lists', () => {
+  expect(perfectAnswers({
+    ...sinken, forms: { ...sinken.forms, auxiliary: ['haben', 'sein'], partizipII: ['gesunken', 'gefahren'] },
+  })).toEqual([]);
+  expect(perfectAnswers(byId('verb-scheren'))).toContain('sein geschert');
+  expect(perfectAnswers(byId('verb-scheren'))).not.toContain('sein geschoren');
+});
+
+it('retains three modules and personal words through a legacy import and isolated reset', async () => {
+  const db = new TrainerDatabase('module-backup-test');
+  try {
+    const personal = { id: 'personal-00c46f45-6195-4972-8d7b-f9859bedfe89', de: 'der Termin', uk: 'зустріч' };
+    await db.personal.put(personal);
+    const card = await db.rateCard(personal.id, 'hard', 42);
+    const irregular = await db.record(sinken.id, 'perfect', true, 42);
+    const legacy = schedule(legacyId, 'case', false, 42);
+    await db.settings.put({ key: 'scope', value: 'B1' });
+    await db.importBackup({ format: 'deutsch-trainer', version: 1, scope: 'priority', progress: [legacy] });
+    expect(await db.load()).toEqual({ scope: 'B1', progress: [legacy, irregular] });
+    expect(await db.cards.get(personal.id)).toEqual(card);
+    expect(await db.personal.get(personal.id)).toEqual(personal);
+    const backup = makeBackup([legacy, irregular], 'B1', { constructionScope: 'priority', cards: [card], personal: [personal] });
+    expect(validateBackup(backup)).toMatchObject({ cards: [card], personal: [personal] });
+    await db.reset('constructions');
+    expect((await db.load()).progress).toEqual([irregular]);
+    expect(await db.cards.get(personal.id)).toEqual(card);
+    await db.reset('flashcards');
+    expect(await db.cards.count()).toBe(0);
+    expect(await db.personal.get(personal.id)).toEqual(personal);
+    await db.importBackup(backup);
+    await db.deleteWord(personal.id);
+    expect(await db.cards.count()).toBe(0);
+    expect(await db.personal.count()).toBe(0);
+  } finally { await db.delete(); }
+});
+
+it('schedules flashcards independently and filters due and difficult cards', () => {
+  const cards = [{ id: 'one' }, { id: 'two' }, { id: 'three' }];
+  const hard = scheduleCard('one', 'hard', 0);
+  const known = scheduleCard('two', 'known', 0);
+  expect(eligibleCards(cards, [hard, known], 'due', 0)).toEqual([cards[2]]);
+  expect(eligibleCards(cards, [hard, known], 'difficult', 0)).toEqual([cards[0]]);
+  expect(eligibleCards(cards, [hard, known], 'due', DAY)).toEqual([cards[0], cards[2]]);
+  expect(scheduleCard('one', 'unknown', 0, hard)).toMatchObject({ due: 600_000, streak: 0, difficult: true });
 });

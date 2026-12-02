@@ -95,6 +95,10 @@ export function formAnswers(entry: Entry, form: keyof Forms) {
 }
 
 export function perfectAnswers(entry: Entry) {
-  return unique([entry.forms, ...entry.formVariants].flatMap(forms =>
-    forms.auxiliary.flatMap(auxiliary => forms.partizipII.map(participle => `${auxiliary} ${participle}`))));
+  return unique([entry.forms, ...entry.formVariants].flatMap(({ auxiliary, partizipII }) => {
+    if (partizipII.length === 1) return auxiliary.map(aux => `${aux} ${partizipII[0]}`);
+    if (auxiliary.length === 1) return partizipII.map(participle => `${auxiliary[0]} ${participle}`);
+    // Two independent lists cannot establish which pairs are valid.
+    return [];
+  }));
 }

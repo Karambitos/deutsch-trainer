@@ -15,7 +15,7 @@ export interface Question {
 }
 
 export const normalize = (value: string) => value.trim().normalize('NFC').replace(/\s+/gu, ' ').toLocaleLowerCase('de');
-export const acceptsAnswer = (question: Question, value: string) =>
+export const acceptsAnswer = (question: Pick<Question, 'answers'>, value: string) =>
   question.answers.some(answer => normalize(answer) === normalize(value));
 
 function shuffle<T>(items: T[], random: () => number) {
@@ -51,15 +51,18 @@ function question(entry: Entry, type: Exercise, random: () => number, pool: Entr
   if (type === 'de-uk') {
     const answers = [translation, ...translations.filter(item => item !== translation)];
     const correct = new Set(answers.map(normalize));
-    const distractors = new Map<string, string>();
+    const distractors: string[] = [];
+    const excluded = new Set(correct);
     for (const candidate of shuffle(pool, random)) {
-      if (candidate.id === entry.id || learningTranslations(candidate).some(item => reverse.get(normalize(item))?.has(entry.id))) continue;
-      for (const item of learningTranslations(candidate)) {
-        if (!correct.has(normalize(item))) distractors.set(normalize(item), item);
-      }
-      if (distractors.size >= 3) break;
+      const meanings = learningTranslations(candidate);
+      if (candidate.id === entry.id || meanings.some(item => excluded.has(normalize(item))
+        || reverse.get(normalize(item))?.has(entry.id))
+        || entry.reverseTranslationWarnings.some(warning => warning.alsoMatches.includes(candidate.id))) continue;
+      distractors.push(meanings[0]);
+      for (const item of meanings) excluded.add(normalize(item));
+      if (distractors.length === 3) break;
     }
-    const options = shuffle([translation, ...[...distractors.values()].slice(0, 3)], random);
+    const options = shuffle([translation, ...distractors], random);
     return { ...base, prompt: construction(entry), answers, options, example };
   }
   if (type === 'uk-de') {

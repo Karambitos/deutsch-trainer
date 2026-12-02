@@ -1,6 +1,6 @@
 # Deutsch Trainer
 
-Deutsch Trainer is a Ukrainian-language learning app for 189 German verbs. Its six activities have no unlock requirements. The vocabulary, exercises, and statistics work locally once the application has been cached.
+Deutsch Trainer is a Ukrainian-language learning app for German verbs, vocabulary cards, and verb–preposition constructions. Both trainers offer six activities without unlock requirements. The vocabulary, exercises, and statistics work locally once the application has been cached.
 
 [Vocabulary index](vocabulary/index.json) and [audit](vocabulary/vocabulary-audit.md) document the seven source sets and 23 existing examples. The app preserves dataset IDs. It uses corrected translations and variant forms, while the dictionary exposes source translations and page references. The raw transcription and audit stay out of the application bundle.
 
@@ -19,9 +19,17 @@ npm run preview
 
 Open `/deutsch-trainer/` on the local Vite address. To test the service worker, use the production build via `npm run preview`. The `npm run build` command also checks the manifest, base path, and contents of the Workbox precache.
 
+## Modules
+
+- **Vocabulary flashcards** supports German to Ukrainian, Ukrainian to German, and mixed practice. Choose a CEFR level, personal words, or all words and set a session length of 5, 10, 20, or all. Filter by due or difficult cards. “I don’t know” schedules the card in 10 minutes and adds at most one retry to the current session. “Hard” schedules it in one day. “I know” increases the interval from two days to a maximum of 60 days.
+- **Irregular verbs** uses the CEFR dataset and its conjugation fields.
+- **Verbs with prepositions** uses the original 114 constructions, including 31 priority items, with the original six activities, dictionary, and mistake review.
+
+The dashboard links to dictionary, progress, and settings. Add, edit, or delete local words in the personal dictionary. Personal words appear in the All and Personal flashcard sets.
+
 ## Exercises
 
-The shared filter selects all entries, a CEFR level (A1–C2), or unclassified entries. It applies to the dictionary, practice, and mistake review.
+The irregular verb filter selects all entries, a CEFR level (A1–C2), or unclassified entries. It applies to the dictionary, practice, and mistake review.
 
 1. **Meaning** supports German to Ukrainian, Ukrainian to German, and mixed practice. A complete session asks one question per selected word, or two with both directions. Each attempt advances the translation for that direction when alternatives exist. Reverse questions accept all matching options recorded in the dataset, including known equivalents from a different CEFR level.
 2. **Präsens** and 3. **Präteritum** ask for the third-person singular form.
@@ -29,7 +37,7 @@ The shared filter selects all entries, a CEFR level (A1–C2), or unclassified e
 5. **Sentences** uses the 23 source examples and gives learners a reference and self-assessment. This activity is unavailable for scopes with no examples.
 6. **Automatic practice** mixes applicable translation, verb-form, reflexive, completion, and sentence exercises.
 
-The new dataset has no structured preposition or case exercises. The three verb-form activities use its conjugation fields.
+The separate verb–preposition module provides preposition and case exercises.
 
 ## Progress and Review
 
@@ -40,9 +48,9 @@ Each IndexedDB record is identified by a pair: **vocabulary ID + exercise type**
 - For short sessions and Level 6, an entry's weight is 1 plus three times its total priority, plus 1 for each record whose review is due. Selection is weighted without replacement. Given a fixed time and random number generator, the result is reproducible.
 - **My Mistakes** displays entries that have a record with at least one incorrect answer and a nonzero priority. Review sessions favor the corresponding exercise type.
 
-In Settings, **Export Progress** downloads a JSON file containing results and the vocabulary selection. Import validates the version, records, and IDs, then replaces the data in a single transaction after confirmation. Reset deletes the results after confirmation. Exporting is useful for transferring data to another device or between application URLs.
+In Settings, **Export Progress** downloads a JSON file containing results and the vocabulary selection. Import validates the version, records, and IDs, then merges records in one transaction after confirmation. Incoming records replace matching keys. Reset deletes exercise or card progress for the selected module after confirmation. Exporting is useful for transferring data to another device or between application URLs.
 
-IndexedDB schema v3 preserves the existing PWA records under their original IDs. Settings shows the earlier vocabulary history separately, and exports include it. Version 1 PWA backups remain importable. The old Priority selection becomes All because the new dataset has no priority field. The standalone HTML keeps its results in its own local storage.
+IndexedDB schema v4 preserves exercise records under their original IDs and stores flashcard progress and personal words separately. Version 3 exports include all modules and personal words. Version 1 and 2 backups remain importable. Importing a version 1 backup restores the original module’s priority selection and leaves the CEFR and card progress in place. The standalone HTML keeps its results in its own local storage.
 
 ## GitHub Pages
 

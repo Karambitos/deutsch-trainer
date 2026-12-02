@@ -1,10 +1,13 @@
 import { useState, type FormEvent } from 'react';
 import { Alert, Button, LinearProgress, Paper, Stack, TextField, Typography } from '@mui/material';
 import VerbForms from './VerbForms';
+import type { Entry as Construction } from './constructions';
 import { acceptsAnswer, type Question } from './quiz';
 
+export type QuizQuestion = Omit<Question, 'entry'> & { entry: Question['entry'] | Construction; hint?: string };
+
 interface Props {
-  question: Question;
+  question: QuizQuestion;
   index: number;
   count: number;
   title: string;
@@ -26,6 +29,9 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
     preterite: 'Напиши форму Präteritum для er/sie/es. Для відокремлюваних дієслів пиши префікс окремо.',
     perfect: 'Напиши haben або sein, а потім Partizip II.',
     reflexive: 'Впиши зворотний займенник.',
+    case: question.prompt.includes('___') ? 'Заповни пропуск.' : 'Обери відмінок додатка.',
+    'prep-choice': 'Обери прийменник.',
+    'prep-input': 'Напиши прийменник.',
   };
   const hint = hints[question.type] ?? 'Заповни пропуск.';
 
@@ -60,6 +66,7 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
           <Typography component="h2" variant="h5" lang={self || question.type === 'uk-de' ? 'uk' : 'de'}>
             {question.prompt}
           </Typography>
+          {question.hint && <Typography color="text.secondary">{question.hint}</Typography>}
           {question.options ? question.options.map(option => (
             <Button key={option} lang={question.type === 'de-uk' ? 'uk' : 'de'} variant="outlined"
               color={done && acceptsAnswer(question, option) ? 'success' : done && option === value ? 'error' : 'primary'}
@@ -90,7 +97,9 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
             {!correct && question.rule && <Typography>{question.rule}</Typography>}
             {!self && question.answers.length > 1 && correct && <Typography>{question.answers.join(' / ')}</Typography>}
             {!self && question.example && <Typography lang="de">{question.example.de}</Typography>}
-            <VerbForms entry={question.entry} />
+            {'forms' in question.entry
+              ? <VerbForms entry={question.entry} />
+              : <Typography lang="de">{question.entry.exampleDe}</Typography>}
           </Alert>}
           {done && <Button variant="contained" onClick={next}>{index + 1 === count ? 'Підсумок' : 'Далі'}</Button>}
         </Stack>

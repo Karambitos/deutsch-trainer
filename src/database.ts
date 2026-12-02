@@ -1,11 +1,17 @@
 import Dexie, { type Table } from 'dexie';
 import { exerciseTypes, legacyExerciseTypes, schedule, type Exercise, type Progress } from './review';
 import { scopes, vocabulary, type Scope } from './vocabulary';
-import legacyIds from './legacy-vocabulary-ids.json';
+import { vocabulary as constructions } from './constructions';
+import { personalId, ratings, scheduleCard, type CardProgress, type PersonalWord, type Rating } from './flashcardReview';
+
+export type Module = 'constructions' | 'irregular' | 'flashcards';
+type Setting = Scope | 'priority';
 
 export class TrainerDatabase extends Dexie {
   progress!: Table<Progress, [string, Exercise]>;
-  settings!: Table<{ key: string; value: Scope }, string>;
+  settings!: Table<{ key: string; value: Setting }, string>;
+  cards!: Table<CardProgress, string>;
+  personal!: Table<PersonalWord, string>;
 
   constructor(name = 'deutsch-trainer') {
     super(name);
@@ -14,8 +20,33 @@ export class TrainerDatabase extends Dexie {
     this.version(3).stores({ progress: '[id+exercise],id,due,priority', settings: 'key' }).upgrade(async transaction => {
       const settings = transaction.table('settings');
       const saved = await settings.get('scope');
+      if (saved?.value === 'priority' || saved?.value === 'all') {
+        await settings.put({ key: 'constructionScope', value: saved.value });
+      }
       if (saved?.value === 'priority') await settings.put({ key: 'scope', value: 'all' });
     });
+    this.version(4).stores({ cards: 'id,due', personal: 'id' });
+  }
+
+  async rateCard(id: string, rating: Rating, now = Date.now()) {
+    return this.transaction('rw', this.cards, this.personal, async () => {
+      if (!ids.has(id) && !(await this.personal.get(id))) throw new Error('Слово більше не доступне.');
+      const row = scheduleCard(id, rating, now, await this.cards.get(id));
+      await this.cards.put(row);
+      return row;
+    });
+  }
+
+  async deleteWord(id: string) {
+    await this.transaction('rw', this.personal, this.cards, async () => {
+      await this.personal.delete(id);
+      await this.cards.delete(id);
+    });
+  }
+
+  async reset(module: Module) {
+    if (module === 'flashcards') await this.cards.clear();
+    else await this.progress.filter(row => isLegacyProgress(row) === (module === 'constructions')).delete();
   }
 
   async record(id: string, exercise: Exercise, ok: boolean, now = Date.now()) {
@@ -28,30 +59,35 @@ export class TrainerDatabase extends Dexie {
 
   async load() {
     return this.transaction('r', this.settings, this.progress, async () => ({
-      scope: (await this.settings.get('scope'))?.value ?? 'all',
+      scope: await this.settings.get('scope').then(row => row?.value === 'priority' ? 'all' as const : row?.value ?? 'all' as const),
       progress: await this.progress.toArray(),
     }));
   }
 
   async importBackup(input: unknown) {
     const backup = validateBackup(input);
-    const scope = backup.scope;
-    await this.transaction('rw', this.settings, this.progress, async () => {
-      await this.progress.clear();
+    await this.transaction('rw', [this.settings, this.progress, this.cards, this.personal], async () => {
+      if (backup.version !== 1) await this.settings.put({ key: 'scope', value: backup.scope });
+      if (backup.constructionScope) await this.settings.put({ key: 'constructionScope', value: backup.constructionScope });
       await this.progress.bulkPut(backup.progress);
-      await this.settings.put({ key: 'scope', value: scope });
+      if (backup.version === 3) {
+        await this.personal.bulkPut(backup.personal);
+        await this.cards.bulkPut(backup.cards);
+      }
     });
-    return backup;
+    return this.load();
   }
 }
 
 export const db = new TrainerDatabase();
 const ids = new Set(vocabulary.map(entry => entry.id));
-const legacy = new Set(legacyIds);
+const legacy = new Set(constructions.map(entry => entry.id));
 export const isLegacyProgress = (row: Progress) => legacy.has(row.id);
 
-export function makeBackup(progress: Progress[], scope: Scope) {
-  return { format: 'deutsch-trainer', version: 2, scope, progress };
+type Extras = { constructionScope: 'priority' | 'all'; cards: CardProgress[]; personal: PersonalWord[] };
+
+export function makeBackup(progress: Progress[], scope: Scope, extras?: Extras) {
+  return { format: 'deutsch-trainer', version: extras ? 3 : 2, scope, progress, ...extras };
 }
 
 export function validateBackup(input: unknown) {
@@ -59,7 +95,7 @@ export function validateBackup(input: unknown) {
   if (!input || typeof input !== 'object') throw new Error(invalid);
   const { format, version, scope: savedScope, progress } =
     input as Partial<Omit<ReturnType<typeof makeBackup>, 'scope'> & { scope: Scope | 'priority' }>;
-  if (format !== 'deutsch-trainer' || (version !== 1 && version !== 2)
+  if (format !== 'deutsch-trainer' || (version !== 1 && version !== 2 && version !== 3)
     || !Array.isArray(progress) || progress.length > (ids.size + legacy.size) * exerciseTypes.length) throw new Error(invalid);
   const scope = version === 1 && savedScope === 'priority' ? 'all' : savedScope;
   if (scope === undefined || scope === 'priority' || !scopes.includes(scope) || (version === 1 && scope !== 'all')) throw new Error(invalid);
@@ -69,7 +105,7 @@ export function validateBackup(input: unknown) {
     const { id, exercise, correct, incorrect, streak, priority, last, due } = row;
     const key = JSON.stringify([id, exercise]);
     const known = legacy.has(id) ? legacyExerciseTypes.some(type => type === exercise)
-      : version === 2 && ids.has(id) && exerciseTypes.includes(exercise)
+      : version !== 1 && ids.has(id) && exerciseTypes.includes(exercise)
         && !['prep-choice', 'prep-input', 'case'].includes(exercise);
     if (!known || seen.has(key)
       || ![correct, incorrect, streak, priority, last, due].every(n => Number.isSafeInteger(n) && n >= 0 && n < 8.64e15)
@@ -77,5 +113,24 @@ export function validateBackup(input: unknown) {
     seen.add(key);
     return { id, exercise, correct, incorrect, streak, priority, last, due };
   });
-  return { scope, progress: validated };
+  const extras = input as Partial<Extras>;
+  const constructionScope = version === 1 ? savedScope as 'priority' | 'all' : extras.constructionScope;
+  if (version === 3 && constructionScope !== 'priority' && constructionScope !== 'all') throw new Error(invalid);
+  const personal = version === 3 ? extras.personal : [];
+  const cards = version === 3 ? extras.cards : [];
+  if (!Array.isArray(personal) || !Array.isArray(cards)) throw new Error(invalid);
+  const wordIds = new Set<string>();
+  for (const word of personal) {
+    if (!word || typeof word.id !== 'string' || !personalId(word.id) || wordIds.has(word.id)
+      || ![word.de, word.uk].every(text => typeof text === 'string' && text.trim().length > 0 && text.length <= 200)) throw new Error(invalid);
+    wordIds.add(word.id);
+  }
+  const cardIds = new Set<string>();
+  for (const row of cards) {
+    if (!row || (!ids.has(row.id) && !wordIds.has(row.id)) || cardIds.has(row.id) || !ratings.includes(row.rating)
+      || ![row.last, row.due, row.streak].every(value => Number.isSafeInteger(value) && value >= 0)
+      || row.due < row.last || row.difficult !== (row.rating !== 'known')) throw new Error(invalid);
+    cardIds.add(row.id);
+  }
+  return { version, scope, progress: validated, constructionScope, personal, cards };
 }

@@ -9,6 +9,7 @@ export default defineConfig({
       output: {
         manualChunks: {
           react: ['react', 'react-dom/client'],
+          vocabulary: ['./src/vocabulary.ts', './src/constructions.ts'],
         },
       },
     },
