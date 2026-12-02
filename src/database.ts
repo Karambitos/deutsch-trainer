@@ -2,7 +2,7 @@ import Dexie, { type Table } from 'dexie';
 import { exerciseTypes, legacyExerciseTypes, schedule, type Exercise, type Progress } from './review';
 import { scopes, vocabulary, type Scope } from './vocabulary';
 import { vocabulary as constructions } from './constructions';
-import { cardDirections, directionalCards, personalId, ratings, scheduleCard, type CardDirection, type CardProgress, type LegacyCardProgress, type PersonalWord, type Rating } from './flashcardReview';
+import { cardDirections, directionalCards, personalExampleLimit, personalId, ratings, scheduleCard, type CardDirection, type CardProgress, type LegacyCardProgress, type PersonalWord, type Rating } from './flashcardReview';
 
 export type Module = 'constructions' | 'irregular' | 'flashcards';
 type Setting = Scope | 'priority';
@@ -130,6 +130,11 @@ export function validateBackup(input: unknown) {
   for (const word of personal) {
     if (!word || typeof word.id !== 'string' || !personalId(word.id) || wordIds.has(word.id)
       || ![word.de, word.uk].every(text => typeof text === 'string' && text.trim().length > 0 && text.length <= 200)) throw new Error(invalid);
+    if (word.example !== undefined) {
+      const example = word.example;
+      const valid = (text: unknown) => typeof text === 'string' && text.trim().length > 0 && text.length <= personalExampleLimit;
+      if (!example || !valid(example.de) || (example.uk !== undefined && !valid(example.uk))) throw new Error(invalid);
+    }
     wordIds.add(word.id);
   }
   const cardIds = new Set<string>();

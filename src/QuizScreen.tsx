@@ -83,7 +83,7 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
               </Button>}
             </Stack>
           )}
-          {assessment && <Alert severity="info">
+          {assessment && !done && <Alert severity="info">
             <Typography lang="de">{question.answers[0]}</Typography>
             Порівняй зміст, порядок слів і граматику. Можливі інші правильні формулювання.
           </Alert>}
@@ -96,10 +96,14 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
               : correct ? 'Правильно!' : `Відповідь: ${question.answers.join(' / ')}`}
             {!correct && question.rule && <Typography>{question.rule}</Typography>}
             {!self && question.answers.length > 1 && correct && <Typography>{question.answers.join(' / ')}</Typography>}
-            {!self && question.example && <Typography lang="de">{question.example.de}</Typography>}
-            {'forms' in question.entry
-              ? <VerbForms entry={question.entry} />
-              : <Typography lang="de">{question.entry.exampleDe}</Typography>}
+            {question.example ? <>
+              <Typography lang="de">{question.example.de}</Typography>
+              <Typography>{question.example.uk}</Typography>
+            </> : !('forms' in question.entry) && <>
+              <Typography lang="de">{self ? question.answers[0] : question.entry.exampleDe}</Typography>
+              <Typography>{self ? question.prompt : question.entry.exampleUk}</Typography>
+            </>}
+            {'forms' in question.entry && <VerbForms entry={question.entry} />}
           </Alert>}
           {done && <Button variant="contained" onClick={next}>{index + 1 === count ? 'Підсумок' : 'Далі'}</Button>}
         </Stack>

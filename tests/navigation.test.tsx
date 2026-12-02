@@ -30,7 +30,7 @@ it('persists the selected CEFR scope and returns from dictionary and quiz', asyn
   expect(screen.getByText('струменіти · текти · точитися')).toBeTruthy();
   expect(screen.getByText('В оригіналі є позначка для перевірки. У вправах використано уточнений переклад.')).toBeTruthy();
   fireEvent.click(screen.getByRole('button', { name: 'Назад' }));
-  expect((screen.getByRole('button', { name: /5\. Реальні речення/ }) as HTMLButtonElement).disabled).toBe(true);
+  expect((screen.getByRole('button', { name: /5\. Реальні речення/ }) as HTMLButtonElement).disabled).toBe(false);
   fireEvent.click(screen.getByRole('button', { name: /1\. Значення/ }));
   expect(screen.getByRole('progressbar')).toBeTruthy();
   fireEvent.click(screen.getByRole('button', { name: 'Назад' }));
@@ -79,11 +79,14 @@ it('reveals all forms on a flashcard and conceals them on the next card', async 
 it.each([true, false])('shows variant forms only after a form exercise is answered (correct: %s)', async correct => {
   const entry = scoped('all').find(item => item.id === 'verb-erschrecken')!;
   const save = vi.fn(async (_ok: boolean) => {});
+  const example = entry.examples[0];
   render(<Quiz question={{
-    entry, type: 'perfect', prompt: entry.de, answers: ['sein erschrocken', 'haben erschreckt'],
+    entry, example, type: 'perfect', prompt: entry.de, answers: ['sein erschrocken', 'haben erschreckt'],
   }} index={0} count={1} title="Perfekt" save={save} next={vi.fn()} />);
   expect(screen.queryByLabelText('Форми дієслова')).toBeNull();
   expect(screen.queryByText(/erschrocken/)).toBeNull();
+  expect(screen.queryByText(example.de)).toBeNull();
+  expect(screen.queryByText(example.uk)).toBeNull();
   fireEvent.change(screen.getByRole('textbox', { name: 'Твоя відповідь' }), {
     target: { value: correct ? 'sein erschrocken' : 'haben erschrocken' },
   });
@@ -91,6 +94,8 @@ it.each([true, false])('shows variant forms only after a form exercise is answer
   const forms = within(await screen.findByLabelText('Форми дієслова'));
   expect(forms.getByText('ist erschrocken / hat erschreckt')).toBeTruthy();
   expect(forms.getByText('Präsens (er/sie/es)')).toBeTruthy();
+  expect(screen.getByText(example.de)).toBeTruthy();
+  expect(screen.getByText(example.uk)).toBeTruthy();
   expect(save).toHaveBeenCalledWith(correct);
 });
 
@@ -99,9 +104,13 @@ it('edits a personal card, limits its retry, and confirms deletion', async () =>
   fireEvent.click(await screen.findByRole('button', { name: 'Особистий словник' }));
   fireEvent.change(screen.getByRole('textbox', { name: 'Німецьке слово' }), { target: { value: 'der Termin' } });
   fireEvent.change(screen.getByRole('textbox', { name: 'Український переклад' }), { target: { value: 'запис' } });
+  fireEvent.change(screen.getByRole('textbox', { name: 'Приклад німецькою' }), { target: { value: 'Der Termin ist morgen.' } });
+  fireEvent.change(screen.getByRole('textbox', { name: 'Переклад прикладу' }), { target: { value: 'Зустріч завтра.' } });
   fireEvent.click(screen.getByRole('button', { name: 'Додати слово' }));
   await screen.findByText('der Termin');
   fireEvent.click(await screen.findByRole('button', { name: 'Редагувати' }));
+  expect((screen.getByRole('textbox', { name: 'Приклад німецькою' }) as HTMLTextAreaElement).value).toBe('Der Termin ist morgen.');
+  fireEvent.change(screen.getByRole('textbox', { name: 'Переклад прикладу' }), { target: { value: 'Завтра зустріч.' } });
   fireEvent.change(screen.getByRole('textbox', { name: 'Український переклад' }), { target: { value: 'зустріч' } });
   fireEvent.click(screen.getByRole('button', { name: 'Зберегти зміни' }));
   await screen.findByText('зустріч');
@@ -114,6 +123,8 @@ it('edits a personal card, limits its retry, and confirms deletion', async () =>
   for (let attempt = 0; attempt < 2; attempt++) {
     fireEvent.click(await screen.findByRole('button', { name: 'Показати відповідь' }));
     expect(screen.getByText('зустріч')).toBeTruthy();
+    expect(screen.getByText('Der Termin ist morgen.')).toBeTruthy();
+    expect(screen.getByText('Завтра зустріч.')).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Не знаю' }));
   }
   await screen.findByRole('heading', { name: 'Підсумок карток' });
@@ -151,7 +162,7 @@ it('interpolates the selected module in the reset confirmation', async () => {
   expect(within(screen.getByRole('dialog')).getByText('Прогрес модуля «Словникові картки» буде видалено з цього пристрою.')).toBeTruthy();
 });
 
-it('rotates reverse prompts and source examples across sessions', async () => {
+it('rotates reverse prompts and original and authored examples across sessions', async () => {
   await db.rateCard('verb-spielen', 'uk-de', 'hard', 0, false);
   render(<App />);
   fireEvent.click(await screen.findByRole('button', { name: 'Словникові картки' }));
@@ -163,15 +174,15 @@ it('rotates reverse prompts and source examples across sessions', async () => {
   const entry = scoped('all').find(item => item.id === 'verb-spielen')!;
   const prompts = [entry.translations.primary, entry.translations.alternatives[0]];
   expect(prompts[1]).toBeTruthy();
-  expect(entry.examples).toHaveLength(2);
+  expect(entry.examples).toHaveLength(5);
   for (const [index, example] of entry.examples.entries()) {
     fireEvent.click(screen.getByRole('button', { name: 'Почати картки' }));
-    expect(screen.getByRole('heading', { name: prompts[index] })).toBeTruthy();
+    expect(screen.getByRole('heading', { name: prompts[index % prompts.length] })).toBeTruthy();
     expect(screen.queryByText(example.de)).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'Показати відповідь' }));
     expect(screen.getByText(example.de)).toBeTruthy();
     expect(screen.getByText(example.uk)).toBeTruthy();
-    expect(screen.queryByText(entry.examples[1 - index].de)).toBeNull();
+    for (const other of entry.examples.filter(item => item.id !== example.id)) expect(screen.queryByText(other.de)).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'Важко' }));
     fireEvent.click(await screen.findByRole('button', { name: 'Нова сесія' }));
   }

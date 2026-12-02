@@ -20,7 +20,20 @@ const runtime = bundles.join(' ');
 for (const term of ['verb-sinken', 'verb-rinnen', 'verb-spielen-example-02']) {
   assert.ok(runtime.includes(term), `Missing bundled vocabulary: ${term}`);
 }
+const exampleFiles = await readdir('vocabulary/examples');
+const authoredIds = new Set();
+for (const file of exampleFiles.filter(name => name.endsWith('.json'))) {
+  const groups = JSON.parse(await readFile('vocabulary/examples/' + file, 'utf8'));
+  for (const examples of Object.values(groups)) {
+    for (const { id } of examples) {
+      assert.ok(!authoredIds.has(id), `Duplicate authored example ID: ${id}`);
+      authoredIds.add(id);
+      assert.ok(runtime.includes(JSON.stringify(id)), `Missing precached example: ${id}`);
+    }
+  }
+}
+assert.equal(authoredIds.size, 567);
 for (const term of ['vocabulary.raw.json', 'vocabulary-audit.md', 'originalText']) {
   assert.ok(!runtime.includes(term), `Unexpected source payload: ${term}`);
 }
-console.log('PWA manifest and precache verified.');
+console.log('PWA manifest, precache, and all 567 authored example IDs verified.');

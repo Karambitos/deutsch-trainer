@@ -7,6 +7,11 @@ import c2 from '../vocabulary/C2.json';
 import unclassified from '../vocabulary/unclassified.json';
 import index from '../vocabulary/index.json';
 
+const authoredFiles = import.meta.glob<Record<string, Example[]>>('../vocabulary/examples/*.json', {
+  eager: true, import: 'default',
+});
+const authoredById = Object.assign({}, ...Object.values(authoredFiles)) as Record<string, Example[]>;
+
 export const cefrLevels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
 type Level = typeof cefrLevels[number];
 export type Scope = 'all' | 'unclassified' | Level;
@@ -62,6 +67,24 @@ const corrections: Record<string, string[]> = {
   'verb-rinnen': ['струменіти', 'текти', 'точитися'],
 };
 
+function mergeExamples(source: Example[], authored: Example[]) {
+  const seen = new Set(source.map(example => sentenceKey(example.de)));
+  return [...source, ...authored.filter(example => {
+    const key = sentenceKey(example.de);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  })];
+}
+
+function sentenceKey(sentence: string) {
+  return sentence.normalize('NFC').trim().replace(/\s+/gu, ' ').replace(/[.!?]+$/, '').toLocaleLowerCase('de');
+}
+
+export function rotatingExample(examples: Entry['examples'], attempts: number): Example | undefined {
+  return examples.length ? examples[attempts % examples.length] : undefined;
+}
+
 function toEntry(entry: DatasetEntry, level: Level | null): Entry {
   const excluded = new Set(entry.corrections.filter(item => item.field === 'translation').map(item => item.sourceValue));
   const { primary, alternatives } = entry.translations;
@@ -69,7 +92,8 @@ function toEntry(entry: DatasetEntry, level: Level | null): Entry {
   const translations = corrections[entry.id] ?? [...new Set([primary, ...alternatives])].filter(text => !excluded.has(text));
   const { id, de, forms, formVariants, separablePrefix, reflexive, examples, reverseTranslationWarnings, source } = entry;
   return {
-    id, de, level, forms, formVariants, separablePrefix, reflexive, examples, reverseTranslationWarnings,
+    id, de, level, forms, formVariants, separablePrefix, reflexive,
+    examples: mergeExamples(examples, authoredById[id] ?? []), reverseTranslationWarnings,
     translations: { source: entry.translations.source, primary: translations[0], alternatives: translations.slice(1) },
     needsReview: entry.needsReview, reviewReasons: entry.reviewReasons, corrections: entry.corrections,
     source: { pages: source.pages, rawIds: source.rawIds },

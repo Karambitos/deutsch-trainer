@@ -1,0 +1,1597 @@
+{
+  "verb-befehlen": [
+    {
+      "id": "verb-befehlen-authored-praesens",
+      "de": "Der Chef befiehlt ihm zu warten.",
+      "uk": "Керівник наказує йому чекати.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-befehlen-authored-praeteritum",
+      "de": "Der Offizier befahl den Rückzug.",
+      "uk": "Офіцер наказав відступити.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-befehlen-authored-perfekt",
+      "de": "Wer hat dir das befohlen?",
+      "uk": "Хто тобі це наказав?",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-beissen": [
+    {
+      "id": "verb-beissen-authored-praesens",
+      "de": "Der Hund beißt nicht.",
+      "uk": "Собака не кусається.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-beissen-authored-praeteritum",
+      "de": "Sie biss in den Apfel.",
+      "uk": "Вона надкусила яблуко.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-beissen-authored-perfekt",
+      "de": "Eine Mücke hat mich gebissen.",
+      "uk": "Мене вкусив комар.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-binden": [
+    {
+      "id": "verb-binden-authored-praesens",
+      "de": "Ich binde meine Schuhe.",
+      "uk": "Я зав'язую шнурки.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-binden-authored-praeteritum",
+      "de": "Er band das Paket mit einer Schnur.",
+      "uk": "Він перев'язав посилку мотузкою.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-binden-authored-perfekt",
+      "de": "Sie hat einen Blumenstrauß gebunden.",
+      "uk": "Вона склала букет.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-brechen": [
+    {
+      "id": "verb-brechen-authored-praesens",
+      "de": "Das Eis bricht.",
+      "uk": "Лід тріскається.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-brechen-authored-praeteritum",
+      "de": "Er brach sich den Arm.",
+      "uk": "Він зламав руку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-brechen-authored-perfekt",
+      "de": "Sie hat ihr Versprechen gebrochen.",
+      "uk": "Вона порушила свою обіцянку.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-brennen": [
+    {
+      "id": "verb-brennen-authored-praesens",
+      "de": "Die Kerze brennt.",
+      "uk": "Свічка горить.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-brennen-authored-praeteritum",
+      "de": "Das Haus brannte.",
+      "uk": "Будинок горів.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-brennen-authored-perfekt",
+      "de": "Das Licht hat die ganze Nacht gebrannt.",
+      "uk": "Світло горіло всю ніч.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-empfehlen": [
+    {
+      "id": "verb-empfehlen-authored-praesens",
+      "de": "Welches Restaurant empfiehlst du mir?",
+      "uk": "Який ресторан ти мені порадиш?",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-empfehlen-authored-praeteritum",
+      "de": "Der Arzt empfahl mir mehr Bewegung.",
+      "uk": "Лікар порадив мені більше рухатися.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-empfehlen-authored-perfekt",
+      "de": "Mein Kollege hat mir diese App empfohlen.",
+      "uk": "Мій колега порекомендував мені цей застосунок.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-erschrecken": [
+    {
+      "id": "verb-erschrecken-authored-praesens",
+      "de": "Das Kind erschrickt bei jedem Geräusch.",
+      "uk": "Дитина лякається кожного звуку.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-erschrecken-authored-praeteritum",
+      "de": "Sie erschrak bei dem Knall.",
+      "uk": "Вона злякалася гучного звуку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-erschrecken-authored-perfekt",
+      "de": "Du hast mich erschreckt.",
+      "uk": "Ти мене налякав.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fliehen": [
+    {
+      "id": "verb-fliehen-authored-praesens",
+      "de": "Die Menschen fliehen vor dem Feuer.",
+      "uk": "Люди тікають від вогню.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fliehen-authored-praeteritum",
+      "de": "Der Dieb floh.",
+      "uk": "Злодій утік.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fliehen-authored-perfekt",
+      "de": "Die Familie ist aus dem Land geflohen.",
+      "uk": "Родина втекла з країни.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fliessen": [
+    {
+      "id": "verb-fliessen-authored-praesens",
+      "de": "Das Wasser fließt langsam.",
+      "uk": "Вода тече повільно.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fliessen-authored-praeteritum",
+      "de": "Der Fluss floss durch das Tal.",
+      "uk": "Річка текла долиною.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fliessen-authored-perfekt",
+      "de": "Viel Wasser ist in den Keller geflossen.",
+      "uk": "Багато води затекло в підвал.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fressen": [
+    {
+      "id": "verb-fressen-authored-praesens",
+      "de": "Die Katze frisst ihr Futter.",
+      "uk": "Кішка їсть свій корм.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fressen-authored-praeteritum",
+      "de": "Der Hund fraß alles.",
+      "uk": "Собака з'їв усе.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fressen-authored-perfekt",
+      "de": "Das Pferd hat Heu gefressen.",
+      "uk": "Кінь їв сіно.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-frieren": [
+    {
+      "id": "verb-frieren-authored-praesens",
+      "de": "Ich friere ohne Jacke.",
+      "uk": "Я мерзну без куртки.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-frieren-authored-praeteritum",
+      "de": "Wir froren an der Haltestelle.",
+      "uk": "Ми мерзли на зупинці.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-frieren-authored-perfekt",
+      "de": "Ich habe die ganze Nacht gefroren.",
+      "uk": "Я мерз усю ніч.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-gelingen": [
+    {
+      "id": "verb-gelingen-authored-praesens",
+      "de": "Der Kuchen gelingt dir bestimmt.",
+      "uk": "Пиріг тобі неодмінно вдасться.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gelingen-authored-praeteritum",
+      "de": "Der Versuch gelang.",
+      "uk": "Спроба вдалася.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gelingen-authored-perfekt",
+      "de": "Die Reparatur ist gelungen.",
+      "uk": "Ремонт вдався.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-gelten": [
+    {
+      "id": "verb-gelten-authored-praesens",
+      "de": "Das Ticket gilt bis morgen.",
+      "uk": "Квиток дійсний до завтра.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gelten-authored-praeteritum",
+      "de": "Die Regel galt für alle.",
+      "uk": "Правило діяло для всіх.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gelten-authored-perfekt",
+      "de": "Er hat als Experte gegolten.",
+      "uk": "Його вважали експертом.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-geniessen": [
+    {
+      "id": "verb-geniessen-authored-praesens",
+      "de": "Wir genießen die Sonne.",
+      "uk": "Ми насолоджуємося сонцем.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-geniessen-authored-praeteritum",
+      "de": "Sie genoss die Ruhe.",
+      "uk": "Вона насолоджувалася спокоєм.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-geniessen-authored-perfekt",
+      "de": "Ich habe den Urlaub genossen.",
+      "uk": "Я насолодився відпусткою.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-geschehen": [
+    {
+      "id": "verb-geschehen-authored-praesens",
+      "de": "Was geschieht hier?",
+      "uk": "Що тут відбувається?",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-geschehen-authored-praeteritum",
+      "de": "Der Unfall geschah gestern.",
+      "uk": "Аварія сталася вчора.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-geschehen-authored-perfekt",
+      "de": "Was ist geschehen?",
+      "uk": "Що сталося?",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-giessen": [
+    {
+      "id": "verb-giessen-authored-praesens",
+      "de": "Ich gieße die Blumen.",
+      "uk": "Я поливаю квіти.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-giessen-authored-praeteritum",
+      "de": "Sie goss Wasser ins Glas.",
+      "uk": "Вона налила воду в склянку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-giessen-authored-perfekt",
+      "de": "Er hat die Pflanzen gegossen.",
+      "uk": "Він полив рослини.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-gleichen": [
+    {
+      "id": "verb-gleichen-authored-praesens",
+      "de": "Das Kind gleicht seinem Vater.",
+      "uk": "Дитина схожа на свого батька.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gleichen-authored-praeteritum",
+      "de": "Das Bild glich einem Foto.",
+      "uk": "Картина нагадувала фотографію.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gleichen-authored-perfekt",
+      "de": "Die beiden Entwürfe haben einander geglichen.",
+      "uk": "Обидва проєкти були схожі один на одного.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-graben": [
+    {
+      "id": "verb-graben-authored-praesens",
+      "de": "Der Hund gräbt ein Loch.",
+      "uk": "Собака копає яму.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-graben-authored-praeteritum",
+      "de": "Er grub im Garten.",
+      "uk": "Він копав у саду.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-graben-authored-perfekt",
+      "de": "Wir haben einen Graben gegraben.",
+      "uk": "Ми викопали канаву.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-greifen": [
+    {
+      "id": "verb-greifen-authored-praesens",
+      "de": "Sie greift nach dem Handy.",
+      "uk": "Вона тягнеться до телефона.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-greifen-authored-praeteritum",
+      "de": "Er griff nach meiner Hand.",
+      "uk": "Він потягнувся до моєї руки.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-greifen-authored-perfekt",
+      "de": "Ich habe in die falsche Schublade gegriffen.",
+      "uk": "Я поліз не в ту шухляду.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-halten": [
+    {
+      "id": "verb-halten-authored-praesens",
+      "de": "Ich halte die Tür offen.",
+      "uk": "Я тримаю двері відчиненими.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-halten-authored-praeteritum",
+      "de": "Der Bus hielt an der Haltestelle.",
+      "uk": "Автобус зупинився на зупинці.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-halten-authored-perfekt",
+      "de": "Er hat sein Wort gehalten.",
+      "uk": "Він дотримав слова.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-haengen": [
+    {
+      "id": "verb-haengen-authored-praesens",
+      "de": "Das Bild hängt an der Wand.",
+      "uk": "Картина висить на стіні.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-haengen-authored-praeteritum",
+      "de": "Die Jacke hing an der Tür.",
+      "uk": "Куртка висіла на дверях.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-haengen-authored-perfekt",
+      "de": "Ich habe das Bild an die Wand gehängt.",
+      "uk": "Я повісив картину на стіну.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-heben": [
+    {
+      "id": "verb-heben-authored-praesens",
+      "de": "Er hebt die Kiste an.",
+      "uk": "Він піднімає ящик.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-heben-authored-praeteritum",
+      "de": "Sie hob die Hand.",
+      "uk": "Вона підняла руку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-heben-authored-perfekt",
+      "de": "Wir haben den Tisch gehoben.",
+      "uk": "Ми підняли стіл.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-klingen": [
+    {
+      "id": "verb-klingen-authored-praesens",
+      "de": "Das klingt gut.",
+      "uk": "Це звучить добре.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-klingen-authored-praeteritum",
+      "de": "Seine Stimme klang müde.",
+      "uk": "Його голос звучав втомлено.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-klingen-authored-perfekt",
+      "de": "Das hat überzeugend geklungen.",
+      "uk": "Це звучало переконливо.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-lassen": [
+    {
+      "id": "verb-lassen-authored-praesens",
+      "de": "Ich lasse das Auto hier.",
+      "uk": "Я залишаю автомобіль тут.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-lassen-authored-praeteritum",
+      "de": "Er ließ mich in Ruhe.",
+      "uk": "Він залишив мене в спокої.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-lassen-authored-perfekt",
+      "de": "Ich habe das Auto reparieren lassen.",
+      "uk": "Я віддав автомобіль у ремонт.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-leiden": [
+    {
+      "id": "verb-leiden-authored-praesens",
+      "de": "Sie leidet unter Stress.",
+      "uk": "Вона страждає від стресу.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-leiden-authored-praeteritum",
+      "de": "Er litt unter Schmerzen.",
+      "uk": "Він страждав від болю.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-leiden-authored-perfekt",
+      "de": "Wir haben unter der Hitze gelitten.",
+      "uk": "Ми страждали від спеки.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-leihen": [
+    {
+      "id": "verb-leihen-authored-praesens",
+      "de": "Ich leihe dir mein Fahrrad.",
+      "uk": "Я позичаю тобі свій велосипед.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-leihen-authored-praeteritum",
+      "de": "Sie lieh mir ein Buch.",
+      "uk": "Вона позичила мені книжку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-leihen-authored-perfekt",
+      "de": "Ich habe mir ein Auto geliehen.",
+      "uk": "Я взяв автомобіль напрокат.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-luegen": [
+    {
+      "id": "verb-luegen-authored-praesens",
+      "de": "Er lügt nie.",
+      "uk": "Він ніколи не бреше.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-luegen-authored-praeteritum",
+      "de": "Sie log aus Angst.",
+      "uk": "Вона збрехала зі страху.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-luegen-authored-perfekt",
+      "de": "Du hast mich angelogen.",
+      "uk": "Ти мені збрехав.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-meiden": [
+    {
+      "id": "verb-meiden-authored-praesens",
+      "de": "Ich meide große Menschenmengen.",
+      "uk": "Я уникаю великих скупчень людей.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-meiden-authored-praeteritum",
+      "de": "Er mied den Kontakt.",
+      "uk": "Він уникав контакту.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-meiden-authored-perfekt",
+      "de": "Sie hat diese Straße gemieden.",
+      "uk": "Вона уникала цієї вулиці.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-messen": [
+    {
+      "id": "verb-messen-authored-praesens",
+      "de": "Ich messe die Temperatur.",
+      "uk": "Я вимірюю температуру.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-messen-authored-praeteritum",
+      "de": "Er maß die Länge des Tisches.",
+      "uk": "Він виміряв довжину столу.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-messen-authored-perfekt",
+      "de": "Der Arzt hat meinen Blutdruck gemessen.",
+      "uk": "Лікар виміряв мій тиск.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-raten": [
+    {
+      "id": "verb-raten-authored-praesens",
+      "de": "Ich rate dir zur Vorsicht.",
+      "uk": "Я раджу тобі бути обережним.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-raten-authored-praeteritum",
+      "de": "Sie riet mir zu einer Pause.",
+      "uk": "Вона порадила мені зробити перерву.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-raten-authored-perfekt",
+      "de": "Der Arzt hat mir dazu geraten.",
+      "uk": "Лікар мені це порадив.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-reiben": [
+    {
+      "id": "verb-reiben-authored-praesens",
+      "de": "Ich reibe den Käse.",
+      "uk": "Я натираю сир.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-reiben-authored-praeteritum",
+      "de": "Das Kind rieb sich die Augen.",
+      "uk": "Дитина потерла очі.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-reiben-authored-perfekt",
+      "de": "Sie hat die Karotten gerieben.",
+      "uk": "Вона натерла моркву.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-reiten": [
+    {
+      "id": "verb-reiten-authored-praesens",
+      "de": "Sie reitet jeden Sonntag.",
+      "uk": "Вона їздить верхи щонеділі.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-reiten-authored-praeteritum",
+      "de": "Er ritt durch den Wald.",
+      "uk": "Він їхав верхи лісом.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-reiten-authored-perfekt",
+      "de": "Wir sind zum See geritten.",
+      "uk": "Ми доїхали верхи до озера.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schaffen": [
+    {
+      "id": "verb-schaffen-authored-praesens",
+      "de": "Die Firma schafft neue Arbeitsplätze.",
+      "uk": "Компанія створює нові робочі місця.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schaffen-authored-praeteritum",
+      "de": "Der Künstler schuf ein Meisterwerk.",
+      "uk": "Митець створив шедевр.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schaffen-authored-perfekt",
+      "de": "Das Team hat eine gute Lösung geschaffen.",
+      "uk": "Команда створила вдале рішення.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-scheiden": [
+    {
+      "id": "verb-scheiden-authored-praesens",
+      "de": "Der Fluss scheidet die beiden Gebiete voneinander.",
+      "uk": "Річка відділяє дві території одна від одної.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-scheiden-authored-praeteritum",
+      "de": "Er schied aus dem Verein.",
+      "uk": "Він вийшов із клубу.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-scheiden-authored-perfekt",
+      "de": "Sie ist aus dem Dienst geschieden.",
+      "uk": "Вона залишила службу.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-scheinen": [
+    {
+      "id": "verb-scheinen-authored-praesens",
+      "de": "Die Sonne scheint.",
+      "uk": "Сонце світить.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-scheinen-authored-praeteritum",
+      "de": "Er schien müde zu sein.",
+      "uk": "Здавалося, він втомився.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-scheinen-authored-perfekt",
+      "de": "Die Sonne hat den ganzen Tag geschienen.",
+      "uk": "Сонце світило весь день.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schieben": [
+    {
+      "id": "verb-schieben-authored-praesens",
+      "de": "Ich schiebe den Kinderwagen.",
+      "uk": "Я штовхаю дитячий візок.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schieben-authored-praeteritum",
+      "de": "Er schob den Tisch zur Seite.",
+      "uk": "Він посунув стіл убік.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schieben-authored-perfekt",
+      "de": "Wir haben das Auto geschoben.",
+      "uk": "Ми штовхали автомобіль.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schiessen": [
+    {
+      "id": "verb-schiessen-authored-praesens",
+      "de": "Der Spieler schießt aufs Tor.",
+      "uk": "Гравець б'є по воротах.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schiessen-authored-praeteritum",
+      "de": "Er schoss ein Tor.",
+      "uk": "Він забив гол.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schiessen-authored-perfekt",
+      "de": "Sie hat zwei Tore geschossen.",
+      "uk": "Вона забила два голи.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schlagen": [
+    {
+      "id": "verb-schlagen-authored-praesens",
+      "de": "Mein Herz schlägt schnell.",
+      "uk": "Моє серце б'ється швидко.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schlagen-authored-praeteritum",
+      "de": "Er schlug mit der Faust auf den Tisch.",
+      "uk": "Він ударив кулаком по столу.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schlagen-authored-perfekt",
+      "de": "Unsere Mannschaft hat den Gegner geschlagen.",
+      "uk": "Наша команда перемогла суперника.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schmeissen": [
+    {
+      "id": "verb-schmeissen-authored-praesens",
+      "de": "Er schmeißt alte Sachen weg.",
+      "uk": "Він викидає старі речі.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schmeissen-authored-praeteritum",
+      "de": "Sie schmiss den Ball ins Wasser.",
+      "uk": "Вона кинула м'яч у воду.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schmeissen-authored-perfekt",
+      "de": "Ich habe den Müll weggeschmissen.",
+      "uk": "Я викинув сміття.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schneiden": [
+    {
+      "id": "verb-schneiden-authored-praesens",
+      "de": "Ich schneide das Brot.",
+      "uk": "Я нарізаю хліб.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schneiden-authored-praeteritum",
+      "de": "Sie schnitt sich in den Finger.",
+      "uk": "Вона порізала палець.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schneiden-authored-perfekt",
+      "de": "Er hat das Gemüse geschnitten.",
+      "uk": "Він нарізав овочі.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schreien": [
+    {
+      "id": "verb-schreien-authored-praesens",
+      "de": "Das Baby schreit.",
+      "uk": "Немовля кричить.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schreien-authored-praeteritum",
+      "de": "Er schrie um Hilfe.",
+      "uk": "Він кричав, кличучи на допомогу.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schreien-authored-perfekt",
+      "de": "Das Kind hat laut geschrien.",
+      "uk": "Дитина голосно кричала.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-senden": [
+    {
+      "id": "verb-senden-authored-praesens",
+      "de": "Der Sender sendet Nachrichten.",
+      "uk": "Канал транслює новини.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-senden-authored-praeteritum",
+      "de": "Die Station sendete ein Signal.",
+      "uk": "Станція передала сигнал.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-senden-authored-perfekt",
+      "de": "Ich habe dir eine Nachricht gesendet.",
+      "uk": "Я надіслав тобі повідомлення.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-sinken": [
+    {
+      "id": "verb-sinken-authored-praesens",
+      "de": "Die Temperatur sinkt.",
+      "uk": "Температура знижується.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sinken-authored-praeteritum",
+      "de": "Das Schiff sank.",
+      "uk": "Корабель затонув.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sinken-authored-perfekt",
+      "de": "Die Preise sind gesunken.",
+      "uk": "Ціни знизилися.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-springen": [
+    {
+      "id": "verb-springen-authored-praesens",
+      "de": "Das Kind springt ins Wasser.",
+      "uk": "Дитина стрибає у воду.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-springen-authored-praeteritum",
+      "de": "Der Hund sprang über den Zaun.",
+      "uk": "Собака перестрибнув через паркан.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-springen-authored-perfekt",
+      "de": "Sie ist vor Freude gesprungen.",
+      "uk": "Вона стрибала від радості.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-stehlen": [
+    {
+      "id": "verb-stehlen-authored-praesens",
+      "de": "Jemand stiehlt Fahrräder.",
+      "uk": "Хтось краде велосипеди.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-stehlen-authored-praeteritum",
+      "de": "Der Dieb stahl meine Tasche.",
+      "uk": "Злодій украв мою сумку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-stehlen-authored-perfekt",
+      "de": "Jemand hat mein Handy gestohlen.",
+      "uk": "Хтось украв мій телефон.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-stinken": [
+    {
+      "id": "verb-stinken-authored-praesens",
+      "de": "Der Müll stinkt.",
+      "uk": "Сміття смердить.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-stinken-authored-praeteritum",
+      "de": "Es stank nach Rauch.",
+      "uk": "Тхнуло димом.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-stinken-authored-perfekt",
+      "de": "Die Schuhe haben gestunken.",
+      "uk": "Взуття смерділо.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-streiten": [
+    {
+      "id": "verb-streiten-authored-praesens",
+      "de": "Wir streiten uns selten.",
+      "uk": "Ми рідко сваримося.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-streiten-authored-praeteritum",
+      "de": "Sie stritten über Geld.",
+      "uk": "Вони сперечалися через гроші.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-streiten-authored-perfekt",
+      "de": "Ich habe mich mit ihm gestritten.",
+      "uk": "Я посварився з ним.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-tragen": [
+    {
+      "id": "verb-tragen-authored-praesens",
+      "de": "Ich trage eine Brille.",
+      "uk": "Я ношу окуляри.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-tragen-authored-praeteritum",
+      "de": "Er trug die Kiste nach oben.",
+      "uk": "Він відніс ящик нагору.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-tragen-authored-perfekt",
+      "de": "Sie hat ein rotes Kleid getragen.",
+      "uk": "Вона носила червону сукню.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-treten": [
+    {
+      "id": "verb-treten-authored-praesens",
+      "de": "Er tritt auf die Bremse.",
+      "uk": "Він натискає на гальмо.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-treten-authored-praeteritum",
+      "de": "Sie trat ins Zimmer.",
+      "uk": "Вона увійшла до кімнати.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-treten-authored-perfekt",
+      "de": "Ich bin in eine Pfütze getreten.",
+      "uk": "Я наступив у калюжу.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-truegen": [
+    {
+      "id": "verb-truegen-authored-praesens",
+      "de": "Der Schein trügt.",
+      "uk": "Зовнішність оманлива.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-truegen-authored-praeteritum",
+      "de": "Sein Gefühl trog ihn nicht.",
+      "uk": "Його відчуття його не обмануло.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-truegen-authored-perfekt",
+      "de": "Mein erster Eindruck hat getrogen.",
+      "uk": "Моє перше враження виявилося оманливим.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-verzeihen": [
+    {
+      "id": "verb-verzeihen-authored-praesens",
+      "de": "Ich verzeihe dir den Fehler.",
+      "uk": "Я пробачаю тобі помилку.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-verzeihen-authored-praeteritum",
+      "de": "Sie verzieh ihm die Lüge.",
+      "uk": "Вона пробачила йому брехню.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-verzeihen-authored-perfekt",
+      "de": "Er hat mir verziehen.",
+      "uk": "Він мені пробачив.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-weisen": [
+    {
+      "id": "verb-weisen-authored-praesens",
+      "de": "Das Schild weist den Weg.",
+      "uk": "Знак указує шлях.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-weisen-authored-praeteritum",
+      "de": "Er wies auf einen Fehler hin.",
+      "uk": "Він указав на помилку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-weisen-authored-perfekt",
+      "de": "Sie hat uns den Weg gewiesen.",
+      "uk": "Вона показала нам шлях.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-werben": [
+    {
+      "id": "verb-werben-authored-praesens",
+      "de": "Die Firma wirbt für ihr Produkt.",
+      "uk": "Компанія рекламує свій продукт.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-werben-authored-praeteritum",
+      "de": "Er warb um Unterstützung.",
+      "uk": "Він домагався підтримки.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-werben-authored-perfekt",
+      "de": "Sie hat für das Projekt geworben.",
+      "uk": "Вона рекламувала проєкт.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-wiegen": [
+    {
+      "id": "verb-wiegen-authored-praesens",
+      "de": "Das Paket wiegt zwei Kilo.",
+      "uk": "Посилка важить два кілограми.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-wiegen-authored-praeteritum",
+      "de": "Der Koffer wog zu viel.",
+      "uk": "Валіза важила забагато.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-wiegen-authored-perfekt",
+      "de": "Ich habe das Paket gewogen.",
+      "uk": "Я зважив посилку.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-zwingen": [
+    {
+      "id": "verb-zwingen-authored-praesens",
+      "de": "Niemand zwingt dich dazu.",
+      "uk": "Ніхто не змушує тебе до цього.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-zwingen-authored-praeteritum",
+      "de": "Der Regen zwang uns zur Umkehr.",
+      "uk": "Дощ змусив нас повернутися.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-zwingen-authored-perfekt",
+      "de": "Er hat mich zum Warten gezwungen.",
+      "uk": "Він змусив мене чекати.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "verb-bersten": [
+    {
+      "id": "verb-bersten-authored-praesens",
+      "de": "Das Rohr birst unter dem Druck.",
+      "uk": "Труба лопається під тиском.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bersten-authored-praeteritum",
+      "de": "Das Glas barst plötzlich.",
+      "uk": "Скло раптово тріснуло.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bersten-authored-perfekt",
+      "de": "Der Behälter ist geborsten.",
+      "uk": "Контейнер лопнув.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-bleichen": [
+    {
+      "id": "verb-bleichen-authored-praesens",
+      "de": "Die Sonne bleicht den Stoff.",
+      "uk": "Сонце вибілює тканину.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bleichen-authored-praeteritum",
+      "de": "Die Sonne bleichte die Vorhänge.",
+      "uk": "Сонце вибілило штори.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bleichen-authored-perfekt",
+      "de": "Das Licht hat den Stoff gebleicht.",
+      "uk": "Світло вибілило тканину.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-dreschen": [
+    {
+      "id": "verb-dreschen-authored-praesens",
+      "de": "Der Bauer drischt das Getreide.",
+      "uk": "Фермер молотить зерно.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-dreschen-authored-praeteritum",
+      "de": "Früher drosch man von Hand.",
+      "uk": "Раніше молотили вручну.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-dreschen-authored-perfekt",
+      "de": "Sie haben den Weizen gedroschen.",
+      "uk": "Вони обмолотили пшеницю.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-flechten": [
+    {
+      "id": "verb-flechten-authored-praesens",
+      "de": "Sie flicht einen Zopf.",
+      "uk": "Вона заплітає косу.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-flechten-authored-praeteritum",
+      "de": "Er flocht einen Korb.",
+      "uk": "Він сплів кошик.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-flechten-authored-perfekt",
+      "de": "Sie hat einen Kranz geflochten.",
+      "uk": "Вона сплела вінок.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-glimmen": [
+    {
+      "id": "verb-glimmen-authored-praesens",
+      "de": "Die Kohle glimmt noch.",
+      "uk": "Вугілля ще тліє.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-glimmen-authored-praeteritum",
+      "de": "Ein Funke glomm in der Asche.",
+      "uk": "Іскра тліла в попелі.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-glimmen-authored-perfekt",
+      "de": "Die Glut hat lange geglommen.",
+      "uk": "Жар довго тлів.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-hauen": [
+    {
+      "id": "verb-hauen-authored-praesens",
+      "de": "Er haut mit dem Hammer auf den Nagel.",
+      "uk": "Він б'є молотком по цвяху.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-hauen-authored-praeteritum",
+      "de": "Sie hieb mit der Axt ins Holz.",
+      "uk": "Вона вдарила сокирою по деревині.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-hauen-authored-perfekt",
+      "de": "Ich habe mir auf den Daumen gehauen.",
+      "uk": "Я вдарив себе по великому пальцю.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schelten": [
+    {
+      "id": "verb-schelten-authored-praesens",
+      "de": "Er schilt das Kind.",
+      "uk": "Він сварить дитину.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schelten-authored-praeteritum",
+      "de": "Sie schalt ihn wegen seiner Unachtsamkeit.",
+      "uk": "Вона сварила його за неуважність.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schelten-authored-perfekt",
+      "de": "Er hat mich deswegen gescholten.",
+      "uk": "Він насварив мене за це.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-scheren": [
+    {
+      "id": "verb-scheren-authored-praesens",
+      "de": "Der Bauer schert die Schafe.",
+      "uk": "Фермер стриже овець.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-scheren-authored-praeteritum",
+      "de": "Er schor das Schaf.",
+      "uk": "Він постриг вівцю.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-scheren-authored-perfekt",
+      "de": "Sie haben die Schafe geschoren.",
+      "uk": "Вони постригли овець.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-speien": [
+    {
+      "id": "verb-speien-authored-praesens",
+      "de": "Der Vulkan speit Lava.",
+      "uk": "Вулкан викидає лаву.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-speien-authored-praeteritum",
+      "de": "Der Vulkan spie Asche.",
+      "uk": "Вулкан викидав попіл.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-speien-authored-perfekt",
+      "de": "Der Vulkan hat Rauch und Asche gespien.",
+      "uk": "Вулкан викидав дим і попіл.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-stieben": [
+    {
+      "id": "verb-stieben-authored-praesens",
+      "de": "Die Funken stieben in alle Richtungen.",
+      "uk": "Іскри розлітаються навсібіч.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-stieben-authored-praeteritum",
+      "de": "Der Staub stob auf.",
+      "uk": "Пил злетів угору.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-stieben-authored-perfekt",
+      "de": "Die Funken sind davongestoben.",
+      "uk": "Іскри розлетілися.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-verdriessen": [
+    {
+      "id": "verb-verdriessen-authored-praesens",
+      "de": "Die Absage verdrießt ihn.",
+      "uk": "Відмова його засмучує.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-verdriessen-authored-praeteritum",
+      "de": "Das Ergebnis verdross sie.",
+      "uk": "Результат її засмутив.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-verdriessen-authored-perfekt",
+      "de": "Sein Verhalten hat mich verdrossen.",
+      "uk": "Його поведінка мене засмутила.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-weben": [
+    {
+      "id": "verb-weben-authored-praesens",
+      "de": "Sie webt einen Teppich.",
+      "uk": "Вона тче килим.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-weben-authored-praeteritum",
+      "de": "Er wob ein feines Tuch.",
+      "uk": "Він виткав тонке полотно.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-weben-authored-perfekt",
+      "de": "Sie hat den Stoff selbst gewebt.",
+      "uk": "Вона сама виткала тканину.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ]
+}

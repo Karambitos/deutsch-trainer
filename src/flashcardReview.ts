@@ -6,7 +6,8 @@ export const cardDirections = ['de-uk', 'uk-de'] as const;
 export type CardDirection = typeof cardDirections[number];
 export type LegacyCardProgress = { id: string; last: number; due: number; streak: number; difficult: boolean; rating: Rating };
 export type CardProgress = LegacyCardProgress & { direction: CardDirection; presentations: number };
-export type PersonalWord = { id: string; de: string; uk: string };
+export type PersonalWord = { id: string; de: string; uk: string; example?: { de: string; uk?: string } };
+export const personalExampleLimit = 500;
 export const personalId = (id: string) => /^personal-[a-f\d-]{36}$/.test(id);
 
 export function directionalCards(row: LegacyCardProgress): CardProgress[] {

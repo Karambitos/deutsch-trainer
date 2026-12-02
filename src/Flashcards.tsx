@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Alert, Button, MenuItem, Paper, Stack, TextField, Typography } from '@mui/material';
 import { db } from './database';
 import { eligibleCards, type CardDirection, type CardProgress, type PersonalWord, type Rating } from './flashcardReview';
-import { learningTranslations, scoped, scopes, type Scope } from './vocabulary';
+import { learningTranslations, rotatingExample, scoped, scopes, type Scope } from './vocabulary';
 import VerbForms from './VerbForms';
 import type { Direction } from './quiz';
 
@@ -69,7 +69,7 @@ export default function Flashcards() {
     const reverse = card.direction === 'uk-de';
     const translations = 'uk' in entry ? [entry.uk] : learningTranslations(entry);
     const prompt = translations[presentation % translations.length];
-    const example = 'examples' in entry && entry.examples.length ? entry.examples[presentation % entry.examples.length] : undefined;
+    const example = 'forms' in entry ? rotatingExample(entry.examples, presentation) : entry.example;
     return <Paper variant="outlined" sx={{ p: 2.5 }}>
       <Stack spacing={2}>
         {error && <Alert severity="error">{error}</Alert>}
@@ -80,7 +80,7 @@ export default function Flashcards() {
           {'forms' in entry && <VerbForms entry={entry} />}
           {example && <div>
             <Typography lang="de">{example.de}</Typography>
-            <Typography color="text.secondary">{example.uk}</Typography>
+            {example.uk && <Typography color="text.secondary">{example.uk}</Typography>}
           </div>}
           <Stack direction="row" flexWrap="wrap" gap={1}>
             {Object.entries(labels).map(([rating, label]) => <Button key={rating} variant="outlined" disabled={busy}

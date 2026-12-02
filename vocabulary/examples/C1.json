@@ -1,0 +1,640 @@
+{
+  "verb-bewegen": [
+    {
+      "id": "verb-bewegen-authored-praesens",
+      "de": "Was bewegt dich dazu?",
+      "uk": "Що спонукає тебе до цього?",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bewegen-authored-praeteritum",
+      "de": "Seine Bitte bewog mich zum Bleiben.",
+      "uk": "Його прохання спонукало мене залишитися.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bewegen-authored-perfekt",
+      "de": "Das hat mich zum Umdenken bewogen.",
+      "uk": "Це спонукало мене змінити думку.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-dringen": [
+    {
+      "id": "verb-dringen-authored-praesens",
+      "de": "Sie dringt auf eine Antwort.",
+      "uk": "Вона наполягає на відповіді.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-dringen-authored-praeteritum",
+      "de": "Wasser drang in den Keller.",
+      "uk": "Вода проникла в підвал.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-dringen-authored-perfekt",
+      "de": "Er hat auf eine Entscheidung gedrungen.",
+      "uk": "Він наполягав на ухваленні рішення.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-erloeschen": [
+    {
+      "id": "verb-erloeschen-authored-praesens",
+      "de": "Die Flamme erlischt.",
+      "uk": "Полум'я згасає.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-erloeschen-authored-praeteritum",
+      "de": "Das Licht erlosch.",
+      "uk": "Світло згасло.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-erloeschen-authored-perfekt",
+      "de": "Die Garantie ist erloschen.",
+      "uk": "Гарантія втратила чинність.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fechten": [
+    {
+      "id": "verb-fechten-authored-praesens",
+      "de": "Sie ficht im Verein.",
+      "uk": "Вона займається фехтуванням у клубі.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fechten-authored-praeteritum",
+      "de": "Er focht mit einem Degen.",
+      "uk": "Він фехтував шпагою.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fechten-authored-perfekt",
+      "de": "Sie hat früher gefochten.",
+      "uk": "Вона раніше займалася фехтуванням.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-gedeihen": [
+    {
+      "id": "verb-gedeihen-authored-praesens",
+      "de": "Die Pflanzen gedeihen prächtig.",
+      "uk": "Рослини чудово ростуть.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gedeihen-authored-praeteritum",
+      "de": "Das Geschäft gedieh.",
+      "uk": "Справа процвітала.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gedeihen-authored-perfekt",
+      "de": "Die Blumen sind gut gediehen.",
+      "uk": "Квіти добре виросли.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-genesen": [
+    {
+      "id": "verb-genesen-authored-praesens",
+      "de": "Der Patient genest langsam.",
+      "uk": "Пацієнт повільно одужує.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-genesen-authored-praeteritum",
+      "de": "Sie genas nach einigen Wochen.",
+      "uk": "Вона одужала за кілька тижнів.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-genesen-authored-perfekt",
+      "de": "Er ist vollständig genesen.",
+      "uk": "Він повністю одужав.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-gleiten": [
+    {
+      "id": "verb-gleiten-authored-praesens",
+      "de": "Das Boot gleitet über das Wasser.",
+      "uk": "Човен ковзає водою.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gleiten-authored-praeteritum",
+      "de": "Der Vogel glitt durch die Luft.",
+      "uk": "Птах плавно летів у повітрі.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gleiten-authored-perfekt",
+      "de": "Das Glas ist mir aus der Hand geglitten.",
+      "uk": "Склянка вислизнула в мене з руки.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-klimmen": [
+    {
+      "id": "verb-klimmen-authored-praesens",
+      "de": "Der Wanderer klimmt den Hang hinauf.",
+      "uk": "Мандрівник видирається схилом.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-klimmen-authored-praeteritum",
+      "de": "Er klomm auf den Felsen.",
+      "uk": "Він видерся на скелю.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-klimmen-authored-perfekt",
+      "de": "Sie ist auf den Gipfel geklommen.",
+      "uk": "Вона видерлася на вершину.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-kneifen": [
+    {
+      "id": "verb-kneifen-authored-praesens",
+      "de": "Die Hose kneift am Bauch.",
+      "uk": "Штани тиснуть на живіт.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kneifen-authored-praeteritum",
+      "de": "Er kniff die Augen zusammen.",
+      "uk": "Він примружив очі.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kneifen-authored-perfekt",
+      "de": "Sie hat mich in den Arm gekniffen.",
+      "uk": "Вона ущипнула мене за руку.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-kriechen": [
+    {
+      "id": "verb-kriechen-authored-praesens",
+      "de": "Das Baby kriecht über den Teppich.",
+      "uk": "Немовля повзе килимом.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kriechen-authored-praeteritum",
+      "de": "Die Katze kroch unter das Bett.",
+      "uk": "Кішка заповзла під ліжко.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kriechen-authored-perfekt",
+      "de": "Eine Spinne ist aus dem Loch gekrochen.",
+      "uk": "Павук виповз із отвору.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-melken": [
+    {
+      "id": "verb-melken-authored-praesens",
+      "de": "Der Bauer melkt die Kühe.",
+      "uk": "Фермер доїть корів.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-melken-authored-praeteritum",
+      "de": "Sie molk die Kuh von Hand.",
+      "uk": "Вона доїла корову вручну.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-melken-authored-perfekt",
+      "de": "Er hat die Kühe gemolken.",
+      "uk": "Він подоїв корів.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-preisen": [
+    {
+      "id": "verb-preisen-authored-praesens",
+      "de": "Der Händler preist seine Ware.",
+      "uk": "Торговець вихваляє свій товар.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-preisen-authored-praeteritum",
+      "de": "Der Kritiker pries das Werk.",
+      "uk": "Критик високо оцінив твір.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-preisen-authored-perfekt",
+      "de": "Sie haben seine Geduld gepriesen.",
+      "uk": "Вони вихваляли його терпіння.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-quellen": [
+    {
+      "id": "verb-quellen-authored-praesens",
+      "de": "Rauch quillt aus dem Fenster.",
+      "uk": "Дим валить із вікна.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-quellen-authored-praeteritum",
+      "de": "Wasser quoll aus dem Rohr.",
+      "uk": "Вода била з труби.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-quellen-authored-perfekt",
+      "de": "Rauch ist aus dem Keller gequollen.",
+      "uk": "Дим повалив із підвалу.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-rinnen": [
+    {
+      "id": "verb-rinnen-authored-praesens",
+      "de": "Der Schweiß rinnt ihm über die Stirn.",
+      "uk": "Піт стікає йому по лобі.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-rinnen-authored-praeteritum",
+      "de": "Tränen rannen über ihre Wangen.",
+      "uk": "Сльози текли по її щоках.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-rinnen-authored-perfekt",
+      "de": "Wasser ist durch den Spalt geronnen.",
+      "uk": "Вода протекла крізь щілину.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-saugen": [
+    {
+      "id": "verb-saugen-authored-praesens",
+      "de": "Das Baby saugt an der Flasche.",
+      "uk": "Немовля смокче пляшечку.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-saugen-authored-praeteritum",
+      "de": "Das Kind sog am Strohhalm.",
+      "uk": "Дитина смоктала через соломинку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-saugen-authored-perfekt",
+      "de": "Es hat an seinem Daumen gesogen.",
+      "uk": "Воно смоктало свій великий палець.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schleichen": [
+    {
+      "id": "verb-schleichen-authored-praesens",
+      "de": "Die Katze schleicht durch den Garten.",
+      "uk": "Кішка крадеться садом.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schleichen-authored-praeteritum",
+      "de": "Er schlich aus dem Zimmer.",
+      "uk": "Він тихенько вийшов із кімнати.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schleichen-authored-perfekt",
+      "de": "Sie ist leise ins Haus geschlichen.",
+      "uk": "Вона тихо прокралася в будинок.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schleifen": [
+    {
+      "id": "verb-schleifen-authored-praesens",
+      "de": "Er schleift das Messer.",
+      "uk": "Він гострить ніж.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schleifen-authored-praeteritum",
+      "de": "Sie schliff die Klinge.",
+      "uk": "Вона нагострила лезо.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schleifen-authored-perfekt",
+      "de": "Ich habe das Holz geschliffen.",
+      "uk": "Я відшліфував деревину.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schlingen": [
+    {
+      "id": "verb-schlingen-authored-praesens",
+      "de": "Er schlingt das Essen hinunter.",
+      "uk": "Він поспіхом ковтає їжу.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schlingen-authored-praeteritum",
+      "de": "Sie schlang die Arme um ihn.",
+      "uk": "Вона обійняла його.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schlingen-authored-perfekt",
+      "de": "Er hat das Brot hinuntergeschlungen.",
+      "uk": "Він поспіхом проковтнув хліб.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schwingen": [
+    {
+      "id": "verb-schwingen-authored-praesens",
+      "de": "Sie schwingt die Arme.",
+      "uk": "Вона розмахує руками.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schwingen-authored-praeteritum",
+      "de": "Er schwang sich aufs Fahrrad.",
+      "uk": "Він скочив на велосипед.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schwingen-authored-perfekt",
+      "de": "Das Pendel hat lange geschwungen.",
+      "uk": "Маятник довго коливався.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-sinnen": [
+    {
+      "id": "verb-sinnen-authored-praesens",
+      "de": "Er sinnt auf Rache.",
+      "uk": "Він замишляє помсту.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sinnen-authored-praeteritum",
+      "de": "Sie sann über einen Ausweg nach.",
+      "uk": "Вона розмірковувала над виходом.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sinnen-authored-perfekt",
+      "de": "Er hat lange darüber nachgesonnen.",
+      "uk": "Він довго над цим розмірковував.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-spriessen": [
+    {
+      "id": "verb-spriessen-authored-praesens",
+      "de": "Im Garten sprießen Kräuter.",
+      "uk": "У саду проростають трави.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-spriessen-authored-praeteritum",
+      "de": "Die ersten Blätter sprossen.",
+      "uk": "Проростало перше листя.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-spriessen-authored-perfekt",
+      "de": "Neue Triebe sind gesprossen.",
+      "uk": "Проросли нові пагони.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-wringen": [
+    {
+      "id": "verb-wringen-authored-praesens",
+      "de": "Sie wringt das Tuch aus.",
+      "uk": "Вона викручує ганчірку.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-wringen-authored-praeteritum",
+      "de": "Er wrang das Hemd aus.",
+      "uk": "Він викрутив сорочку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-wringen-authored-perfekt",
+      "de": "Ich habe den Lappen ausgewrungen.",
+      "uk": "Я викрутив ганчірку.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ]
+}
