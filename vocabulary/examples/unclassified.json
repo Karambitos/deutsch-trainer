@@ -1,0 +1,553 @@
+{
+  "verb-aufraeumen": [
+    {
+      "id": "verb-aufraeumen-authored-praesens",
+      "de": "Ich räume mein Zimmer auf.",
+      "uk": "Я прибираю свою кімнату.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-aufraeumen-authored-praeteritum",
+      "de": "Er räumte die Küche auf.",
+      "uk": "Він прибрав кухню.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-aufraeumen-authored-perfekt",
+      "de": "Wir haben die Wohnung aufgeräumt.",
+      "uk": "Ми прибрали квартиру.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fruehstuecken": [
+    {
+      "id": "verb-fruehstuecken-authored-praesens",
+      "de": "Ich frühstücke um sieben.",
+      "uk": "Я снідаю о сьомій.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fruehstuecken-authored-praeteritum",
+      "de": "Sie frühstückte im Hotel.",
+      "uk": "Вона снідала в готелі.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fruehstuecken-authored-perfekt",
+      "de": "Wir haben zusammen gefrühstückt.",
+      "uk": "Ми поснідали разом.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fernsehen": [
+    {
+      "id": "verb-fernsehen-authored-praesens",
+      "de": "Ich sehe abends fern.",
+      "uk": "Я дивлюся телевізор увечері.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fernsehen-authored-praeteritum",
+      "de": "Er sah bis Mitternacht fern.",
+      "uk": "Він дивився телевізор до півночі.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fernsehen-authored-perfekt",
+      "de": "Wir haben gestern ferngesehen.",
+      "uk": "Ми вчора дивилися телевізор.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-einkaufen": [
+    {
+      "id": "verb-einkaufen-authored-praesens",
+      "de": "Ich kaufe samstags ein.",
+      "uk": "Я роблю покупки щосуботи.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-einkaufen-authored-praeteritum",
+      "de": "Sie kaufte im Supermarkt ein.",
+      "uk": "Вона робила покупки в супермаркеті.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-einkaufen-authored-perfekt",
+      "de": "Wir haben für die Woche eingekauft.",
+      "uk": "Ми закупилися на тиждень.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-telefonieren": [
+    {
+      "id": "verb-telefonieren-authored-praesens",
+      "de": "Ich telefoniere mit meiner Mutter.",
+      "uk": "Я розмовляю телефоном із мамою.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-telefonieren-authored-praeteritum",
+      "de": "Er telefonierte mit dem Kunden.",
+      "uk": "Він розмовляв телефоном із клієнтом.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-telefonieren-authored-perfekt",
+      "de": "Wir haben lange telefoniert.",
+      "uk": "Ми довго розмовляли телефоном.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-arbeiten": [
+    {
+      "id": "verb-arbeiten-authored-praesens",
+      "de": "Ich arbeite von zu Hause aus.",
+      "uk": "Я працюю з дому.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-arbeiten-authored-praeteritum",
+      "de": "Sie arbeitete in einer Bank.",
+      "uk": "Вона працювала в банку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-arbeiten-authored-perfekt",
+      "de": "Ich habe gestern lange gearbeitet.",
+      "uk": "Я вчора довго працював.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-machen": [
+    {
+      "id": "verb-machen-authored-praesens",
+      "de": "Ich mache eine Pause.",
+      "uk": "Я роблю перерву.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-machen-authored-praeteritum",
+      "de": "Er machte einen Fehler.",
+      "uk": "Він припустився помилки.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-machen-authored-perfekt",
+      "de": "Wir haben einen Ausflug gemacht.",
+      "uk": "Ми здійснили поїздку.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-lernen": [
+    {
+      "id": "verb-lernen-authored-praesens",
+      "de": "Ich lerne jeden Tag Deutsch.",
+      "uk": "Я щодня вчу німецьку.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-lernen-authored-praeteritum",
+      "de": "Sie lernte für die Prüfung.",
+      "uk": "Вона готувалася до іспиту.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-lernen-authored-perfekt",
+      "de": "Ich habe viel gelernt.",
+      "uk": "Я багато чого навчився.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-kochen": [
+    {
+      "id": "verb-kochen-authored-praesens",
+      "de": "Ich koche heute eine Suppe.",
+      "uk": "Я сьогодні готую суп.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kochen-authored-praeteritum",
+      "de": "Er kochte für seine Familie.",
+      "uk": "Він готував для своєї родини.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kochen-authored-perfekt",
+      "de": "Wir haben zusammen gekocht.",
+      "uk": "Ми готували разом.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-anrufen": [
+    {
+      "id": "verb-anrufen-authored-praesens",
+      "de": "Ich rufe dich später an.",
+      "uk": "Я зателефоную тобі пізніше.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-anrufen-authored-praeteritum",
+      "de": "Sie rief ihren Arzt an.",
+      "uk": "Вона зателефонувала своєму лікареві.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-anrufen-authored-perfekt",
+      "de": "Ich habe beim Kundenservice angerufen.",
+      "uk": "Я зателефонував до служби підтримки.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-einladen": [
+    {
+      "id": "verb-einladen-authored-praesens",
+      "de": "Ich lade dich zum Essen ein.",
+      "uk": "Я запрошую тебе на обід.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-einladen-authored-praeteritum",
+      "de": "Er lud seine Kollegen ein.",
+      "uk": "Він запросив своїх колег.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-einladen-authored-perfekt",
+      "de": "Sie hat uns zur Party eingeladen.",
+      "uk": "Вона запросила нас на вечірку.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-surfen": [
+    {
+      "id": "verb-surfen-authored-praesens",
+      "de": "Ich surfe im Internet.",
+      "uk": "Я переглядаю сторінки в інтернеті.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-surfen-authored-praeteritum",
+      "de": "Er surfte stundenlang im Netz.",
+      "uk": "Він годинами сидів в інтернеті.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-surfen-authored-perfekt",
+      "de": "Ich habe im Internet gesurft.",
+      "uk": "Я переглядав сторінки в інтернеті.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-hoeren": [
+    {
+      "id": "verb-hoeren-authored-praesens",
+      "de": "Ich höre einen Podcast.",
+      "uk": "Я слухаю подкаст.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-hoeren-authored-praeteritum",
+      "de": "Sie hörte ein Geräusch.",
+      "uk": "Вона почула звук.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-hoeren-authored-perfekt",
+      "de": "Wir haben Musik gehört.",
+      "uk": "Ми слухали музику.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-spielen": [
+    {
+      "id": "verb-spielen-authored-praesens",
+      "de": "Die Kinder spielen im Garten.",
+      "uk": "Діти граються в саду.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-spielen-authored-praeteritum",
+      "de": "Er spielte früher Tennis.",
+      "uk": "Він раніше грав у теніс.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-spielen-authored-perfekt",
+      "de": "Wir haben Karten gespielt.",
+      "uk": "Ми грали в карти.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-malen": [
+    {
+      "id": "verb-malen-authored-praesens",
+      "de": "Das Kind malt ein Bild.",
+      "uk": "Дитина малює картину.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-malen-authored-praeteritum",
+      "de": "Sie malte eine Blume.",
+      "uk": "Вона намалювала квітку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-malen-authored-perfekt",
+      "de": "Er hat ein Porträt gemalt.",
+      "uk": "Він намалював портрет.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fotografieren": [
+    {
+      "id": "verb-fotografieren-authored-praesens",
+      "de": "Ich fotografiere die Landschaft.",
+      "uk": "Я фотографую краєвид.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fotografieren-authored-praeteritum",
+      "de": "Sie fotografierte das Gebäude.",
+      "uk": "Вона сфотографувала будівлю.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fotografieren-authored-perfekt",
+      "de": "Wir haben den Sonnenuntergang fotografiert.",
+      "uk": "Ми сфотографували захід сонця.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-tanzen": [
+    {
+      "id": "verb-tanzen-authored-praesens",
+      "de": "Wir tanzen gern.",
+      "uk": "Ми любимо танцювати.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-tanzen-authored-praeteritum",
+      "de": "Er tanzte mit seiner Frau.",
+      "uk": "Він танцював зі своєю дружиною.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-tanzen-authored-perfekt",
+      "de": "Sie haben die ganze Nacht getanzt.",
+      "uk": "Вони танцювали всю ніч.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-duerfen": [
+    {
+      "id": "verb-duerfen-authored-praesens",
+      "de": "Darf ich hier parken?",
+      "uk": "Мені можна тут паркуватися?",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-duerfen-authored-praeteritum",
+      "de": "Er durfte früher gehen.",
+      "uk": "Йому дозволили піти раніше.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-duerfen-authored-perfekt",
+      "de": "Wir haben dort nicht parken dürfen.",
+      "uk": "Нам не дозволяли там паркуватися.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-sollen": [
+    {
+      "id": "verb-sollen-authored-praesens",
+      "de": "Was soll ich tun?",
+      "uk": "Що мені робити?",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sollen-authored-praeteritum",
+      "de": "Ich sollte den Arzt anrufen.",
+      "uk": "Я мав зателефонувати лікареві.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sollen-authored-perfekt",
+      "de": "Er hat früher kommen sollen.",
+      "uk": "Він мав прийти раніше.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ]
+}
