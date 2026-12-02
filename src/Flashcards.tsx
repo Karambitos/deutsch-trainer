@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
 import { Alert, Button, MenuItem, Paper, Stack, TextField, Typography } from '@mui/material';
 import { db } from './database';
-import { eligibleCards, type CardProgress, type PersonalWord, type Rating } from './flashcardReview';
+import { eligibleCards, type CardDirection, type CardProgress, type PersonalWord, type Rating } from './flashcardReview';
 import { learningTranslations, scoped, scopes, type Scope } from './vocabulary';
 import VerbForms from './VerbForms';
 import type { Direction } from './quiz';
 
-type Card = { entry: ReturnType<typeof scoped>[number] | PersonalWord; reverse: boolean; retry?: boolean };
+type Card = { entry: ReturnType<typeof scoped>[number] | PersonalWord; direction: CardDirection; presentation: number; retry?: boolean };
 const labels = { unknown: 'Не знаю', hard: 'Важко', known: 'Знаю' };
 const emptyCounts = { unknown: 0, hard: 0, known: 0 };
 
@@ -25,7 +25,7 @@ export default function Flashcards() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   useEffect(() => {
-    void Promise.all([db.personal.toArray(), db.cards.toArray()]).then(([words, rows]) => {
+    void Promise.all([db.personal.toArray(), db.cardReviews.toArray()]).then(([words, rows]) => {
       setPersonal(words);
       setProgress(rows);
     }).catch(() => setError('Не вдалося завантажити прогрес карток.')).finally(() => setLoading(false));
@@ -33,15 +33,15 @@ export default function Flashcards() {
 
   const available = eligibleCards(
     [...(scope === 'personal' ? [] : scoped(scope)), ...(scope === 'all' || scope === 'personal' ? personal : [])],
-    progress, filter, Date.now(),
+    progress, direction, filter, Date.now(),
   );
   const card = queue?.[index];
 
   function start() {
-    const lastReviewed = new Map(progress.map(row => [row.id, row.last]));
-    const ordered = [...available].sort((a, b) => (lastReviewed.get(a.id) ?? 0) - (lastReviewed.get(b.id) ?? 0));
-    const selected = length === 'all' ? ordered : ordered.slice(0, Number(length));
-    setQueue(selected.map((entry, position) => ({ entry, reverse: direction === 'uk-de' || (direction === 'mixed' && position % 2 === 1) })));
+    const selected = length === 'all' ? available : available.slice(0, Number(length));
+    setQueue(selected.map(card => ({
+      entry: card.entry, direction: card.direction, presentation: card.progress?.presentations ?? 0,
+    })));
     setCounts(emptyCounts);
     setIndex(0);
     setRevealed(false);
@@ -53,8 +53,8 @@ export default function Flashcards() {
     setBusy(true);
     setError('');
     try {
-      const row = await db.rateCard(card.entry.id, rating);
-      setProgress(rows => [...rows.filter(item => item.id !== row.id), row]);
+      const row = await db.rateCard(card.entry.id, card.direction, rating, Date.now(), !card.retry);
+      setProgress(rows => [...rows.filter(item => item.id !== row.id || item.direction !== row.direction), row]);
       if (rating === 'unknown' && !card.retry) setQueue([...queue, { ...card, retry: true }]);
       setCounts(previous => ({ ...previous, [rating]: previous[rating] + 1 }));
       setIndex(index + 1);
@@ -65,16 +65,23 @@ export default function Flashcards() {
   }
 
   if (card && queue) {
-    const { entry, reverse } = card;
-    const ukrainian = 'uk' in entry ? entry.uk : learningTranslations(entry).join(' · ');
+    const { entry, presentation } = card;
+    const reverse = card.direction === 'uk-de';
+    const translations = 'uk' in entry ? [entry.uk] : learningTranslations(entry);
+    const prompt = translations[presentation % translations.length];
+    const example = 'examples' in entry && entry.examples.length ? entry.examples[presentation % entry.examples.length] : undefined;
     return <Paper variant="outlined" sx={{ p: 2.5 }}>
       <Stack spacing={2}>
         {error && <Alert severity="error">{error}</Alert>}
         <Typography color="text.secondary">{index + 1} / {queue.length}{card.retry && ' · Повторення'}</Typography>
-        <Typography component="h2" variant="h5" lang={reverse ? 'uk' : 'de'}>{reverse ? ukrainian : entry.de}</Typography>
+        <Typography component="h2" variant="h5" lang={reverse ? 'uk' : 'de'}>{reverse ? prompt : entry.de}</Typography>
         {revealed ? <>
-          <Typography lang={reverse ? 'de' : 'uk'}>{reverse ? entry.de : ukrainian}</Typography>
+          <Typography lang={reverse ? 'de' : 'uk'}>{reverse ? entry.de : translations.join(' · ')}</Typography>
           {'forms' in entry && <VerbForms entry={entry} />}
+          {example && <div>
+            <Typography lang="de">{example.de}</Typography>
+            <Typography color="text.secondary">{example.uk}</Typography>
+          </div>}
           <Stack direction="row" flexWrap="wrap" gap={1}>
             {Object.entries(labels).map(([rating, label]) => <Button key={rating} variant="outlined" disabled={busy}
               onClick={() => void rate(rating as Rating)}>{label}</Button>)}

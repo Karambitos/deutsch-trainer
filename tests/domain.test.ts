@@ -148,7 +148,7 @@ describe('progress persistence', () => {
     const db = new TrainerDatabase(name);
     expect(await db.load()).toEqual({ progress: [row], scope: 'all' });
     if (version < 3) expect(await db.settings.get('constructionScope')).toMatchObject({ value: 'priority' });
-    expect(await db.cards.count()).toBe(0);
+    expect(await db.cardReviews.count()).toBe(0);
     expect(await db.personal.count()).toBe(0);
     await Promise.all([db.record(sinken.id, 'perfect', true, 2), db.record(sinken.id, 'perfect', true, 3)]);
     expect(await db.progress.get([sinken.id, 'perfect'])).toMatchObject({ correct: 2 });
@@ -197,35 +197,90 @@ it('retains three modules and personal words through a legacy import and isolate
   try {
     const personal = { id: 'personal-00c46f45-6195-4972-8d7b-f9859bedfe89', de: 'der Termin', uk: 'зустріч' };
     await db.personal.put(personal);
-    const card = await db.rateCard(personal.id, 'hard', 42);
+    const card = await db.rateCard(personal.id, 'de-uk', 'hard', 42);
     const irregular = await db.record(sinken.id, 'perfect', true, 42);
     const legacy = schedule(legacyId, 'case', false, 42);
     await db.settings.put({ key: 'scope', value: 'B1' });
     await db.importBackup({ format: 'deutsch-trainer', version: 1, scope: 'priority', progress: [legacy] });
     expect(await db.load()).toEqual({ scope: 'B1', progress: [legacy, irregular] });
-    expect(await db.cards.get(personal.id)).toEqual(card);
+    expect(await db.cardReviews.get([personal.id, 'de-uk'])).toEqual(card);
     expect(await db.personal.get(personal.id)).toEqual(personal);
     const backup = makeBackup([legacy, irregular], 'B1', { constructionScope: 'priority', cards: [card], personal: [personal] });
     expect(validateBackup(backup)).toMatchObject({ cards: [card], personal: [personal] });
     await db.reset('constructions');
     expect((await db.load()).progress).toEqual([irregular]);
-    expect(await db.cards.get(personal.id)).toEqual(card);
+    expect(await db.cardReviews.get([personal.id, 'de-uk'])).toEqual(card);
     await db.reset('flashcards');
-    expect(await db.cards.count()).toBe(0);
+    expect(await db.cardReviews.count()).toBe(0);
     expect(await db.personal.get(personal.id)).toEqual(personal);
     await db.importBackup(backup);
     await db.deleteWord(personal.id);
-    expect(await db.cards.count()).toBe(0);
+    expect(await db.cardReviews.count()).toBe(0);
     expect(await db.personal.count()).toBe(0);
   } finally { await db.delete(); }
 });
 
-it('schedules flashcards independently and filters due and difficult cards', () => {
-  const cards = [{ id: 'one' }, { id: 'two' }, { id: 'three' }];
-  const hard = scheduleCard('one', 'hard', 0);
-  const known = scheduleCard('two', 'known', 0);
-  expect(eligibleCards(cards, [hard, known], 'due', 0)).toEqual([cards[2]]);
-  expect(eligibleCards(cards, [hard, known], 'difficult', 0)).toEqual([cards[0]]);
-  expect(eligibleCards(cards, [hard, known], 'due', DAY)).toEqual([cards[0], cards[2]]);
-  expect(scheduleCard('one', 'unknown', 0, hard)).toMatchObject({ due: 600_000, streak: 0, difficult: true });
+it('uses the seven known intervals, preserves Hard streaks, and resets Unknown streaks', () => {
+  let row = scheduleCard('one', 'de-uk', 'known', 0);
+  expect(row.due).toBe(DAY);
+  for (const days of [2, 4, 8, 16, 32, 60, 60]) {
+    row = scheduleCard('one', 'de-uk', 'known', 0, row);
+    expect(row.due).toBe(days * DAY);
+  }
+  const hard = scheduleCard('one', 'de-uk', 'hard', 10, row);
+  expect(hard).toMatchObject({ streak: 8, due: 10 + DAY, difficult: true });
+  const unknown = scheduleCard('one', 'de-uk', 'unknown', 0, hard, false);
+  expect(unknown).toMatchObject({ due: 600_000, streak: 0, difficult: true, presentations: hard.presentations });
+  expect(scheduleCard('one', 'de-uk', 'known', 0, unknown).due).toBe(DAY);
+});
+
+it('prioritizes due and difficult cards over new cards and filters each direction independently', () => {
+  const entries = [{ id: 'new' }, { id: 'hard' }, { id: 'due' }, { id: 'future' }];
+  const hard = scheduleCard('hard', 'uk-de', 'hard', 0);
+  const due = scheduleCard('due', 'de-uk', 'known', 0);
+  const future = scheduleCard('future', 'de-uk', 'known', 0, { ...due, streak: 3 });
+  const progress = [hard, due, future];
+  expect(eligibleCards(entries, progress, 'mixed', 'all', DAY / 2).slice(0, 2).map(row => row.entry.id))
+    .toEqual(['hard', 'new']);
+  expect(eligibleCards(entries, progress, 'de-uk', 'all', DAY)[0].entry.id).toBe('due');
+  expect(eligibleCards(entries, progress, 'de-uk', 'difficult', DAY)).toEqual([]);
+  expect(eligibleCards(entries, progress, 'uk-de', 'difficult', DAY)[0]).toMatchObject({
+    entry: { id: 'hard' }, direction: 'uk-de',
+  });
+  expect(eligibleCards(entries, progress, 'de-uk', 'due', DAY).map(row => row.entry.id))
+    .toEqual(['due', 'new', 'hard']);
+});
+
+it('migrates directionless rows, preserves other data, and updates each direction independently', async () => {
+  const name = 'direction-migration';
+  const id = 'verb-spielen';
+  const old = new Dexie(name);
+  old.version(4).stores({ progress: '[id+exercise],id,due,priority', settings: 'key', cards: 'id,due', personal: 'id' });
+  const legacy = { id, last: 10, due: DAY + 10, streak: 3, difficult: false, rating: 'known' };
+  const practice = schedule(sinken.id, 'perfect', true, 10);
+  await old.table('cards').put(legacy);
+  await old.table('progress').put(practice);
+  old.close();
+  const db = new TrainerDatabase(name);
+  try {
+    expect(await db.cardReviews.toArray()).toEqual(['de-uk', 'uk-de'].map(direction => ({ ...legacy, direction, presentations: 0 })));
+    expect((await db.load()).progress).toEqual([practice]);
+    await db.rateCard(id, 'uk-de', 'unknown', 20);
+    expect(await db.cardReviews.get([id, 'de-uk'])).toMatchObject({ streak: 3, due: DAY + 10, presentations: 0 });
+    expect(await db.cardReviews.get([id, 'uk-de'])).toMatchObject({ streak: 0, due: 600_020, presentations: 1 });
+
+    const version3 = { ...makeBackup([], 'all'), version: 3, constructionScope: 'priority', personal: [],
+      cards: [{ ...legacy, id }, { ...legacy, id: sinken.id }] };
+    await db.importBackup(version3);
+    expect(await db.cardReviews.get([id, 'uk-de'])).toMatchObject({ streak: 0, presentations: 1 });
+    expect(await db.cardReviews.get([sinken.id, 'uk-de'])).toMatchObject({ streak: 3, presentations: 0 });
+    const cards = await db.cardReviews.toArray();
+    const version4 = makeBackup([], 'all', { constructionScope: 'priority', personal: [], cards });
+    expect(version4.version).toBe(4);
+    expect(validateBackup(version4).cards).toEqual(cards);
+    expect(() => validateBackup({ ...version4, cards: [cards[0], cards[0]] })).toThrow();
+    await db.reset('flashcards');
+    await db.importBackup(version4);
+    expect(await db.cardReviews.toArray()).toEqual(cards);
+  } finally { await db.delete(); }
 });

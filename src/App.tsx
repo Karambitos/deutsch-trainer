@@ -82,7 +82,7 @@ export default function App() {
   function go(destination: Page) {
     if (destination === 'dictionary') setDictionaryBack(page === 'trainer' ? 'trainer' : 'home');
     setPage(destination);
-    if (destination === 'progress') void db.cards.count().then(setCardCount).catch(() => setStorageFailed(true));
+    if (destination === 'progress') void db.cardReviews.orderBy('id').uniqueKeys().then(ids => setCardCount(ids.length)).catch(() => setStorageFailed(true));
     setMessage(undefined);
     window.scrollTo(0, 0);
   }
@@ -144,7 +144,7 @@ export default function App() {
   async function download() {
     let payload: ReturnType<typeof makeBackup>;
     try {
-      const [cards, personal] = await Promise.all([db.cards.toArray(), db.personal.toArray()]);
+      const [cards, personal] = await Promise.all([db.cardReviews.toArray(), db.personal.toArray()]);
       payload = makeBackup(progress, scope, { constructionScope, cards, personal });
     } catch {
       setMessage({ text: 'Не вдалося прочитати дані для експорту.', error: true });
@@ -376,7 +376,7 @@ export default function App() {
       </Stack>
       <Dialog open={Boolean(dialog)} onClose={() => { if (!busy) { setDialog(undefined); setBackup(undefined); } }}>
         <DialogTitle>{dialog === 'import' ? 'Імпортувати прогрес?' : 'Скинути прогрес?'}</DialogTitle>
-        <DialogContent>{dialog === 'import' ? 'Дані з файлу буде додано. Якщо запис уже є, буде використано версію з файлу.' : '`Прогрес модуля «${moduleLabels[resetModule]}» буде видалено з цього пристрою.`'}</DialogContent>
+        <DialogContent>{dialog === 'import' ? 'Дані з файлу буде додано. Якщо запис уже є, буде використано версію з файлу.' : `Прогрес модуля «${moduleLabels[resetModule]}» буде видалено з цього пристрою.`}</DialogContent>
         <DialogActions>
           <Button disabled={busy} onClick={() => { setDialog(undefined); setBackup(undefined); }}>Скасувати</Button>
           <Button disabled={busy} color={dialog === 'reset' ? 'error' : 'primary'} onClick={() => void confirm()}>

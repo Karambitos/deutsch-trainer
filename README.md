@@ -21,7 +21,7 @@ Open `/deutsch-trainer/` on the local Vite address. To test the service worker, 
 
 ## Modules
 
-- **Vocabulary flashcards** supports German to Ukrainian, Ukrainian to German, and mixed practice. Choose a CEFR level, personal words, or all words and set a session length of 5, 10, 20, or all. Filter by due or difficult cards. “I don’t know” schedules the card in 10 minutes and adds at most one retry to the current session. “Hard” schedules it in one day. “I know” increases the interval from two days to a maximum of 60 days.
+- **Vocabulary flashcards** supports German to Ukrainian, Ukrainian to German, and mixed practice. Choose a CEFR level, personal words, or all words and set a session length of 5, 10, 20, or all. Filter by due or difficult cards. “I don’t know” schedules the card in 10 minutes and adds at most one retry to the current session. “Hard” schedules it in one day and preserves the streak. “I don’t know” resets the streak. “I know” schedules the card in 1, 2, 4, 8, 16, 32, or 60 days according to the streak. Due and difficult cards take precedence over new cards. In each direction, completed presentations advance through the existing translations and examples. An in-session retry keeps the original prompt and example.
 - **Irregular verbs** uses the CEFR dataset and its conjugation fields.
 - **Verbs with prepositions** uses the original 114 constructions, including 31 priority items, with the original six activities, dictionary, and mistake review.
 
@@ -50,7 +50,7 @@ Each IndexedDB record is identified by a pair: **vocabulary ID + exercise type**
 
 In Settings, **Export Progress** downloads a JSON file containing results and the vocabulary selection. Import validates the version, records, and IDs, then merges records in one transaction after confirmation. Incoming records replace matching keys. Reset deletes exercise or card progress for the selected module after confirmation. Exporting is useful for transferring data to another device or between application URLs.
 
-IndexedDB schema v4 preserves exercise records under their original IDs and stores flashcard progress and personal words separately. Version 3 exports include all modules and personal words. Version 1 and 2 backups remain importable. Importing a version 1 backup restores the original module’s priority selection and leaves the CEFR and card progress in place. The standalone HTML keeps its results in its own local storage.
+IndexedDB schema v6 stores flashcard progress separately for each vocabulary ID and direction. Migration copies every directionless flashcard record into both directions as an initial baseline, preserving its due date, streak, and last rating. The two directions evolve independently thereafter. Version 4 exports retain both directions and the presentation counters. Version 1–3 backups remain importable. Imports of directionless version 3 flashcard records fill missing directions without overwriting existing directional progress. Importing a version 1 backup restores the original module’s priority selection and leaves the CEFR and card progress in place. The standalone HTML keeps its results in its own local storage.
 
 ## GitHub Pages
 

@@ -12,7 +12,7 @@ beforeEach(async () => {
   window.scrollTo = vi.fn();
   await db.settings.clear();
   await db.progress.clear();
-  await db.cards.clear();
+  await db.cardReviews.clear();
   await db.personal.clear();
 });
 afterEach(cleanup);
@@ -71,8 +71,8 @@ it('reveals all forms on a flashcard and conceals them on the next card', async 
   const forms = within(screen.getByLabelText('Форми дієслова'));
   for (const word of ['beginnen', 'begann', 'hat begonnen', 'beginnt']) expect(forms.getByText(word)).toBeTruthy();
   fireEvent.click(screen.getByRole('button', { name: 'Знаю' }));
-  expect(await screen.findByRole('heading', { name: 'залишатися · лишатися' })).toBeTruthy();
-  expect(await db.cards.get('verb-beginnen')).toMatchObject({ rating: 'known' });
+  expect(await screen.findByRole('heading', { name: 'залишатися' })).toBeTruthy();
+  expect(await db.cardReviews.get(['verb-beginnen', 'de-uk'])).toMatchObject({ rating: 'known' });
   expect(screen.queryByLabelText('Форми дієслова')).toBeNull();
 });
 
@@ -140,4 +140,39 @@ it('opens the restored trainer with its dictionary, priority filter, and saved m
   expect(screen.getByRole('heading', { name: 'bitten um + Akkusativ' })).toBeTruthy();
   fireEvent.click(screen.getByRole('button', { name: 'Повторити складні слова' }));
   expect(screen.getByRole('button', { name: 'um' })).toBeTruthy();
+});
+
+it('interpolates the selected module in the reset confirmation', async () => {
+  render(<App />);
+  fireEvent.click(await screen.findByRole('button', { name: 'Налаштування' }));
+  fireEvent.mouseDown(screen.getByRole('combobox', { name: 'Модуль для скидання' }));
+  fireEvent.click(await screen.findByRole('option', { name: 'Словникові картки' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Скинути прогрес' }));
+  expect(within(screen.getByRole('dialog')).getByText('Прогрес модуля «Словникові картки» буде видалено з цього пристрою.')).toBeTruthy();
+});
+
+it('rotates reverse prompts and source examples across sessions', async () => {
+  await db.rateCard('verb-spielen', 'uk-de', 'hard', 0, false);
+  render(<App />);
+  fireEvent.click(await screen.findByRole('button', { name: 'Словникові картки' }));
+  fireEvent.mouseDown(screen.getByRole('combobox', { name: 'Напрям карток' }));
+  fireEvent.click(await screen.findByRole('option', { name: 'Українська → Deutsch' }));
+  fireEvent.mouseDown(screen.getByRole('combobox', { name: 'Повторення карток' }));
+  fireEvent.click(await screen.findByRole('option', { name: 'Складні' }));
+  await screen.findByText('Доступно 1');
+  const entry = scoped('all').find(item => item.id === 'verb-spielen')!;
+  const prompts = [entry.translations.primary, entry.translations.alternatives[0]];
+  expect(prompts[1]).toBeTruthy();
+  expect(entry.examples).toHaveLength(2);
+  for (const [index, example] of entry.examples.entries()) {
+    fireEvent.click(screen.getByRole('button', { name: 'Почати картки' }));
+    expect(screen.getByRole('heading', { name: prompts[index] })).toBeTruthy();
+    expect(screen.queryByText(example.de)).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Показати відповідь' }));
+    expect(screen.getByText(example.de)).toBeTruthy();
+    expect(screen.getByText(example.uk)).toBeTruthy();
+    expect(screen.queryByText(entry.examples[1 - index].de)).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Важко' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Нова сесія' }));
+  }
 });
