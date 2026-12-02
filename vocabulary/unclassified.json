@@ -1,0 +1,1247 @@
+{
+  "schemaVersion": 1,
+  "level": null,
+  "entries": [
+    {
+      "id": "verb-aufraeumen",
+      "type": "verb",
+      "de": "aufräumen",
+      "level": null,
+      "translations": {
+        "source": [
+          "прибирати"
+        ],
+        "primary": "прибирати",
+        "alternatives": [
+          "прибрати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "räumt auf"
+        ],
+        "praeteritum3sg": [
+          "räumte auf"
+        ],
+        "partizipII": [
+          "aufgeräumt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": "auf",
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-aufraeumen-example-01",
+          "de": "Ich habe aufgeräumt.",
+          "uk": "Я прибрав.",
+          "category": "apartment",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "separable",
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r01"
+        ],
+        "originalText": "p9: Ich habe aufgeräumt (aufräumen - прибирати)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-fruehstuecken",
+      "type": "verb",
+      "de": "frühstücken",
+      "level": null,
+      "translations": {
+        "source": [
+          "снідати"
+        ],
+        "primary": "снідати",
+        "alternatives": [
+          "поснідати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "frühstückt"
+        ],
+        "praeteritum3sg": [
+          "frühstückte"
+        ],
+        "partizipII": [
+          "gefrühstückt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-fruehstuecken-example-01",
+          "de": "Ich habe gefrühstückt.",
+          "uk": "Я поснідав.",
+          "category": "everyday",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r02"
+        ],
+        "originalText": "p9: Ich habe gefrühstückt (frühstücken - снідати)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-fernsehen",
+      "type": "verb",
+      "de": "fernsehen",
+      "level": null,
+      "translations": {
+        "source": [
+          "дивитися телевізор"
+        ],
+        "primary": "дивитися телевізор",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "sieht fern"
+        ],
+        "praeteritum3sg": [
+          "sah fern"
+        ],
+        "partizipII": [
+          "ferngesehen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": "fern",
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-fernsehen-example-01",
+          "de": "Ich habe ferngesehen.",
+          "uk": "Я дивився телевізор.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "separable",
+        "strong"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r03"
+        ],
+        "originalText": "p9: Ich habe ferngesehen (fernsehen - дивитися телевізор)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-einkaufen",
+      "type": "verb",
+      "de": "einkaufen",
+      "level": null,
+      "translations": {
+        "source": [
+          "робити покупки"
+        ],
+        "primary": "робити покупки",
+        "alternatives": [
+          "купувати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "kauft ein"
+        ],
+        "praeteritum3sg": [
+          "kaufte ein"
+        ],
+        "partizipII": [
+          "eingekauft"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": "ein",
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-einkaufen-example-01",
+          "de": "Ich habe eingekauft.",
+          "uk": "Я зробив покупки.",
+          "category": "shopping",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "separable",
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r05"
+        ],
+        "originalText": "p9: Ich habe eingekauft (einkaufen - робити покупки)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-telefonieren",
+      "type": "verb",
+      "de": "telefonieren",
+      "level": null,
+      "translations": {
+        "source": [
+          "говорити тел."
+        ],
+        "primary": "говорити тел.",
+        "alternatives": [
+          "розмовляти по телефону"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "telefoniert"
+        ],
+        "praeteritum3sg": [
+          "telefonierte"
+        ],
+        "partizipII": [
+          "telefoniert"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-telefonieren-example-01",
+          "de": "Ich habe telefoniert.",
+          "uk": "Я говорив по телефону.",
+          "category": "everyday",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r06"
+        ],
+        "originalText": "p9: Ich habe telefoniert (telefonieren - говорити тел.)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-arbeiten",
+      "type": "verb",
+      "de": "arbeiten",
+      "level": null,
+      "translations": {
+        "source": [
+          "працювати"
+        ],
+        "primary": "працювати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "arbeitet"
+        ],
+        "praeteritum3sg": [
+          "arbeitete"
+        ],
+        "partizipII": [
+          "gearbeitet"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-arbeiten-example-01",
+          "de": "Ich habe gearbeitet.",
+          "uk": "Я працював.",
+          "category": "work",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r07"
+        ],
+        "originalText": "p9: Ich habe gearbeitet (arbeiten - працювати)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-machen",
+      "type": "verb",
+      "de": "machen",
+      "level": null,
+      "translations": {
+        "source": [
+          "робити"
+        ],
+        "primary": "робити",
+        "alternatives": [
+          "зробити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "macht"
+        ],
+        "praeteritum3sg": [
+          "machte"
+        ],
+        "partizipII": [
+          "gemacht"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-machen-example-01",
+          "de": "Ich habe eine Pause gemacht.",
+          "uk": "Я зробив перерву.",
+          "category": "work",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "робити",
+          "alsoMatches": [
+            "verb-tun"
+          ]
+        },
+        {
+          "uk": "зробити",
+          "alsoMatches": [
+            "verb-tun"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r08"
+        ],
+        "originalText": "p9: Ich habe eine Pause gemacht (machen - робити)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-lernen",
+      "type": "verb",
+      "de": "lernen",
+      "level": null,
+      "translations": {
+        "source": [
+          "вчити"
+        ],
+        "primary": "вчити",
+        "alternatives": [
+          "вивчати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "lernt"
+        ],
+        "praeteritum3sg": [
+          "lernte"
+        ],
+        "partizipII": [
+          "gelernt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-lernen-example-01",
+          "de": "Ich habe Deutsch gelernt.",
+          "uk": "Я вчив німецьку.",
+          "category": "school",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r09"
+        ],
+        "originalText": "p9: Ich habe Deutsch gelernt (lernen - вчити)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-kochen",
+      "type": "verb",
+      "de": "kochen",
+      "level": null,
+      "translations": {
+        "source": [
+          "готувати їжу"
+        ],
+        "primary": "готувати їжу",
+        "alternatives": [
+          "варити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "kocht"
+        ],
+        "praeteritum3sg": [
+          "kochte"
+        ],
+        "partizipII": [
+          "gekocht"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-kochen-example-01",
+          "de": "Ich habe gekocht.",
+          "uk": "Я готував їжу.",
+          "category": "cooking",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r11"
+        ],
+        "originalText": "p9: Ich habe gekocht (kochen - готувати їжу)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-anrufen",
+      "type": "verb",
+      "de": "anrufen",
+      "level": null,
+      "translations": {
+        "source": [
+          "дзвонити"
+        ],
+        "primary": "дзвонити",
+        "alternatives": [
+          "подзвонити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "ruft an"
+        ],
+        "praeteritum3sg": [
+          "rief an"
+        ],
+        "partizipII": [
+          "angerufen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": "an",
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-anrufen-example-01",
+          "de": "Ich habe angerufen.",
+          "uk": "Я подзвонив.",
+          "category": "everyday",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "separable",
+        "strong"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r13"
+        ],
+        "originalText": "p9: Ich habe angerufen (anrufen - дзвонити)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-einladen",
+      "type": "verb",
+      "de": "einladen",
+      "level": null,
+      "translations": {
+        "source": [
+          "запрошувати"
+        ],
+        "primary": "запрошувати",
+        "alternatives": [
+          "запросити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "lädt ein"
+        ],
+        "praeteritum3sg": [
+          "lud ein"
+        ],
+        "partizipII": [
+          "eingeladen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": "ein",
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-einladen-example-01",
+          "de": "Ich habe Freunde eingeladen.",
+          "uk": "Я запросив друзів.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "separable",
+        "strong"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r14"
+        ],
+        "originalText": "p9: Ich habe Freunde getroffen/eingeladen (treffen/einladen - зустрічатися/запрошувати)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-surfen",
+      "type": "verb",
+      "de": "surfen",
+      "level": null,
+      "translations": {
+        "source": [
+          "шукати в інтернеті"
+        ],
+        "primary": "шукати в інтернеті",
+        "alternatives": [
+          "сидіти в інтернеті"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "surft"
+        ],
+        "praeteritum3sg": [
+          "surfte"
+        ],
+        "partizipII": [
+          "gesurft"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-surfen-example-01",
+          "de": "Ich habe im Internet gesurft.",
+          "uk": "Я сидів в інтернеті.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r15"
+        ],
+        "originalText": "p9: Ich habe im Internet gesurft (surfen - шукати в інтернеті)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-hoeren",
+      "type": "verb",
+      "de": "hören",
+      "level": null,
+      "translations": {
+        "source": [
+          "слухати"
+        ],
+        "primary": "слухати",
+        "alternatives": [
+          "почути"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "hört"
+        ],
+        "praeteritum3sg": [
+          "hörte"
+        ],
+        "partizipII": [
+          "gehört"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-hoeren-example-01",
+          "de": "Ich habe Musik gehört.",
+          "uk": "Я слухав музику.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r16"
+        ],
+        "originalText": "p9: Ich habe Musik gehört (hören - слухати)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-spielen",
+      "type": "verb",
+      "de": "spielen",
+      "level": null,
+      "translations": {
+        "source": [
+          "грати"
+        ],
+        "primary": "грати",
+        "alternatives": [
+          "зіграти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "spielt"
+        ],
+        "praeteritum3sg": [
+          "spielte"
+        ],
+        "partizipII": [
+          "gespielt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-spielen-example-01",
+          "de": "Ich habe Fußball gespielt.",
+          "uk": "Я грав у футбол.",
+          "category": "sport",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        },
+        {
+          "id": "verb-spielen-example-02",
+          "de": "Ich habe Tennis gespielt.",
+          "uk": "Я грав у теніс.",
+          "category": "sport",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r17"
+        ],
+        "originalText": "p9: Ich habe Fußball/Tennis gespielt (spielen - грати)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-malen",
+      "type": "verb",
+      "de": "malen",
+      "level": null,
+      "translations": {
+        "source": [
+          "малювати"
+        ],
+        "primary": "малювати",
+        "alternatives": [
+          "намалювати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "malt"
+        ],
+        "praeteritum3sg": [
+          "malte"
+        ],
+        "partizipII": [
+          "gemalt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-malen-example-01",
+          "de": "Ich habe gemalt.",
+          "uk": "Я малював.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r19"
+        ],
+        "originalText": "p9: Ich habe gemalt (malen - малювати)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-fotografieren",
+      "type": "verb",
+      "de": "fotografieren",
+      "level": null,
+      "translations": {
+        "source": [
+          "фотографувати"
+        ],
+        "primary": "фотографувати",
+        "alternatives": [
+          "сфотографувати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "fotografiert"
+        ],
+        "praeteritum3sg": [
+          "fotografierte"
+        ],
+        "partizipII": [
+          "fotografiert"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-fotografieren-example-01",
+          "de": "Ich habe fotografiert.",
+          "uk": "Я фотографував.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r20"
+        ],
+        "originalText": "p9: Ich habe fotografiert (fotografieren - фотографувати)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-tanzen",
+      "type": "verb",
+      "de": "tanzen",
+      "level": null,
+      "translations": {
+        "source": [
+          "танцювати"
+        ],
+        "primary": "танцювати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "tanzt"
+        ],
+        "praeteritum3sg": [
+          "tanzte"
+        ],
+        "partizipII": [
+          "getanzt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-tanzen-example-01",
+          "de": "Ich habe getanzt.",
+          "uk": "Я танцював.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "weak"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          9
+        ],
+        "rawIds": [
+          "raw-p9-r21"
+        ],
+        "originalText": "p9: Ich habe getanzt (tanzen - танцювати)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-duerfen",
+      "type": "verb",
+      "de": "dürfen",
+      "level": null,
+      "translations": {
+        "source": [],
+        "primary": "могти (мати дозвіл)",
+        "alternatives": [
+          "мати право"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "darf"
+        ],
+        "praeteritum3sg": [
+          "durfte"
+        ],
+        "partizipII": [
+          "gedurft"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "mixed",
+        "modal"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [],
+        "originalText": "p6 (Anmerkungen): ich darf, du darfst, er/sie/es darf; dürfen (durfte)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-sollen",
+      "type": "verb",
+      "de": "sollen",
+      "level": null,
+      "translations": {
+        "source": [],
+        "primary": "бути повинним",
+        "alternatives": [
+          "мусити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "soll"
+        ],
+        "praeteritum3sg": [
+          "sollte"
+        ],
+        "partizipII": [
+          "gesollt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "mixed",
+        "modal"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "мусити",
+          "alsoMatches": [
+            "verb-muessen"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [],
+        "originalText": "p6 (Anmerkungen): ich soll, du sollst, er/sie/es soll; sollen (sollte)",
+        "sourceLevels": [],
+        "formsOrigin": "generated"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    }
+  ]
+}

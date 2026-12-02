@@ -1,0 +1,2202 @@
+{
+  "schemaVersion": 1,
+  "level": "A1",
+  "entries": [
+    {
+      "id": "verb-beginnen",
+      "type": "verb",
+      "de": "beginnen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "починатися"
+        ],
+        "primary": "починатися",
+        "alternatives": [
+          "почати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "beginnt"
+        ],
+        "praeteritum3sg": [
+          "begann"
+        ],
+        "partizipII": [
+          "begonnen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1
+        ],
+        "rawIds": [
+          "raw-p1-r01"
+        ],
+        "originalText": "p1: beginnen (beginnt) | begann | hat begonnen | A1 | починатися",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-bleiben",
+      "type": "verb",
+      "de": "bleiben",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "залишатися"
+        ],
+        "primary": "залишатися",
+        "alternatives": [
+          "лишатися"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "bleibt"
+        ],
+        "praeteritum3sg": [
+          "blieb"
+        ],
+        "partizipII": [
+          "geblieben"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r02",
+          "raw-p8-r03"
+        ],
+        "originalText": "p1: bleiben (bleibt) | blieb | ist geblieben | A1 | залишатися\np8: bleiben | blieb | geblieben | залишатися",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-bringen",
+      "type": "verb",
+      "de": "bringen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "приносити"
+        ],
+        "primary": "приносити",
+        "alternatives": [
+          "принести"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "bringt"
+        ],
+        "praeteritum3sg": [
+          "brachte"
+        ],
+        "partizipII": [
+          "gebracht"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          6,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r03",
+          "raw-p8-r04"
+        ],
+        "originalText": "p1: bringen (bringt) | brachte | hat gebracht | A1 | приносити\np8: bringen | brachte | gebracht | приносити",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-denken",
+      "type": "verb",
+      "de": "denken",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "думати"
+        ],
+        "primary": "думати",
+        "alternatives": [
+          "подумати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "denkt"
+        ],
+        "praeteritum3sg": [
+          "dachte"
+        ],
+        "partizipII": [
+          "gedacht"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          6,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r04",
+          "raw-p8-r05"
+        ],
+        "originalText": "p1: denken (denkt) | dachte | hat gedacht | A1 | думати\np8: denken | dachte | gedacht | думати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-essen",
+      "type": "verb",
+      "de": "essen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "їсти"
+        ],
+        "primary": "їсти",
+        "alternatives": [
+          "поїсти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "isst"
+        ],
+        "praeteritum3sg": [
+          "aß"
+        ],
+        "partizipII": [
+          "gegessen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-essen-example-01",
+          "de": "Ich habe gegessen.",
+          "uk": "Я поїв.",
+          "category": "everyday",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8,
+          9
+        ],
+        "rawIds": [
+          "raw-p1-r05",
+          "raw-p8-r06",
+          "raw-p9-r12"
+        ],
+        "originalText": "p1: essen (isst) | aß | hat gegessen | A1 | їсти\np8: essen | aß | gegessen | їсти\np9: Ich habe gegessen (essen - їсти)",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-fahren",
+      "type": "verb",
+      "de": "fahren",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "їхати"
+        ],
+        "primary": "їхати",
+        "alternatives": [
+          "їздити",
+          "поїхати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "fährt"
+        ],
+        "praeteritum3sg": [
+          "fuhr"
+        ],
+        "partizipII": [
+          "gefahren"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r06",
+          "raw-p8-r07"
+        ],
+        "originalText": "p1: fahren (fährt) | fuhr | hat/ist gefahren | A1 | їхати\np8: fahren | fuhr | gefahren | їхати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-fangen",
+      "type": "verb",
+      "de": "fangen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "ловити"
+        ],
+        "primary": "ловити",
+        "alternatives": [
+          "зловити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "fängt"
+        ],
+        "praeteritum3sg": [
+          "fing"
+        ],
+        "partizipII": [
+          "gefangen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1
+        ],
+        "rawIds": [
+          "raw-p1-r07"
+        ],
+        "originalText": "p1: fangen (fängt) | fing | hat gefangen | A1 | ловити",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-finden",
+      "type": "verb",
+      "de": "finden",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "знаходити",
+          "вважати"
+        ],
+        "primary": "знаходити",
+        "alternatives": [
+          "вважати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "findet"
+        ],
+        "praeteritum3sg": [
+          "fand"
+        ],
+        "partizipII": [
+          "gefunden"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r08",
+          "raw-p8-r09"
+        ],
+        "originalText": "p1: finden (findet) | fand | hat gefunden | A1 | знаходити, вважати\np8: finden | fand | gefunden | знаходити",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-fliegen",
+      "type": "verb",
+      "de": "fliegen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "літати"
+        ],
+        "primary": "літати",
+        "alternatives": [
+          "летіти",
+          "полетіти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "fliegt"
+        ],
+        "praeteritum3sg": [
+          "flog"
+        ],
+        "partizipII": [
+          "geflogen"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r09",
+          "raw-p8-r10"
+        ],
+        "originalText": "p1: fliegen (fliegt) | flog | hat/ist geflogen | A1 | літати\np8: fliegen | flog | geflogen | літати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-geben",
+      "type": "verb",
+      "de": "geben",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "давати"
+        ],
+        "primary": "давати",
+        "alternatives": [
+          "дати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "gibt"
+        ],
+        "praeteritum3sg": [
+          "gab"
+        ],
+        "partizipII": [
+          "gegeben"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r10",
+          "raw-p8-r11"
+        ],
+        "originalText": "p1: geben (gibt) | gab | hat gegeben | A1 | давати\np8: geben | gab | gegeben | давати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-gehen",
+      "type": "verb",
+      "de": "gehen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "іти",
+          "ходити"
+        ],
+        "primary": "іти",
+        "alternatives": [
+          "ходити",
+          "піти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "geht"
+        ],
+        "praeteritum3sg": [
+          "ging"
+        ],
+        "partizipII": [
+          "gegangen"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r11",
+          "raw-p8-r12"
+        ],
+        "originalText": "p1: gehen (geht) | ging | ist gegangen | A1 | іти, ходити\np8: gehen | ging | gegangen | іти",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-haben",
+      "type": "verb",
+      "de": "haben",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "мати"
+        ],
+        "primary": "мати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "hat"
+        ],
+        "praeteritum3sg": [
+          "hatte"
+        ],
+        "partizipII": [
+          "gehabt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: Präsens: ich habe, du hast, er/sie/es hat",
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          6,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r12",
+          "raw-p8-r13"
+        ],
+        "originalText": "p1: haben (hat) | hatte | hat gehabt | A1 | мати\np8: haben | hatte | gehabt | мати\np6 (Anmerkungen): Präsens: ich habe, du hast, er/sie/es hat",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-heissen",
+      "type": "verb",
+      "de": "heißen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "називатися"
+        ],
+        "primary": "називатися",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "heißt"
+        ],
+        "praeteritum3sg": [
+          "hieß"
+        ],
+        "partizipII": [
+          "geheißen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1
+        ],
+        "rawIds": [
+          "raw-p1-r13"
+        ],
+        "originalText": "p1: heißen (heißt) | hieß | hat geheißen | A1 | називатися",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-helfen",
+      "type": "verb",
+      "de": "helfen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "допомагати"
+        ],
+        "primary": "допомагати",
+        "alternatives": [
+          "допомогти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "hilft"
+        ],
+        "praeteritum3sg": [
+          "half"
+        ],
+        "partizipII": [
+          "geholfen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r14",
+          "raw-p8-r14"
+        ],
+        "originalText": "p1: helfen (hilft) | half | hat geholfen | A1 | допомагати\np8: helfen | half | geholfen | допомагати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-kennen",
+      "type": "verb",
+      "de": "kennen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "знати"
+        ],
+        "primary": "знати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "kennt"
+        ],
+        "praeteritum3sg": [
+          "kannte"
+        ],
+        "partizipII": [
+          "gekannt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "знати",
+          "alsoMatches": [
+            "verb-wissen"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          6,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r15",
+          "raw-p8-r15"
+        ],
+        "originalText": "p1: kennen (kennt) | kannte | hat gekannt | A1 | знати\np8: kennen | kannte | gekannt | знати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-kommen",
+      "type": "verb",
+      "de": "kommen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "приходити"
+        ],
+        "primary": "приходити",
+        "alternatives": [
+          "прийти",
+          "приїжджати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "kommt"
+        ],
+        "praeteritum3sg": [
+          "kam"
+        ],
+        "partizipII": [
+          "gekommen"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r16",
+          "raw-p8-r16"
+        ],
+        "originalText": "p1: kommen (kommt) | kam | ist gekommen | A1 | приходити\np8: kommen | kam | gekommen | приходити",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-koennen",
+      "type": "verb",
+      "de": "können",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "могти"
+        ],
+        "primary": "могти",
+        "alternatives": [
+          "вміти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "kann"
+        ],
+        "praeteritum3sg": [
+          "konnte"
+        ],
+        "partizipII": [
+          "gekonnt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: ich kann, du kannst, er/sie/es kann",
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed",
+        "modal"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          6
+        ],
+        "rawIds": [
+          "raw-p1-r17"
+        ],
+        "originalText": "p1: können (kann) | konnte | hat gekonnt | A1 | могти\np6 (Anmerkungen): ich kann, du kannst, er/sie/es kann",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-lesen",
+      "type": "verb",
+      "de": "lesen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "читати"
+        ],
+        "primary": "читати",
+        "alternatives": [
+          "прочитати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "liest"
+        ],
+        "praeteritum3sg": [
+          "las"
+        ],
+        "partizipII": [
+          "gelesen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-lesen-example-01",
+          "de": "Ich habe gelesen.",
+          "uk": "Я читав.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8,
+          9
+        ],
+        "rawIds": [
+          "raw-p1-r18",
+          "raw-p8-r18",
+          "raw-p9-r10"
+        ],
+        "originalText": "p1: lesen (liest) | las | hat gelesen | A1 | читати\np8: lesen | las | gelesen | читати\np9: Ich habe gelesen (lesen - читати)",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-moegen",
+      "type": "verb",
+      "de": "mögen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "любити"
+        ],
+        "primary": "любити",
+        "alternatives": [
+          "подобатися"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "mag"
+        ],
+        "praeteritum3sg": [
+          "mochte"
+        ],
+        "partizipII": [
+          "gemocht"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: ich mag, du magst, er/sie/es mag",
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed",
+        "modal"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "подобатися",
+          "alsoMatches": [
+            "verb-gefallen"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          6
+        ],
+        "rawIds": [
+          "raw-p1-r19"
+        ],
+        "originalText": "p1: mögen (mag) | mochte | hat gemocht | A1 | любити\np6 (Anmerkungen): ich mag, du magst, er/sie/es mag",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-muessen",
+      "type": "verb",
+      "de": "müssen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "мусити"
+        ],
+        "primary": "мусити",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "muss"
+        ],
+        "praeteritum3sg": [
+          "musste"
+        ],
+        "partizipII": [
+          "gemusst"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: ich muss, du musst, er/sie/es muss",
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed",
+        "modal"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "мусити",
+          "alsoMatches": [
+            "verb-sollen"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          6
+        ],
+        "rawIds": [
+          "raw-p1-r20"
+        ],
+        "originalText": "p1: müssen (muss) | musste | hat gemusst | A1 | мусити\np6 (Anmerkungen): ich muss, du musst, er/sie/es muss",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-nehmen",
+      "type": "verb",
+      "de": "nehmen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "брати"
+        ],
+        "primary": "брати",
+        "alternatives": [
+          "взяти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "nimmt"
+        ],
+        "praeteritum3sg": [
+          "nahm"
+        ],
+        "partizipII": [
+          "genommen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r21",
+          "raw-p8-r20"
+        ],
+        "originalText": "p1: nehmen (nimmt) | nahm | hat genommen | A1 | брати\np8: nehmen | nahm | genommen | брати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-rufen",
+      "type": "verb",
+      "de": "rufen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "кликати"
+        ],
+        "primary": "кликати",
+        "alternatives": [
+          "кликнути",
+          "покликати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "ruft"
+        ],
+        "praeteritum3sg": [
+          "rief"
+        ],
+        "partizipII": [
+          "gerufen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1
+        ],
+        "rawIds": [
+          "raw-p1-r22"
+        ],
+        "originalText": "p1: rufen (ruft) | rief | hat gerufen | A1 | кликати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schlafen",
+      "type": "verb",
+      "de": "schlafen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "спати"
+        ],
+        "primary": "спати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schläft"
+        ],
+        "praeteritum3sg": [
+          "schlief"
+        ],
+        "partizipII": [
+          "geschlafen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-schlafen-example-01",
+          "de": "Ich habe geschlafen.",
+          "uk": "Я спав.",
+          "category": "everyday",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          9
+        ],
+        "rawIds": [
+          "raw-p1-r23",
+          "raw-p9-r04"
+        ],
+        "originalText": "p1: schlafen (schläft) | schlief | hat geschlafen | A1 | спати\np9: Ich habe geschlafen (schlafen - спати)",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schreiben",
+      "type": "verb",
+      "de": "schreiben",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "писати"
+        ],
+        "primary": "писати",
+        "alternatives": [
+          "написати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schreibt"
+        ],
+        "praeteritum3sg": [
+          "schrieb"
+        ],
+        "partizipII": [
+          "geschrieben"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r24",
+          "raw-p8-r21"
+        ],
+        "originalText": "p1: schreiben (schreibt) | schrieb | hat geschrieben | A1 | писати\np8: schreiben | schrieb | geschrieben | писати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schwimmen",
+      "type": "verb",
+      "de": "schwimmen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "плавати"
+        ],
+        "primary": "плавати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schwimmt"
+        ],
+        "praeteritum3sg": [
+          "schwamm"
+        ],
+        "partizipII": [
+          "geschwommen"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          1,
+          8
+        ],
+        "rawIds": [
+          "raw-p1-r25",
+          "raw-p8-r22"
+        ],
+        "originalText": "p1: schwimmen (schwimmt) | schwamm | hat/ist geschwommen | A1 | плавати\np8: schwimmen | schwamm | geschwommen | плавати",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-sehen",
+      "type": "verb",
+      "de": "sehen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "бачити",
+          "дивитися"
+        ],
+        "primary": "бачити",
+        "alternatives": [
+          "дивитися",
+          "побачити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "sieht"
+        ],
+        "praeteritum3sg": [
+          "sah"
+        ],
+        "partizipII": [
+          "gesehen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2,
+          8
+        ],
+        "rawIds": [
+          "raw-p2-r01",
+          "raw-p8-r23"
+        ],
+        "originalText": "p2: sehen (sieht) | sah | hat gesehen | A1 | бачити\np8: sehen | sah | gesehen | дивитися",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-sein",
+      "type": "verb",
+      "de": "sein",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "бути"
+        ],
+        "primary": "бути",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "ist"
+        ],
+        "praeteritum3sg": [
+          "war"
+        ],
+        "partizipII": [
+          "gewesen"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: Präsens: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie sind"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2,
+          6,
+          8
+        ],
+        "rawIds": [
+          "raw-p2-r02",
+          "raw-p8-r24"
+        ],
+        "originalText": "p2: sein (ist) | war | ist gewesen | A1 | бути\np8: sein | war | gewesen | бути\np6 (Anmerkungen): Präsens: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie sind",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-singen",
+      "type": "verb",
+      "de": "singen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "співати"
+        ],
+        "primary": "співати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "singt"
+        ],
+        "praeteritum3sg": [
+          "sang"
+        ],
+        "partizipII": [
+          "gesungen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-singen-example-01",
+          "de": "Ich habe gesungen.",
+          "uk": "Я співав.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2,
+          8,
+          9
+        ],
+        "rawIds": [
+          "raw-p2-r03",
+          "raw-p8-r25",
+          "raw-p9-r18"
+        ],
+        "originalText": "p2: singen (singt) | sang | hat gesungen | A1 | співати\np8: singen | sang | gesungen | співати\np9: Ich habe gesungen (singen - співати)",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-sprechen",
+      "type": "verb",
+      "de": "sprechen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "говорити"
+        ],
+        "primary": "говорити",
+        "alternatives": [
+          "розмовляти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "spricht"
+        ],
+        "praeteritum3sg": [
+          "sprach"
+        ],
+        "partizipII": [
+          "gesprochen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2,
+          8
+        ],
+        "rawIds": [
+          "raw-p2-r04",
+          "raw-p8-r27"
+        ],
+        "originalText": "p2: sprechen (spricht) | sprach | hat gesprochen | A1 | говорити\np8: sprechen | sprach | gesprochen | говорити",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-stehen",
+      "type": "verb",
+      "de": "stehen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "стояти"
+        ],
+        "primary": "стояти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "steht"
+        ],
+        "praeteritum3sg": [
+          "stand"
+        ],
+        "partizipII": [
+          "gestanden"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2,
+          8
+        ],
+        "rawIds": [
+          "raw-p2-r05",
+          "raw-p8-r29"
+        ],
+        "originalText": "p2: stehen (steht) | stand | hat gestanden | A1 | стояти\np8: stehen | stand | gestanden | стояти",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-treffen",
+      "type": "verb",
+      "de": "treffen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "зустрічати",
+          "зустріти",
+          "зустрічатися"
+        ],
+        "primary": "зустрічати",
+        "alternatives": [
+          "зустріти",
+          "зустрічатися"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "trifft"
+        ],
+        "praeteritum3sg": [
+          "traf"
+        ],
+        "partizipII": [
+          "getroffen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [
+        {
+          "id": "verb-treffen-example-01",
+          "de": "Ich habe Freunde getroffen.",
+          "uk": "Я зустрівся з друзями.",
+          "category": "leisure",
+          "origin": "source",
+          "tense": "perfekt",
+          "senseId": null
+        }
+      ],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2,
+          8,
+          9
+        ],
+        "rawIds": [
+          "raw-p2-r06",
+          "raw-p8-r31",
+          "raw-p9-r14"
+        ],
+        "originalText": "p2: treffen (trifft) | traf | hat getroffen | A1 | зустрічати\np8: treffen | traf | getroffen | зустріти\np9: Ich habe Freunde getroffen/eingeladen (treffen/einladen - зустрічатися/запрошувати)",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-trinken",
+      "type": "verb",
+      "de": "trinken",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "пити"
+        ],
+        "primary": "пити",
+        "alternatives": [
+          "випити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "trinkt"
+        ],
+        "praeteritum3sg": [
+          "trank"
+        ],
+        "partizipII": [
+          "getrunken"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2,
+          8
+        ],
+        "rawIds": [
+          "raw-p2-r07",
+          "raw-p8-r32"
+        ],
+        "originalText": "p2: trinken (trinkt) | trank | hat getrunken | A1 | пити\np8: trinken | trank | getrunken | пити",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-tun",
+      "type": "verb",
+      "de": "tun",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "робити"
+        ],
+        "primary": "робити",
+        "alternatives": [
+          "зробити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "tut"
+        ],
+        "praeteritum3sg": [
+          "tat"
+        ],
+        "partizipII": [
+          "getan"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "робити",
+          "alsoMatches": [
+            "verb-machen"
+          ]
+        },
+        {
+          "uk": "зробити",
+          "alsoMatches": [
+            "verb-machen"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2
+        ],
+        "rawIds": [
+          "raw-p2-r08"
+        ],
+        "originalText": "p2: tun (tut) | tat | hat getan | A1 | робити",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-wissen",
+      "type": "verb",
+      "de": "wissen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "знати"
+        ],
+        "primary": "знати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "weiß"
+        ],
+        "praeteritum3sg": [
+          "wusste"
+        ],
+        "partizipII": [
+          "gewusst"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: ich weiß, du weißt, er/sie/es weiß",
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "знати",
+          "alsoMatches": [
+            "verb-kennen"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2,
+          6,
+          8
+        ],
+        "rawIds": [
+          "raw-p2-r09",
+          "raw-p8-r35"
+        ],
+        "originalText": "p2: wissen (weiß) | wusste | hat gewusst | A1 | знати\np8: wissen | wusste | gewusst | знати\np6 (Anmerkungen): ich weiß, du weißt, er/sie/es weiß",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-wollen",
+      "type": "verb",
+      "de": "wollen",
+      "level": "A1",
+      "translations": {
+        "source": [
+          "хотіти (мати наміри)",
+          "хотіти"
+        ],
+        "primary": "хотіти (мати наміри)",
+        "alternatives": [
+          "хотіти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "will"
+        ],
+        "praeteritum3sg": [
+          "wollte"
+        ],
+        "partizipII": [
+          "gewollt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: ich will, du willst, er/sie/es will",
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed",
+        "modal"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          2,
+          6,
+          8
+        ],
+        "rawIds": [
+          "raw-p2-r10",
+          "raw-p8-r36"
+        ],
+        "originalText": "p2: wollen (will) | wollte | hat gewollt | A1 | хотіти (мати наміри)\np8: wollen | wollte | gewollt | хотіти\np6 (Anmerkungen): ich will, du willst, er/sie/es will",
+        "sourceLevels": [
+          "A1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    }
+  ]
+}

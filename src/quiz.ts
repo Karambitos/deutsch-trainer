@@ -1,18 +1,22 @@
-import { construction, vocabulary, type Entry } from './vocabulary';
+import { construction, formAnswers, learningTranslations, perfectAnswers, vocabulary, type Entry, type Example } from './vocabulary';
 import type { Exercise, Progress } from './review';
 
-export const levels = ['Значення', 'Прийменники', 'Akkusativ / Dativ', 'Напиши прийменник', 'Реальні речення', 'Автоматизм'];
+export const levels = ['Значення', 'Präsens', 'Präteritum', 'Perfekt', 'Реальні речення', 'Автоматизм'];
 export type Direction = 'de-uk' | 'uk-de' | 'mixed';
 export type Length = 5 | 10 | 20 | 'all' | 'both';
 export interface Question {
   entry: Entry;
   type: Exercise;
   prompt: string;
-  answer: string;
+  answers: string[];
   options?: string[];
-  hint?: string;
   rule?: string;
+  example?: Example;
 }
+
+export const normalize = (value: string) => value.trim().normalize('NFC').replace(/\s+/gu, ' ').toLocaleLowerCase('de');
+export const acceptsAnswer = (question: Pick<Question, 'answers'>, value: string) =>
+  question.answers.some(answer => normalize(answer) === normalize(value));
 
 function shuffle<T>(items: T[], random: () => number) {
   const result = [...items];
@@ -23,102 +27,93 @@ function shuffle<T>(items: T[], random: () => number) {
   return result;
 }
 
-// Keep close synonyms out of each other's meaning options.
-const nearSynonyms = [
-  ['abhängen', 'ankommen'],
-  ['anfangen', 'beginnen'],
-  ['sich ärgern', 'sich aufregen'],
-  ['sich bedanken', 'danken'],
-  ['sich bemühen', 'sich bewerben'],
-  ['sich kümmern', 'sorgen'],
-  ['berichten', 'erzählen', 'reden', 'sprechen', 'sich unterhalten', 'diskutieren', 'sagen', 'handeln'],
-  ['sich erkundigen', 'fragen', 'sich informieren'],
-  ['klagen', 'schimpfen', 'sich beschweren'],
-  ['gehen', 'sich handeln', 'handeln'],
-  ['sich treffen', 'sich verabreden'],
-];
+const entriesById = new Map(vocabulary.map(entry => [entry.id, entry]));
+const reverse = new Map<string, Set<string>>();
+for (const entry of vocabulary) {
+  for (const translation of learningTranslations(entry)) {
+    const key = normalize(translation);
+    const matches = reverse.get(key) ?? new Set<string>();
+    matches.add(entry.id);
+    for (const warning of entry.reverseTranslationWarnings) {
+      if (normalize(warning.uk) === key) {
+        for (const id of warning.alsoMatches) if (entriesById.has(id)) matches.add(id);
+      }
+    }
+    reverse.set(key, matches);
+  }
+}
 
-const prepAlternatives = ['an', 'auf', 'aus', 'bei', 'für', 'gegen', 'mit', 'nach', 'über', 'um', 'unter', 'von', 'vor', 'zu'];
-const forms = [
-  ['den', 'dem'], ['einen', 'einem'], ['meinen', 'meinem'], ['deinen', 'deinem'],
-  ['meine', 'meiner'], ['deine', 'deiner'], ['eine', 'einer'], ['ihre', 'ihrer'],
-  ['dir', 'dich'], ['mir', 'mich'],
-];
-const curatedCases: Record<string, [string, string]> = {
-  'helfen-bei-D': ['Hilfst du ___ bei meiner Steuererklärung?', 'mir'],
-  'hören-von-D': ['Ich habe lange nichts von ___ gehört.', 'dir'],
-  'sprechen-mit-D': ['Ich spreche mit meinem neu___ Kollegen.', 'en'],
-  'denken-an-A': ['Denk an dein___ Reisepass.', 'en'],
-};
-
-function question(entry: Entry, type: Exercise, random: () => number, pool: Entry[]): Question | undefined {
+function question(entry: Entry, type: Exercise, random: () => number, pool: Entry[], attempts: number): Question | undefined {
   const base = { entry, type };
-  if (type === 'de-uk' || type === 'uk-de') {
-    const germanFirst = type === 'de-uk';
-    const label = (item: Entry) => germanFirst ? item.translationUk : construction(item);
-    const answer = label(entry);
-    const excluded = new Set([entry.verb, ...nearSynonyms.filter(group => group.includes(entry.verb)).flat()]);
-    const candidates = pool.filter(item => item.translationUk !== entry.translationUk && !excluded.has(item.verb));
-    const distractors = [...new Set(shuffle(candidates, random).map(label))].slice(0, 3);
-    return { ...base, prompt: germanFirst ? construction(entry) : entry.translationUk, answer, options: shuffle([answer, ...distractors], random) };
+  const translations = learningTranslations(entry);
+  const translation = translations[attempts % translations.length];
+  const example = entry.examples.length ? entry.examples[attempts % entry.examples.length] : undefined;
+  if (type === 'de-uk') {
+    const answers = [translation, ...translations.filter(item => item !== translation)];
+    const correct = new Set(answers.map(normalize));
+    const distractors: string[] = [];
+    const excluded = new Set(correct);
+    for (const candidate of shuffle(pool, random)) {
+      const meanings = learningTranslations(candidate);
+      if (candidate.id === entry.id || meanings.some(item => excluded.has(normalize(item))
+        || reverse.get(normalize(item))?.has(entry.id))
+        || entry.reverseTranslationWarnings.some(warning => warning.alsoMatches.includes(candidate.id))) continue;
+      distractors.push(meanings[0]);
+      for (const item of meanings) excluded.add(normalize(item));
+      if (distractors.length === 3) break;
+    }
+    const options = shuffle([translation, ...distractors], random);
+    return { ...base, prompt: construction(entry), answers, options, example };
   }
-  if (type === 'sentence') return { ...base, prompt: entry.exampleUk, answer: entry.exampleDe };
-  if (type === 'prep-choice' || type === 'prep-input') {
-    if (!entry.preposition) return;
-    const answer = entry.preposition;
-    const related = new Set(vocabulary.filter(item => item.verb === entry.verb).map(item => item.preposition));
-    const distractors = shuffle(prepAlternatives.filter(prep => !related.has(prep)), random).slice(0, 3);
-    return {
-      ...base, prompt: entry.gap.replace('~', '___'), answer, hint: entry.exampleUk,
-      options: type === 'prep-choice' ? shuffle([answer, ...distractors], random) : undefined,
-    };
+  if (type === 'uk-de') {
+    const matches = reverse.get(normalize(translation))!;
+    const answers = [...new Set([entry.de, ...[...matches].map(id => entriesById.get(id)!.de)])];
+    const distractors = shuffle(pool.filter(item => !matches.has(item.id)), random)
+      .map(construction).filter(word => !answers.includes(word));
+    const options = shuffle([...answers, ...[...new Set(distractors)].slice(0, Math.max(0, 4 - answers.length))], random);
+    return { ...base, prompt: translation, answers, options, example };
   }
-  if (type === 'reflexive' || (type === 'case' && !entry.preposition)) {
-    if (!entry.reflexiveCase) return;
-    const pattern = entry.reflexiveCase === 'Dativ' ? /\b(mir|dir)\b/ : /\b(mich|dich|uns|sich)\b/;
-    const answer = entry.exampleDe.match(pattern)?.[0];
-    if (!answer) return;
-    return { ...base, prompt: entry.exampleDe.replace(pattern, '___'), answer,
-      options: ['uns', 'sich'].includes(answer) ? undefined : shuffle(forms.find(pair => pair.includes(answer)) ?? [answer], random),
-      rule: `Зворотний займенник тут у ${entry.reflexiveCase}. Для ich і du форми різняться: mich/dich або mir/dir.`,
-    };
-  }
+  if (type === 'sentence') return example && { ...base, prompt: example.uk, answers: [example.de], example };
   if (type === 'completion') {
-    if (!entry.preposition) return;
-    const [before, after] = entry.gap.split('~');
-    const [complement, ending = ''] = after.trimStart().split(/(?=\p{P}$)/u);
-    const answer = entry.preposition + ' ' + complement;
-    const related = new Set(vocabulary.filter(item => item.verb === entry.verb).map(item => item.preposition));
-    const options = shuffle(prepAlternatives.filter(prep => !related.has(prep)), random)
-      .slice(0, 3).map(prep => prep + ' ' + complement);
-    return { ...base, prompt: before + '___' + ending, answer, options: shuffle([answer, ...options], random), hint: entry.exampleUk };
+    if (!example) return;
+    const match = /^(.*\s)([^\s]+?)([.!?])?$/u.exec(example.de);
+    if (!match || !formAnswers(entry, 'partizipII').includes(match[2])) return;
+    return { ...base, prompt: `${match[1]}___${match[3] ?? ''}`, answers: [match[2]], example };
   }
-  if (!entry.preposition) return;
-  const curated = curatedCases[entry.id];
-  const token = entry.gap.split('~ ')[1]?.split(' ')[0]?.replace(/[.!?]$/, '');
-  // These forms are distinct in the authored noun phrases; syncretic forms
-  // such as plural „den“ in the dative are handled with a case-label question.
-  const safe = ['den', 'dem', 'einen', 'einem', 'meinen', 'meinem', 'deinen', 'deinem', 'einer', 'meiner', 'ihrer', 'dir'];
-  const answerable = token && safe.includes(token) && !/^(den Öffnungszeiten|den Folgen)\b/.test(entry.gap.split('~ ')[1]);
-  const pair = answerable ? forms.find(items => items.includes(token)) : undefined;
-  const [prompt, answer] = curated ?? (pair ? [entry.exampleDe.replace(`${entry.preposition} ${token}`, `${entry.preposition} ___`), token] : [entry.exampleDe, entry.grammaticalCase!]);
-  const options = curated ? (answer === 'en' ? ['e', 'er', 'em', 'en'] : forms.find(items => items.includes(answer))) : pair ?? ['Akkusativ', 'Dativ'];
-  const rule = entry.id === 'helfen-bei-D' ? 'helfen вимагає Dativ для особи: ich → mir.'
-    : `У конструкції «${entry.verb} ${entry.preposition}» після ${entry.preposition} вживаємо ${entry.grammaticalCase}.`;
-  return { ...base, prompt, answer, options: options && shuffle(options, random), rule };
+  if (type === 'reflexive') {
+    if (entry.reflexive !== 'required') return;
+    return { ...base, prompt: `${entry.de} · ich → ___`, answers: ['mich'], rule: 'З ich у цьому дієслові вживаємо mich.' };
+  }
+  if (type === 'perfect') {
+    const answers = perfectAnswers(entry);
+    if (!answers.length) return;
+    return { ...base, prompt: entry.de, answers, example };
+  }
+  if (type === 'present' || type === 'preterite') {
+    const form = type === 'present' ? 'praesens3sg' : 'praeteritum3sg';
+    const answers = formAnswers(entry, form);
+    if (!answers.length) return;
+    return { ...base, prompt: entry.de, answers, example };
+  }
 }
 
 export function createSession(
   pool: Entry[], level: number, direction: Direction, length: Length,
   progress: Progress[] = [], now = Date.now(), random = Math.random, mistakes = false,
 ): Question[] {
+  const history = new Map(progress.map(row => [`${row.id}:${row.exercise}`, row]));
   const relevant = progress.filter(row => row.priority > 0 || row.due <= now);
   const mistakeRows = relevant.filter(row => row.priority > 0 && row.incorrect > 0);
   const weights = new Map<string, number>();
   for (const row of relevant) {
     weights.set(row.id, (weights.get(row.id) ?? 0) + row.priority * 3 + Number(row.due <= now));
   }
-  const types: Exercise[] = ['de-uk', 'uk-de', 'prep-choice', 'case', 'reflexive', 'completion', 'sentence', 'prep-input'];
+  const types: Exercise[] = ['de-uk', 'uk-de', 'present', 'preterite', 'perfect', 'sentence', 'completion', 'reflexive'];
+  const levelsByExercise = [undefined, 'present', 'preterite', 'perfect', 'sentence'] as const;
+  const build = (entry: Entry, type: Exercise) => {
+    const row = history.get(`${entry.id}:${type}`);
+    return question(entry, type, random, pool, row ? row.correct + row.incorrect : 0);
+  };
   let ordered = shuffle(pool, random).filter(entry => !mistakes || mistakeRows.some(row => row.id === entry.id));
   if (level === 6 || typeof length === 'number') {
     ordered = ordered.map(entry => ({
@@ -127,31 +122,30 @@ export function createSession(
     })).sort((a, b) => a.rank - b.rank).map(item => item.entry);
   }
   if (level === 1 && length === 'both') {
-    return shuffle(ordered.flatMap(entry => [question(entry, 'de-uk', random, pool)!, question(entry, 'uk-de', random, pool)!]), random);
+    return shuffle(ordered.flatMap(entry => [build(entry, 'de-uk')!, build(entry, 'uk-de')!]), random);
   }
   const result: Question[] = [];
+  if (level === 5) {
+    const examples = ordered.flatMap(entry => entry.examples.map(example => ({
+      entry, type: 'sentence' as const, prompt: example.uk, answers: [example.de], example,
+    })));
+    return typeof length === 'number' ? examples.slice(0, length) : examples;
+  }
+  const activityCounts = new Map<Exercise, number>();
   for (const entry of ordered) {
-    let type: Exercise = direction === 'mixed' ? (result.length % 2 ? 'uk-de' : 'de-uk') : direction;
-    if (level === 2) type = 'prep-choice';
-    if (level === 3) type = 'case';
-    if (level === 4) type = 'prep-input';
-    if (level === 5) type = 'sentence';
-    if (level === 6) {
-      const preferred = mistakes ? mistakeRows.filter(row => row.id === entry.id).sort((a, b) => b.priority - a.priority).map(row => row.exercise) : [];
-      const rotated = [...types.slice(result.length % types.length), ...types.slice(0, result.length % types.length)];
-      let generated: Question | undefined;
-      for (const choice of new Set([...preferred, ...rotated])) {
-        generated = question(entry, choice, random, pool);
-        if (generated) break;
-      }
-      if (generated) result.push(generated);
-    } else {
-      const generated = question(entry, type, random, pool);
-      if (generated) result.push(generated);
+    const type = levelsByExercise[level - 1] ?? (direction === 'mixed' ? (result.length % 2 ? 'uk-de' : 'de-uk') : direction);
+    const preferred = mistakes ? mistakeRows.filter(row => row.id === entry.id).sort((a, b) => b.priority - a.priority).map(row => row.exercise) : [];
+    const balanced = [...types].sort((a, b) => (activityCounts.get(a) ?? 0) - (activityCounts.get(b) ?? 0));
+    const reflexive: Exercise[] = entry.reflexive === 'required' && !activityCounts.has('reflexive') ? ['reflexive'] : [];
+    const choices = level === 6 ? new Set([...preferred, ...reflexive, ...balanced]) : [type];
+    for (const choice of choices) {
+      const generated = build(entry, choice);
+      if (!generated) continue;
+      result.push(generated);
+      activityCounts.set(choice, (activityCounts.get(choice) ?? 0) + 1);
+      break;
     }
     if (result.length === length) break;
   }
   return result;
 }
-
-export const normalize = (value: string) => value.trim().normalize('NFC').toLocaleLowerCase('de');

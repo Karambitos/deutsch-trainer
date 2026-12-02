@@ -9,11 +9,26 @@ export default defineConfig({
       output: {
         manualChunks: {
           react: ['react', 'react-dom/client'],
+          vocabulary: ['./src/vocabulary.ts', './src/constructions.ts'],
         },
       },
     },
   },
   plugins: [
+    {
+      name: 'vocabulary-runtime-data',
+      enforce: 'pre',
+      transform(code, id) {
+        if (!/[/\\]vocabulary[/\\](?:[ABC][12]|unclassified)\.json$/.test(id)) return;
+        const file = JSON.parse(code);
+        return JSON.stringify({
+          entries: file.entries.map(({ type, level, article, plural, senses, notes, tags, source, ...entry }: Record<string, unknown>) => {
+            const { pages, rawIds } = source as Record<string, unknown>;
+            return { ...entry, source: { pages, rawIds } };
+          }),
+        });
+      },
+    },
     react(),
     VitePWA({
       injectRegister: false,

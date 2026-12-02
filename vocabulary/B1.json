@@ -1,0 +1,3284 @@
+{
+  "schemaVersion": 1,
+  "level": "B1",
+  "entries": [
+    {
+      "id": "verb-befehlen",
+      "type": "verb",
+      "de": "befehlen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "наказувати"
+        ],
+        "primary": "наказувати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "befiehlt"
+        ],
+        "praeteritum3sg": [
+          "befahl"
+        ],
+        "partizipII": [
+          "befohlen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r05"
+        ],
+        "originalText": "p3: befehlen (befiehlt) | befahl | hat befohlen | B1 | наказувати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-beissen",
+      "type": "verb",
+      "de": "beißen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "кусати"
+        ],
+        "primary": "кусати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "beißt"
+        ],
+        "praeteritum3sg": [
+          "biss"
+        ],
+        "partizipII": [
+          "gebissen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r06"
+        ],
+        "originalText": "p3: beißen (beißt) | biss | hat gebissen | B1 | кусати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-binden",
+      "type": "verb",
+      "de": "binden",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "в'язати"
+        ],
+        "primary": "в'язати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "bindet"
+        ],
+        "praeteritum3sg": [
+          "band"
+        ],
+        "partizipII": [
+          "gebunden"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r07"
+        ],
+        "originalText": "p3: binden (bindet) | band | hat gebunden | B1 | в'язати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-brechen",
+      "type": "verb",
+      "de": "brechen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "розбивати",
+          "ламати"
+        ],
+        "primary": "розбивати",
+        "alternatives": [
+          "ламати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "bricht"
+        ],
+        "praeteritum3sg": [
+          "brach"
+        ],
+        "partizipII": [
+          "gebrochen"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r08"
+        ],
+        "originalText": "p3: brechen (bricht) | brach | hat/ist gebrochen | B1 | розбивати; ламати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-brennen",
+      "type": "verb",
+      "de": "brennen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "горіти"
+        ],
+        "primary": "горіти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "brennt"
+        ],
+        "praeteritum3sg": [
+          "brannte"
+        ],
+        "partizipII": [
+          "gebrannt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3,
+          6
+        ],
+        "rawIds": [
+          "raw-p3-r09"
+        ],
+        "originalText": "p3: brennen (brennt) | brannte | hat gebrannt | B1 | горіти",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-empfehlen",
+      "type": "verb",
+      "de": "empfehlen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "рекомендувати"
+        ],
+        "primary": "рекомендувати",
+        "alternatives": [
+          "порадити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "empfiehlt"
+        ],
+        "praeteritum3sg": [
+          "empfahl"
+        ],
+        "partizipII": [
+          "empfohlen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r10"
+        ],
+        "originalText": "p3: empfehlen (empfiehlt) | empfahl | hat empfohlen | B1 | рекомендувати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-erschrecken",
+      "type": "verb",
+      "de": "erschrecken",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "жахатися"
+        ],
+        "primary": "жахатися",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "erschrickt"
+        ],
+        "praeteritum3sg": [
+          "erschrak"
+        ],
+        "partizipII": [
+          "erschrocken"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [
+        {
+          "id": "verb-erschrecken-variant-stark",
+          "label": "stark",
+          "usage": "",
+          "praesens3sg": [
+            "erschrickt"
+          ],
+          "praeteritum3sg": [
+            "erschrak"
+          ],
+          "partizipII": [
+            "erschrocken"
+          ],
+          "auxiliary": [
+            "sein"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        },
+        {
+          "id": "verb-erschrecken-variant-schwach",
+          "label": "schwach",
+          "usage": "",
+          "praesens3sg": [
+            "erschreckt"
+          ],
+          "praeteritum3sg": [
+            "erschreckte"
+          ],
+          "partizipII": [
+            "erschreckt"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        }
+      ],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "strong-weak-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3,
+          7
+        ],
+        "rawIds": [
+          "raw-p3-r11",
+          "raw-p7-r04"
+        ],
+        "originalText": "p3: erschrecken (erschrickt*) | erschrak* | ist erschrocken* | B1 | жахатися\np7: erschrecken (Präsens: erschreckt/erschrickt; Präteritum: erschrak/erschreckte; Perfekt: ist erschrocken/hat erschreckt)",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-fliehen",
+      "type": "verb",
+      "de": "fliehen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "тікати"
+        ],
+        "primary": "тікати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "flieht"
+        ],
+        "praeteritum3sg": [
+          "floh"
+        ],
+        "partizipII": [
+          "geflohen"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r12"
+        ],
+        "originalText": "p3: fliehen (flieht) | floh | ist geflohen | B1 | тікати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-fliessen",
+      "type": "verb",
+      "de": "fließen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "текти"
+        ],
+        "primary": "текти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "fließt"
+        ],
+        "praeteritum3sg": [
+          "floss"
+        ],
+        "partizipII": [
+          "geflossen"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "текти",
+          "alsoMatches": [
+            "verb-rinnen"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r13"
+        ],
+        "originalText": "p3: fließen (fließt) | floss | ist geflossen | B1 | текти",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-fressen",
+      "type": "verb",
+      "de": "fressen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "їсти (про тварин)"
+        ],
+        "primary": "їсти (про тварин)",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "frisst"
+        ],
+        "praeteritum3sg": [
+          "fraß"
+        ],
+        "partizipII": [
+          "gefressen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r14"
+        ],
+        "originalText": "p3: fressen (frisst) | fraß | hat gefressen | B1 | їсти (про тварин)",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-frieren",
+      "type": "verb",
+      "de": "frieren",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "мерзнути"
+        ],
+        "primary": "мерзнути",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "friert"
+        ],
+        "praeteritum3sg": [
+          "fror"
+        ],
+        "partizipII": [
+          "gefroren"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r15"
+        ],
+        "originalText": "p3: frieren (friert) | fror | hat/ist gefroren | B1 | мерзнути",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-gelingen",
+      "type": "verb",
+      "de": "gelingen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "вдаватися"
+        ],
+        "primary": "вдаватися",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "gelingt"
+        ],
+        "praeteritum3sg": [
+          "gelang"
+        ],
+        "partizipII": [
+          "gelungen"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r16"
+        ],
+        "originalText": "p3: gelingen (gelingt) | gelang | ist gelungen | B1 | вдаватися",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-gelten",
+      "type": "verb",
+      "de": "gelten",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "вважатися"
+        ],
+        "primary": "вважатися",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "gilt"
+        ],
+        "praeteritum3sg": [
+          "galt"
+        ],
+        "partizipII": [
+          "gegolten"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r17"
+        ],
+        "originalText": "p3: gelten (gilt) | galt | hat gegolten | B1 | вважатися",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-geniessen",
+      "type": "verb",
+      "de": "genießen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "насолоджуватися"
+        ],
+        "primary": "насолоджуватися",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "genießt"
+        ],
+        "praeteritum3sg": [
+          "genoss"
+        ],
+        "partizipII": [
+          "genossen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r18"
+        ],
+        "originalText": "p3: genießen (genießt) | genoss | hat genossen | B1 | насолоджуватися",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-geschehen",
+      "type": "verb",
+      "de": "geschehen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "траплятися"
+        ],
+        "primary": "траплятися",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "geschieht"
+        ],
+        "praeteritum3sg": [
+          "geschah"
+        ],
+        "partizipII": [
+          "geschehen"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r19"
+        ],
+        "originalText": "p3: geschehen (geschieht) | geschah | ist geschehen | B1 | траплятися",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-giessen",
+      "type": "verb",
+      "de": "gießen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "лити"
+        ],
+        "primary": "лити",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "gießt"
+        ],
+        "praeteritum3sg": [
+          "goss"
+        ],
+        "partizipII": [
+          "gegossen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r20"
+        ],
+        "originalText": "p3: gießen (gießt) | goss | hat gegossen | B1 | лити",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-gleichen",
+      "type": "verb",
+      "de": "gleichen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "бути схожим"
+        ],
+        "primary": "бути схожим",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "gleicht"
+        ],
+        "praeteritum3sg": [
+          "glich"
+        ],
+        "partizipII": [
+          "geglichen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r21"
+        ],
+        "originalText": "p3: gleichen (gleicht) | glich | hat geglichen | B1 | бути схожим",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-graben",
+      "type": "verb",
+      "de": "graben",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "копати"
+        ],
+        "primary": "копати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "gräbt"
+        ],
+        "praeteritum3sg": [
+          "grub"
+        ],
+        "partizipII": [
+          "gegraben"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r22"
+        ],
+        "originalText": "p3: graben (gräbt) | grub | hat gegraben | B1 | копати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-greifen",
+      "type": "verb",
+      "de": "greifen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "хапати",
+          "схопити",
+          "вдаватися (до чогось)"
+        ],
+        "primary": "хапати",
+        "alternatives": [
+          "схопити",
+          "вдаватися (до чогось)"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "greift"
+        ],
+        "praeteritum3sg": [
+          "griff"
+        ],
+        "partizipII": [
+          "gegriffen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r23"
+        ],
+        "originalText": "p3: greifen (greift) | griff | hat gegriffen | B1 | хапати; схопити; вдаватися (до чогось)",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-halten",
+      "type": "verb",
+      "de": "halten",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "тримати"
+        ],
+        "primary": "тримати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "hält"
+        ],
+        "praeteritum3sg": [
+          "hielt"
+        ],
+        "partizipII": [
+          "gehalten"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r24"
+        ],
+        "originalText": "p3: halten (hält) | hielt | hat gehalten | B1 | тримати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-haengen",
+      "type": "verb",
+      "de": "hängen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "висіти"
+        ],
+        "primary": "висіти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "hängt"
+        ],
+        "praeteritum3sg": [
+          "hing"
+        ],
+        "partizipII": [
+          "gehangen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [
+        {
+          "id": "verb-haengen-variant-stark",
+          "label": "stark",
+          "usage": "",
+          "praesens3sg": [
+            "hängt"
+          ],
+          "praeteritum3sg": [
+            "hing"
+          ],
+          "partizipII": [
+            "gehangen"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        },
+        {
+          "id": "verb-haengen-variant-schwach",
+          "label": "schwach",
+          "usage": "",
+          "praesens3sg": [
+            "hängt"
+          ],
+          "praeteritum3sg": [
+            "hängte"
+          ],
+          "partizipII": [
+            "gehängt"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        }
+      ],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "strong-weak-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3,
+          7
+        ],
+        "rawIds": [
+          "raw-p3-r25",
+          "raw-p7-r06"
+        ],
+        "originalText": "p3: hängen (hängt) | hing* | hat gehangen* | B1 | висіти\np7: hängen (Präteritum: hing/hängte; Perfekt: hat gehangen/hat gehängt)",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-heben",
+      "type": "verb",
+      "de": "heben",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "піднімати"
+        ],
+        "primary": "піднімати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "hebt"
+        ],
+        "praeteritum3sg": [
+          "hob"
+        ],
+        "partizipII": [
+          "gehoben"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r26"
+        ],
+        "originalText": "p3: heben (hebt) | hob | hat gehoben | B1 | піднімати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-klingen",
+      "type": "verb",
+      "de": "klingen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "звучати"
+        ],
+        "primary": "звучати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "klingt"
+        ],
+        "praeteritum3sg": [
+          "klang"
+        ],
+        "partizipII": [
+          "geklungen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r27"
+        ],
+        "originalText": "p3: klingen (klingt) | klang | hat geklungen | B1 | звучати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-lassen",
+      "type": "verb",
+      "de": "lassen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "залишати"
+        ],
+        "primary": "залишати",
+        "alternatives": [
+          "дозволяти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "lässt"
+        ],
+        "praeteritum3sg": [
+          "ließ"
+        ],
+        "partizipII": [
+          "gelassen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r28"
+        ],
+        "originalText": "p3: lassen (lässt) | ließ | hat gelassen | B1 | залишати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-leiden",
+      "type": "verb",
+      "de": "leiden",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "страждати",
+          "хворіти"
+        ],
+        "primary": "страждати",
+        "alternatives": [
+          "хворіти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "leidet"
+        ],
+        "praeteritum3sg": [
+          "litt"
+        ],
+        "partizipII": [
+          "gelitten"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r29"
+        ],
+        "originalText": "p3: leiden (leidet) | litt | hat gelitten | B1 | страждати; хворіти",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-leihen",
+      "type": "verb",
+      "de": "leihen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "позичати"
+        ],
+        "primary": "позичати",
+        "alternatives": [
+          "позичити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "leiht"
+        ],
+        "praeteritum3sg": [
+          "lieh"
+        ],
+        "partizipII": [
+          "geliehen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r30"
+        ],
+        "originalText": "p3: leihen (leiht) | lieh | hat geliehen | B1 | позичати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-luegen",
+      "type": "verb",
+      "de": "lügen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "брехати"
+        ],
+        "primary": "брехати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "lügt"
+        ],
+        "praeteritum3sg": [
+          "log"
+        ],
+        "partizipII": [
+          "gelogen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r31"
+        ],
+        "originalText": "p3: lügen (lügt) | log | hat gelogen | B1 | брехати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-meiden",
+      "type": "verb",
+      "de": "meiden",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "уникати"
+        ],
+        "primary": "уникати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "meidet"
+        ],
+        "praeteritum3sg": [
+          "mied"
+        ],
+        "partizipII": [
+          "gemieden"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r32"
+        ],
+        "originalText": "p3: meiden (meidet) | mied | hat gemieden | B1 | уникати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-messen",
+      "type": "verb",
+      "de": "messen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "міряти"
+        ],
+        "primary": "міряти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "misst"
+        ],
+        "praeteritum3sg": [
+          "maß"
+        ],
+        "partizipII": [
+          "gemessen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          3
+        ],
+        "rawIds": [
+          "raw-p3-r33"
+        ],
+        "originalText": "p3: messen (misst) | maß | hat gemessen | B1 | міряти",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-raten",
+      "type": "verb",
+      "de": "raten",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "радити"
+        ],
+        "primary": "радити",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "rät"
+        ],
+        "praeteritum3sg": [
+          "riet"
+        ],
+        "partizipII": [
+          "geraten"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r01"
+        ],
+        "originalText": "p4: raten (rät) | riet | hat geraten | B1 | радити",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-reiben",
+      "type": "verb",
+      "de": "reiben",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "терти"
+        ],
+        "primary": "терти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "reibt"
+        ],
+        "praeteritum3sg": [
+          "rieb"
+        ],
+        "partizipII": [
+          "gerieben"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r02"
+        ],
+        "originalText": "p4: reiben (reibt) | rieb | hat gerieben | B1 | терти",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-reiten",
+      "type": "verb",
+      "de": "reiten",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "їздити верхи"
+        ],
+        "primary": "їздити верхи",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "reitet"
+        ],
+        "praeteritum3sg": [
+          "ritt"
+        ],
+        "partizipII": [
+          "geritten"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r03"
+        ],
+        "originalText": "p4: reiten (reitet) | ritt | hat/ist geritten | B1 | їздити верхи",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schaffen",
+      "type": "verb",
+      "de": "schaffen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "створювати"
+        ],
+        "primary": "створювати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schafft"
+        ],
+        "praeteritum3sg": [
+          "schuf"
+        ],
+        "partizipII": [
+          "geschaffen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [
+        {
+          "id": "verb-schaffen-variant-stark",
+          "label": "stark",
+          "usage": "",
+          "praesens3sg": [
+            "schafft"
+          ],
+          "praeteritum3sg": [
+            "schuf"
+          ],
+          "partizipII": [
+            "geschaffen"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        },
+        {
+          "id": "verb-schaffen-variant-schwach",
+          "label": "schwach",
+          "usage": "",
+          "praesens3sg": [
+            "schafft"
+          ],
+          "praeteritum3sg": [
+            "schaffte"
+          ],
+          "partizipII": [
+            "geschafft"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        }
+      ],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "strong-weak-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4,
+          7
+        ],
+        "rawIds": [
+          "raw-p4-r04",
+          "raw-p7-r10"
+        ],
+        "originalText": "p4: schaffen (schafft) | schuf* | hat geschaffen* | B1 | створювати\np7: schaffen (Präteritum: schuf/schaffte; Perfekt: hat geschaffen/hat geschafft)",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-scheiden",
+      "type": "verb",
+      "de": "scheiden",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "розділяти"
+        ],
+        "primary": "розділяти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "scheidet"
+        ],
+        "praeteritum3sg": [
+          "schied"
+        ],
+        "partizipII": [
+          "geschieden"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r05"
+        ],
+        "originalText": "p4: scheiden (scheidet) | schied | hat/ist geschieden | B1 | розділяти",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-scheinen",
+      "type": "verb",
+      "de": "scheinen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "світити"
+        ],
+        "primary": "світити",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "scheint"
+        ],
+        "praeteritum3sg": [
+          "schien"
+        ],
+        "partizipII": [
+          "geschienen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r06"
+        ],
+        "originalText": "p4: scheinen (scheint) | schien | hat geschienen | B1 | світити",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schieben",
+      "type": "verb",
+      "de": "schieben",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "сунути"
+        ],
+        "primary": "сунути",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schiebt"
+        ],
+        "praeteritum3sg": [
+          "schob"
+        ],
+        "partizipII": [
+          "geschoben"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r07"
+        ],
+        "originalText": "p4: schieben (schiebt) | schob | hat geschoben | B1 | сунути",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schiessen",
+      "type": "verb",
+      "de": "schießen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "стріляти"
+        ],
+        "primary": "стріляти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schießt"
+        ],
+        "praeteritum3sg": [
+          "schoss"
+        ],
+        "partizipII": [
+          "geschossen"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r08"
+        ],
+        "originalText": "p4: schießen (schießt) | schoss | hat/ist geschossen | B1 | стріляти",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schlagen",
+      "type": "verb",
+      "de": "schlagen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "бити"
+        ],
+        "primary": "бити",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schlägt"
+        ],
+        "praeteritum3sg": [
+          "schlug"
+        ],
+        "partizipII": [
+          "geschlagen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r09"
+        ],
+        "originalText": "p4: schlagen (schlägt) | schlug | hat geschlagen | B1 | бити",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schmeissen",
+      "type": "verb",
+      "de": "schmeißen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "кидати"
+        ],
+        "primary": "кидати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schmeißt"
+        ],
+        "praeteritum3sg": [
+          "schmiss"
+        ],
+        "partizipII": [
+          "geschmissen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "кидати",
+          "alsoMatches": [
+            "verb-werfen"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r10"
+        ],
+        "originalText": "p4: schmeißen (schmeißt) | schmiss | hat geschmissen | B1 | кидати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schneiden",
+      "type": "verb",
+      "de": "schneiden",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "різати"
+        ],
+        "primary": "різати",
+        "alternatives": [
+          "порізати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schneidet"
+        ],
+        "praeteritum3sg": [
+          "schnitt"
+        ],
+        "partizipII": [
+          "geschnitten"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r11"
+        ],
+        "originalText": "p4: schneiden (schneidet) | schnitt | hat geschnitten | B1 | різати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schreien",
+      "type": "verb",
+      "de": "schreien",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "кричати"
+        ],
+        "primary": "кричати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schreit"
+        ],
+        "praeteritum3sg": [
+          "schrie"
+        ],
+        "partizipII": [
+          "geschrien"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r12"
+        ],
+        "originalText": "p4: schreien (schreit) | schrie | hat geschrien | B1 | кричати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-senden",
+      "type": "verb",
+      "de": "senden",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "транслювати",
+          "надсилати"
+        ],
+        "primary": "транслювати",
+        "alternatives": [
+          "надсилати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "sendet"
+        ],
+        "praeteritum3sg": [
+          "sandte"
+        ],
+        "partizipII": [
+          "gesandt"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [
+        {
+          "id": "verb-senden-variant-stark",
+          "label": "stark",
+          "usage": "",
+          "praesens3sg": [
+            "sendet"
+          ],
+          "praeteritum3sg": [
+            "sandte"
+          ],
+          "partizipII": [
+            "gesandt"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        },
+        {
+          "id": "verb-senden-variant-schwach",
+          "label": "schwach",
+          "usage": "",
+          "praesens3sg": [
+            "sendet"
+          ],
+          "praeteritum3sg": [
+            "sendete"
+          ],
+          "partizipII": [
+            "gesendet"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        }
+      ],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [
+        "PDF S. 6: Präteritum mit Endungen -te/-test/-te/-ten/-tet/-ten."
+      ],
+      "tags": [
+        "irregular",
+        "mixed",
+        "strong-weak-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4,
+          6,
+          7
+        ],
+        "rawIds": [
+          "raw-p4-r13",
+          "raw-p7-r13"
+        ],
+        "originalText": "p4: senden (sendet) | sandte* | hat gesandt* | B1 | транслювати; надсилати\np7: senden (Präteritum: sandte/sendete); Perfekt: hat gesandt/hat gesendet)",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-sinken",
+      "type": "verb",
+      "de": "sinken",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "опускати"
+        ],
+        "primary": "опускатися",
+        "alternatives": [
+          "опускати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "sinkt"
+        ],
+        "praeteritum3sg": [
+          "sank"
+        ],
+        "partizipII": [
+          "gesunken"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [
+        {
+          "field": "translation",
+          "sourceValue": "опускати",
+          "issue": "sinken is intransitive (to sink, go down); 'опускати' is transitive.",
+          "suggestion": "опускатися; тонути"
+        }
+      ],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r14"
+        ],
+        "originalText": "p4: sinken (sinkt) | sank | ist gesunken | B1 | опускати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": true,
+      "reviewReasons": [
+        "Source translation 'опускати' does not match the intransitive verb."
+      ]
+    },
+    {
+      "id": "verb-springen",
+      "type": "verb",
+      "de": "springen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "стрибати"
+        ],
+        "primary": "стрибати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "springt"
+        ],
+        "praeteritum3sg": [
+          "sprang"
+        ],
+        "partizipII": [
+          "gesprungen"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4,
+          8
+        ],
+        "rawIds": [
+          "raw-p4-r15",
+          "raw-p8-r28"
+        ],
+        "originalText": "p4: springen (springt) | sprang | ist gesprungen | B1 | стрибати\np8: springen | sprang | gesprungen | стрибати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-stehlen",
+      "type": "verb",
+      "de": "stehlen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "красти"
+        ],
+        "primary": "красти",
+        "alternatives": [
+          "вкрасти"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "stiehlt"
+        ],
+        "praeteritum3sg": [
+          "stahl"
+        ],
+        "partizipII": [
+          "gestohlen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r16"
+        ],
+        "originalText": "p4: stehlen (stiehlt) | stahl | hat gestohlen | B1 | красти",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-stinken",
+      "type": "verb",
+      "de": "stinken",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "тхнути"
+        ],
+        "primary": "тхнути",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "stinkt"
+        ],
+        "praeteritum3sg": [
+          "stank"
+        ],
+        "partizipII": [
+          "gestunken"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r17"
+        ],
+        "originalText": "p4: stinken (stinkt) | stank | hat gestunken | B1 | тхнути",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-streiten",
+      "type": "verb",
+      "de": "streiten",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "сварити",
+          "сперечатися"
+        ],
+        "primary": "сварити",
+        "alternatives": [
+          "сперечатися"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "streitet"
+        ],
+        "praeteritum3sg": [
+          "stritt"
+        ],
+        "partizipII": [
+          "gestritten"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r18"
+        ],
+        "originalText": "p4: streiten (streitet) | stritt | hat gestritten | B1 | сварити; сперечатися",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-tragen",
+      "type": "verb",
+      "de": "tragen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "носити"
+        ],
+        "primary": "носити",
+        "alternatives": [
+          "нести"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "trägt"
+        ],
+        "praeteritum3sg": [
+          "trug"
+        ],
+        "partizipII": [
+          "getragen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r19"
+        ],
+        "originalText": "p4: tragen (trägt) | trug | hat getragen | B1 | носити",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-treten",
+      "type": "verb",
+      "de": "treten",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "ступати"
+        ],
+        "primary": "ступати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "tritt"
+        ],
+        "praeteritum3sg": [
+          "trat"
+        ],
+        "partizipII": [
+          "getreten"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r20"
+        ],
+        "originalText": "p4: treten (tritt) | trat | hat/ist getreten | B1 | ступати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-truegen",
+      "type": "verb",
+      "de": "trügen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "обманювати"
+        ],
+        "primary": "обманювати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "trügt"
+        ],
+        "praeteritum3sg": [
+          "trog"
+        ],
+        "partizipII": [
+          "getrogen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r21"
+        ],
+        "originalText": "p4: trügen (trügt) | trog | hat getrogen | B1 | обманювати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-verzeihen",
+      "type": "verb",
+      "de": "verzeihen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "пробачати"
+        ],
+        "primary": "пробачати",
+        "alternatives": [
+          "пробачити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "verzeiht"
+        ],
+        "praeteritum3sg": [
+          "verzieh"
+        ],
+        "partizipII": [
+          "verziehen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r22"
+        ],
+        "originalText": "p4: verzeihen (verzeiht) | verzieh | hat verziehen | B1 | пробачати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-weisen",
+      "type": "verb",
+      "de": "weisen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "вказувати"
+        ],
+        "primary": "вказувати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "weist"
+        ],
+        "praeteritum3sg": [
+          "wies"
+        ],
+        "partizipII": [
+          "gewiesen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r23"
+        ],
+        "originalText": "p4: weisen (weist) | wies | hat gewiesen | B1 | вказувати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-werben",
+      "type": "verb",
+      "de": "werben",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "рекламувати"
+        ],
+        "primary": "рекламувати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "wirbt"
+        ],
+        "praeteritum3sg": [
+          "warb"
+        ],
+        "partizipII": [
+          "geworben"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r24"
+        ],
+        "originalText": "p4: werben (wirbt) | warb | hat geworben | B1 | рекламувати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-wiegen",
+      "type": "verb",
+      "de": "wiegen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "важити"
+        ],
+        "primary": "важити",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "wiegt"
+        ],
+        "praeteritum3sg": [
+          "wog"
+        ],
+        "partizipII": [
+          "gewogen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r25"
+        ],
+        "originalText": "p4: wiegen (wiegt) | wog | hat gewogen | B1 | важити",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-zwingen",
+      "type": "verb",
+      "de": "zwingen",
+      "level": "B1",
+      "translations": {
+        "source": [
+          "змушувати"
+        ],
+        "primary": "змушувати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "zwingt"
+        ],
+        "praeteritum3sg": [
+          "zwang"
+        ],
+        "partizipII": [
+          "gezwungen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [
+        {
+          "uk": "змушувати",
+          "alsoMatches": [
+            "verb-bewegen"
+          ]
+        }
+      ],
+      "corrections": [],
+      "source": {
+        "pages": [
+          4
+        ],
+        "rawIds": [
+          "raw-p4-r26"
+        ],
+        "originalText": "p4: zwingen (zwingt) | zwang | hat gezwungen | B1 | змушувати",
+        "sourceLevels": [
+          "B1"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    }
+  ]
+}

@@ -1,4 +1,5 @@
-export const exerciseTypes = ['de-uk', 'uk-de', 'prep-choice', 'case', 'prep-input', 'sentence', 'reflexive', 'completion'] as const;
+export const legacyExerciseTypes = ['de-uk', 'uk-de', 'prep-choice', 'case', 'prep-input', 'sentence', 'reflexive', 'completion'] as const;
+export const exerciseTypes = [...legacyExerciseTypes, 'present', 'preterite', 'perfect'] as const;
 export type Exercise = typeof exerciseTypes[number];
 export interface Progress {
   id: string;

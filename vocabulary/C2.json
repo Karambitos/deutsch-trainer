@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "level": "C2",
+  "entries": [
+    {
+      "id": "verb-bersten",
+      "type": "verb",
+      "de": "bersten",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "тріскати"
+        ],
+        "primary": "тріскати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "birst"
+        ],
+        "praeteritum3sg": [
+          "barst"
+        ],
+        "partizipII": [
+          "geborsten"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [
+          "raw-p6-r05"
+        ],
+        "originalText": "p6: bersten (birst) | barst | ist geborsten | C2 | тріскати",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-bleichen",
+      "type": "verb",
+      "de": "bleichen",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "бліднути",
+          "білити"
+        ],
+        "primary": "бліднути",
+        "alternatives": [
+          "білити"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "bleicht"
+        ],
+        "praeteritum3sg": [
+          "blich"
+        ],
+        "partizipII": [
+          "geblichen"
+        ],
+        "auxiliary": [
+          "sein"
+        ]
+      },
+      "formVariants": [
+        {
+          "id": "verb-bleichen-variant-stark",
+          "label": "stark",
+          "usage": "",
+          "praesens3sg": [
+            "bleicht"
+          ],
+          "praeteritum3sg": [
+            "blich"
+          ],
+          "partizipII": [
+            "geblichen"
+          ],
+          "auxiliary": [
+            "sein"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        },
+        {
+          "id": "verb-bleichen-variant-schwach",
+          "label": "schwach",
+          "usage": "",
+          "praesens3sg": [
+            "bleicht"
+          ],
+          "praeteritum3sg": [
+            "bleichte"
+          ],
+          "partizipII": [
+            "gebleicht"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        }
+      ],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "strong-weak-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6,
+          7
+        ],
+        "rawIds": [
+          "raw-p6-r06",
+          "raw-p7-r03"
+        ],
+        "originalText": "p6: bleichen (bleicht) | blich* | ist geblichen* | C2 | бліднути; білити\np7: bleichen (Präteritum: blich/bleichte; Perfekt: ist geblichen/hat gebleicht)",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-dreschen",
+      "type": "verb",
+      "de": "dreschen",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "молотити"
+        ],
+        "primary": "молотити",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "drischt"
+        ],
+        "praeteritum3sg": [
+          "drosch"
+        ],
+        "partizipII": [
+          "gedroschen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [
+          "raw-p6-r07"
+        ],
+        "originalText": "p6: dreschen (drischt) | drosch | hat gedroschen | C2 | молотити",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-flechten",
+      "type": "verb",
+      "de": "flechten",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "плести"
+        ],
+        "primary": "плести",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "flicht"
+        ],
+        "praeteritum3sg": [
+          "flocht"
+        ],
+        "partizipII": [
+          "geflochten"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [
+          "raw-p6-r08"
+        ],
+        "originalText": "p6: flechten (flicht) | flocht | hat geflochten | C2 | плести",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-glimmen",
+      "type": "verb",
+      "de": "glimmen",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "тліти"
+        ],
+        "primary": "тліти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "glimmt"
+        ],
+        "praeteritum3sg": [
+          "glomm"
+        ],
+        "partizipII": [
+          "geglommen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [
+        {
+          "id": "verb-glimmen-variant-stark",
+          "label": "stark",
+          "usage": "",
+          "praesens3sg": [
+            "glimmt"
+          ],
+          "praeteritum3sg": [
+            "glomm"
+          ],
+          "partizipII": [
+            "geglommen"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        },
+        {
+          "id": "verb-glimmen-variant-schwach",
+          "label": "schwach",
+          "usage": "",
+          "praesens3sg": [
+            "glimmt"
+          ],
+          "praeteritum3sg": [
+            "glimmte"
+          ],
+          "partizipII": [
+            "geglimmt"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        }
+      ],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "strong-weak-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6,
+          7
+        ],
+        "rawIds": [
+          "raw-p6-r09",
+          "raw-p7-r05"
+        ],
+        "originalText": "p6: glimmen (glimmt) | glomm* | hat geglommen* | C2 | тліти\np7: glimmen (Präteritum: glomm/glimmte; Perfekt: hat geglommen/hat geglimmt)",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-hauen",
+      "type": "verb",
+      "de": "hauen",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "стукати",
+          "рубати"
+        ],
+        "primary": "стукати",
+        "alternatives": [
+          "рубати"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "haut"
+        ],
+        "praeteritum3sg": [
+          "hieb"
+        ],
+        "partizipII": [
+          "gehauen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [
+        {
+          "id": "verb-hauen-variant-stark",
+          "label": "stark",
+          "usage": "",
+          "praesens3sg": [
+            "haut"
+          ],
+          "praeteritum3sg": [
+            "hieb"
+          ],
+          "partizipII": [
+            "gehauen"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        },
+        {
+          "id": "verb-hauen-variant-schwach",
+          "label": "schwach",
+          "usage": "",
+          "praesens3sg": [
+            "haut"
+          ],
+          "praeteritum3sg": [
+            "haute"
+          ],
+          "partizipII": [
+            "gehaut"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        }
+      ],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "strong-weak-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6,
+          7
+        ],
+        "rawIds": [
+          "raw-p6-r10",
+          "raw-p7-r07"
+        ],
+        "originalText": "p6: hauen (haut) | hieb* | hat gehauen* | C2 | стукати, рубати\np7: hauen (Präteritum: hieb/haute; Perfekt: hat gehauen/hat gehaut)",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-schelten",
+      "type": "verb",
+      "de": "schelten",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "лаяти"
+        ],
+        "primary": "лаяти",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schilt"
+        ],
+        "praeteritum3sg": [
+          "schalt"
+        ],
+        "partizipII": [
+          "gescholten"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [
+          "raw-p6-r11"
+        ],
+        "originalText": "p6: schelten (schilt) | schalt | hat gescholten | C2 | лаяти",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-scheren",
+      "type": "verb",
+      "de": "scheren",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "стригти",
+          "підстригати (кущі)"
+        ],
+        "primary": "стригти",
+        "alternatives": [
+          "підстригати (кущі)"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "schert"
+        ],
+        "praeteritum3sg": [
+          "schor"
+        ],
+        "partizipII": [
+          "geschoren"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [
+        {
+          "id": "verb-scheren-variant-stark",
+          "label": "stark",
+          "usage": "",
+          "praesens3sg": [
+            "schert"
+          ],
+          "praeteritum3sg": [
+            "schor"
+          ],
+          "partizipII": [
+            "geschoren"
+          ],
+          "auxiliary": [
+            "haben"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        },
+        {
+          "id": "verb-scheren-variant-schwach",
+          "label": "schwach",
+          "usage": "",
+          "praesens3sg": [
+            "schert"
+          ],
+          "praeteritum3sg": [
+            "scherte"
+          ],
+          "partizipII": [
+            "geschert"
+          ],
+          "auxiliary": [
+            "haben",
+            "sein"
+          ],
+          "senseIds": [],
+          "origin": "source"
+        }
+      ],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "strong-weak-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6,
+          7
+        ],
+        "rawIds": [
+          "raw-p6-r12",
+          "raw-p7-r11"
+        ],
+        "originalText": "p6: scheren (schert) | schor* | hat geschoren* | C2 | стригти; підстригати (кущі)\np7: scheren (Präteritum: schor/scherte); Perfekt: hat geschoren/hat/ist geschert)",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-speien",
+      "type": "verb",
+      "de": "speien",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "викидати (лаву)"
+        ],
+        "primary": "викидати (лаву)",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "speit"
+        ],
+        "praeteritum3sg": [
+          "spie"
+        ],
+        "partizipII": [
+          "gespien"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [
+          "raw-p6-r13"
+        ],
+        "originalText": "p6: speien (speit) | spie | hat gespien | C2 | викидати (лаву)",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-stieben",
+      "type": "verb",
+      "de": "stieben",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "розпилятися",
+          "розлітатися"
+        ],
+        "primary": "розпилятися",
+        "alternatives": [
+          "розлітатися"
+        ]
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "stiebt"
+        ],
+        "praeteritum3sg": [
+          "stob"
+        ],
+        "partizipII": [
+          "gestoben"
+        ],
+        "auxiliary": [
+          "haben",
+          "sein"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular",
+        "haben-sein-variants"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [
+          "raw-p6-r14"
+        ],
+        "originalText": "p6: stieben (stiebt) | stob | hat/ist gestoben | C2 | розпилятися, розлітатися",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-verdriessen",
+      "type": "verb",
+      "de": "verdrießen",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "дратувати"
+        ],
+        "primary": "дратувати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "verdrießt"
+        ],
+        "praeteritum3sg": [
+          "verdross"
+        ],
+        "partizipII": [
+          "verdrossen"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [
+          "raw-p6-r15"
+        ],
+        "originalText": "p6: verdrießen (verdrießt) | verdross | hat verdrossen | C2 | дратувати",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    },
+    {
+      "id": "verb-weben",
+      "type": "verb",
+      "de": "weben",
+      "level": "C2",
+      "translations": {
+        "source": [
+          "ткати"
+        ],
+        "primary": "ткати",
+        "alternatives": []
+      },
+      "article": null,
+      "plural": null,
+      "forms": {
+        "praesens3sg": [
+          "webt"
+        ],
+        "praeteritum3sg": [
+          "wob"
+        ],
+        "partizipII": [
+          "gewoben"
+        ],
+        "auxiliary": [
+          "haben"
+        ]
+      },
+      "formVariants": [],
+      "separablePrefix": null,
+      "reflexive": null,
+      "senses": [],
+      "examples": [],
+      "notes": [],
+      "tags": [
+        "irregular"
+      ],
+      "reverseTranslationWarnings": [],
+      "corrections": [],
+      "source": {
+        "pages": [
+          6
+        ],
+        "rawIds": [
+          "raw-p6-r16"
+        ],
+        "originalText": "p6: weben (webt) | wob* | hat gewoben* | C2 | ткати",
+        "sourceLevels": [
+          "C2"
+        ],
+        "formsOrigin": "source"
+      },
+      "needsReview": false,
+      "reviewReasons": []
+    }
+  ]
+}
