@@ -2,7 +2,7 @@
 
 Deutsch Trainer is a Ukrainian-language learning app for German verbs, vocabulary cards, and verb–preposition constructions. Both trainers offer six activities without unlock requirements. The vocabulary, exercises, and statistics work locally once the application has been cached.
 
-[Vocabulary index](vocabulary/index.json) and [audit](vocabulary/vocabulary-audit.md) document the seven source sets and 23 existing examples. The app preserves dataset IDs. It uses corrected translations and variant forms, while the dictionary exposes source translations and page references. The raw transcription and audit stay out of the application bundle.
+[Vocabulary index](vocabulary/index.json) and [audit](vocabulary/vocabulary-audit.md) document the seven source sets and 23 original source examples. The seven authored files provide 567 bilingual examples across all 189 entries. The app preserves the source version of the single duplicate for `surfen`, leaving 589 distinct examples available offline. The app preserves dataset IDs. It uses corrected translations and variant forms, while the dictionary exposes source translations and page references. The raw transcription and audit stay out of the application bundle.
 
 ## Local Development
 
@@ -21,11 +21,11 @@ Open `/deutsch-trainer/` on the local Vite address. To test the service worker, 
 
 ## Modules
 
-- **Vocabulary flashcards** supports German to Ukrainian, Ukrainian to German, and mixed practice. Choose a CEFR level, personal words, or all words and set a session length of 5, 10, 20, or all. Filter by due or difficult cards. “I don’t know” schedules the card in 10 minutes and adds at most one retry to the current session. “Hard” schedules it in one day and preserves the streak. “I don’t know” resets the streak. “I know” schedules the card in 1, 2, 4, 8, 16, 32, or 60 days according to the streak. Due and difficult cards take precedence over new cards. In each direction, completed presentations advance through the existing translations and examples. An in-session retry keeps the original prompt and example.
+- **Vocabulary flashcards** supports German to Ukrainian, Ukrainian to German, and mixed practice. Choose a CEFR level, personal words, or all words and set a session length of 5, 10, 20, or all. Filter by due or difficult cards. “I don’t know” schedules the card in 10 minutes and adds at most one retry to the current session. “Hard” schedules it in one day and preserves the streak. “I don’t know” resets the streak. “I know” schedules the card in 1, 2, 4, 8, 16, 32, or 60 days according to the streak. Due and difficult cards take precedence over new cards. Quiz feedback and revealed cards show an example and its Ukrainian translation, while the dictionary and mistake review list every example for the word. In each direction, completed presentations advance through the existing translations and examples. An in-session retry keeps the original prompt and example.
 - **Irregular verbs** uses the CEFR dataset and its conjugation fields.
 - **Verbs with prepositions** uses the original 114 constructions, including 31 priority items, with the original six activities, dictionary, and mistake review.
 
-The dashboard links to dictionary, progress, and settings. Add, edit, or delete local words in the personal dictionary. Personal words appear in the All and Personal flashcard sets.
+The dashboard links to dictionary, progress, and settings. Add, edit, or delete local words in the personal dictionary. Personal words appear in the All and Personal flashcard sets. A personal word can include a German example and an optional Ukrainian translation, both included in backups.
 
 ## Exercises
 
@@ -34,7 +34,7 @@ The irregular verb filter selects all entries, a CEFR level (A1–C2), or unclas
 1. **Meaning** supports German to Ukrainian, Ukrainian to German, and mixed practice. A complete session asks one question per selected word, or two with both directions. Each attempt advances the translation for that direction when alternatives exist. Reverse questions accept all matching options recorded in the dataset, including known equivalents from a different CEFR level.
 2. **Präsens** and 3. **Präteritum** ask for the third-person singular form.
 4. **Perfekt** asks for the auxiliary infinitive plus Partizip II. Accepted pairs keep the auxiliary and participle from the same recorded variant.
-5. **Sentences** uses the 23 source examples and gives learners a reference and self-assessment. This activity is unavailable for scopes with no examples.
+5. **Sentences** uses the merged examples and gives learners a reference and self-assessment. This activity is unavailable for scopes with no examples.
 6. **Automatic practice** mixes applicable translation, verb-form, reflexive, completion, and sentence exercises.
 
 The separate verb–preposition module provides preposition and case exercises.

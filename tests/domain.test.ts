@@ -20,10 +20,10 @@ describe('published vocabulary', () => {
     expect(vocabulary).toHaveLength(189);
     expect(new Set(vocabulary.map(entry => entry.id)).size).toBe(189);
     expect(scopes.slice(1).map(scope => scoped(scope).length)).toEqual(index.files.map(file => file.entryCount));
-    expect(vocabulary.flatMap(entry => entry.examples)).toHaveLength(23);
+    expect(vocabulary.flatMap(entry => entry.examples).filter(example => example.origin === 'source')).toHaveLength(23);
     expect(vocabulary.filter(entry => entry.needsReview)).toHaveLength(2);
     expect(vocabulary.every(entry => entry.translations.primary && entry.source.pages.length)).toBe(true);
-    expect(vocabulary.some(entry => entry.examples.length === 0)).toBe(true);
+    expect(vocabulary.every(entry => entry.examples.length >= 3)).toBe(true);
   });
 
   it('keeps source translations for traceability and excludes known errors from answers', () => {
@@ -93,8 +93,12 @@ describe('quiz sessions', () => {
     expect(germanFirst.answers).toEqual(['опускатися', 'тонути']);
   });
 
-  it('builds forms without examples and uses all 23 originals in a full sentence session', () => {
-    expect(createSession(scoped('C1'), 5, 'mixed', 'all')).toEqual([]);
+  it('uses all distinct examples in a full sentence session and rotates short sessions', () => {
+    expect(createSession(scoped('C1'), 5, 'mixed', 'all')).toHaveLength(66);
+    const first = createSession([sinken], 5, 'mixed', 5)[0];
+    const next = createSession([sinken], 5, 'mixed', 5, [schedule(sinken.id, 'sentence', true, 0)])[0];
+    expect(first.example).toEqual(sinken.examples[0]);
+    expect(next.example).toEqual(sinken.examples[1]);
     const originals = vocabulary.flatMap(entry => entry.examples.map(example => example.id)).sort();
     const examples = createSession(vocabulary, 5, 'mixed', 'all').map(question => question.example!.id).sort();
     expect(examples).toEqual(originals);
@@ -195,7 +199,7 @@ it('does not infer Perfekt pairings from two unpaired lists', () => {
 it('retains three modules and personal words through a legacy import and isolated reset', async () => {
   const db = new TrainerDatabase('module-backup-test');
   try {
-    const personal = { id: 'personal-00c46f45-6195-4972-8d7b-f9859bedfe89', de: 'der Termin', uk: 'зустріч' };
+    const personal = { id: 'personal-00c46f45-6195-4972-8d7b-f9859bedfe89', de: 'der Termin', uk: 'зустріч', example: { de: 'Der Termin ist morgen.', uk: 'Зустріч завтра.' } };
     await db.personal.put(personal);
     const card = await db.rateCard(personal.id, 'de-uk', 'hard', 42);
     const irregular = await db.record(sinken.id, 'perfect', true, 42);
@@ -207,6 +211,8 @@ it('retains three modules and personal words through a legacy import and isolate
     expect(await db.personal.get(personal.id)).toEqual(personal);
     const backup = makeBackup([legacy, irregular], 'B1', { constructionScope: 'priority', cards: [card], personal: [personal] });
     expect(validateBackup(backup)).toMatchObject({ cards: [card], personal: [personal] });
+    expect(validateBackup({ ...backup, personal: [{ id: personal.id, de: personal.de, uk: personal.uk }] }).personal[0].example).toBeUndefined();
+    expect(() => validateBackup({ ...backup, personal: [{ ...personal, example: { uk: 'Без німецького речення' } }] })).toThrow();
     await db.reset('constructions');
     expect((await db.load()).progress).toEqual([irregular]);
     expect(await db.cardReviews.get([personal.id, 'de-uk'])).toEqual(card);

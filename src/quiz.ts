@@ -1,4 +1,4 @@
-import { construction, formAnswers, learningTranslations, perfectAnswers, vocabulary, type Entry, type Example } from './vocabulary';
+import { construction, formAnswers, learningTranslations, perfectAnswers, rotatingExample, vocabulary, type Entry, type Example } from './vocabulary';
 import type { Exercise, Progress } from './review';
 
 export const levels = ['Значення', 'Präsens', 'Präteritum', 'Perfekt', 'Реальні речення', 'Автоматизм'];
@@ -44,10 +44,10 @@ for (const entry of vocabulary) {
 }
 
 function question(entry: Entry, type: Exercise, random: () => number, pool: Entry[], attempts: number): Question | undefined {
-  const base = { entry, type };
+  const example = rotatingExample(entry.examples, attempts);
+  const base = { entry, type, example };
   const translations = learningTranslations(entry);
   const translation = translations[attempts % translations.length];
-  const example = entry.examples.length ? entry.examples[attempts % entry.examples.length] : undefined;
   if (type === 'de-uk') {
     const answers = [translation, ...translations.filter(item => item !== translation)];
     const correct = new Set(answers.map(normalize));
@@ -63,7 +63,7 @@ function question(entry: Entry, type: Exercise, random: () => number, pool: Entr
       if (distractors.length === 3) break;
     }
     const options = shuffle([translation, ...distractors], random);
-    return { ...base, prompt: construction(entry), answers, options, example };
+    return { ...base, prompt: construction(entry), answers, options };
   }
   if (type === 'uk-de') {
     const matches = reverse.get(normalize(translation))!;
@@ -71,14 +71,18 @@ function question(entry: Entry, type: Exercise, random: () => number, pool: Entr
     const distractors = shuffle(pool.filter(item => !matches.has(item.id)), random)
       .map(construction).filter(word => !answers.includes(word));
     const options = shuffle([...answers, ...[...new Set(distractors)].slice(0, Math.max(0, 4 - answers.length))], random);
-    return { ...base, prompt: translation, answers, options, example };
+    return { ...base, prompt: translation, answers, options };
   }
   if (type === 'sentence') return example && { ...base, prompt: example.uk, answers: [example.de], example };
   if (type === 'completion') {
-    if (!example) return;
-    const match = /^(.*\s)([^\s]+?)([.!?])?$/u.exec(example.de);
-    if (!match || !formAnswers(entry, 'partizipII').includes(match[2])) return;
-    return { ...base, prompt: `${match[1]}___${match[3] ?? ''}`, answers: [match[2]], example };
+    const forms = new Set(formAnswers(entry, 'partizipII'));
+    const matches = entry.examples.flatMap(candidate => {
+      const match = /^(.*\s)([^\s]+?)([.!?])?$/u.exec(candidate.de);
+      return match && forms.has(match[2]) ? [{ candidate, match }] : [];
+    });
+    if (!matches.length) return;
+    const { candidate, match } = matches[attempts % matches.length];
+    return { ...base, prompt: `${match[1]}___${match[3] ?? ''}`, answers: [match[2]], example: candidate };
   }
   if (type === 'reflexive') {
     if (entry.reflexive !== 'required') return;
@@ -87,13 +91,13 @@ function question(entry: Entry, type: Exercise, random: () => number, pool: Entr
   if (type === 'perfect') {
     const answers = perfectAnswers(entry);
     if (!answers.length) return;
-    return { ...base, prompt: entry.de, answers, example };
+    return { ...base, prompt: entry.de, answers };
   }
   if (type === 'present' || type === 'preterite') {
     const form = type === 'present' ? 'praesens3sg' : 'praeteritum3sg';
     const answers = formAnswers(entry, form);
     if (!answers.length) return;
-    return { ...base, prompt: entry.de, answers, example };
+    return { ...base, prompt: entry.de, answers };
   }
 }
 
@@ -126,9 +130,16 @@ export function createSession(
   }
   const result: Question[] = [];
   if (level === 5) {
-    const examples = ordered.flatMap(entry => entry.examples.map(example => ({
-      entry, type: 'sentence' as const, prompt: example.uk, answers: [example.de], example,
-    })));
+    const rounds: Question[][] = [];
+    for (const entry of ordered) {
+      const row = history.get(`${entry.id}:sentence`);
+      const attempts = row ? row.correct + row.incorrect : 0;
+      for (let offset = 0; offset < entry.examples.length; offset++) {
+        const example = rotatingExample(entry.examples, attempts + offset)!;
+        (rounds[offset] ??= []).push({ entry, type: 'sentence', prompt: example.uk, answers: [example.de], example });
+      }
+    }
+    const examples = rounds.flat();
     return typeof length === 'number' ? examples.slice(0, length) : examples;
   }
   const activityCounts = new Map<Exercise, number>();
