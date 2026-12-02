@@ -1,8 +1,8 @@
 # Deutsch Trainer
 
-Deutsch Trainer is a Ukrainian-language learning app for German verbs and prepositions. All six levels are available from the start. The vocabulary, exercises, and statistics work locally once the application has been cached.
+Deutsch Trainer is a Ukrainian-language learning app for 189 German verbs. Its six activities have no unlock requirements. The vocabulary, exercises, and statistics work locally once the application has been cached.
 
-The [Vocabulary Audit](VOCABULARY_AUDIT.md) documents the constructions, sources, red markings, and decisions concerning ambiguous entries.
+[Vocabulary index](vocabulary/index.json) and [audit](vocabulary/vocabulary-audit.md) document the seven source sets and 23 existing examples. The app preserves dataset IDs. It uses corrected translations and variant forms, while the dictionary exposes source translations and page references. The raw transcription and audit stay out of the application bundle.
 
 ## Local Development
 
@@ -21,20 +21,28 @@ Open `/deutsch-trainer/` on the local Vite address. To test the service worker, 
 
 ## Exercises
 
-The **Priority** filter is enabled by default. Switching to **All** expands the vocabulary, exercises, and list of mistakes. A complete Level 1 session in one direction asks one question per construction; in both directions, it asks two. In a mixed session with one question per construction, the directions alternate. In other levels, question availability depends on the structure of each construction. For full-sentence translation exercises, learners assess their own answers after viewing a reference answer.
+The shared filter selects all entries, a CEFR level (A1–C2), or unclassified entries. It applies to the dictionary, practice, and mistake review.
+
+1. **Meaning** supports German to Ukrainian, Ukrainian to German, and mixed practice. A complete session asks one question per selected word, or two with both directions. Each attempt advances the translation for that direction when alternatives exist. Reverse questions accept all matching options recorded in the dataset, including known equivalents from a different CEFR level.
+2. **Präsens** and 3. **Präteritum** ask for the third-person singular form.
+4. **Perfekt** asks for the auxiliary infinitive plus Partizip II. Accepted pairs keep the auxiliary and participle from the same recorded variant.
+5. **Sentences** uses the 23 source examples and gives learners a reference and self-assessment. This activity is unavailable for scopes with no examples.
+6. **Automatic practice** mixes applicable translation, verb-form, reflexive, completion, and sentence exercises.
+
+The new dataset has no structured preposition or case exercises. The three verb-form activities use its conjugation fields.
 
 ## Progress and Review
 
-Each IndexedDB record is identified by a pair: **construction ID + exercise type**. Dexie updates the counters, current streak of correct answers, last attempt, next review date, and priority in a single transaction.
+Each IndexedDB record is identified by a pair: **vocabulary ID + exercise type**. Dexie updates the counters, current streak of correct answers, last attempt, next review date, and priority in a single transaction.
 
 - An incorrect answer resets the streak, adds 2 to the priority, and schedules a review in 10 minutes.
 - A correct answer increases the streak by 1 and decreases the priority by 1, to a minimum of 0. Review intervals are 1, 2, 4, 8, 16, and 32 days, followed by 60 days.
-- For short sessions and Level 6, a construction's weight is 1 plus three times its total priority, plus 1 for each record whose review is due. Selection is weighted without replacement. Given a fixed time and random number generator, the result is reproducible.
-- **My Mistakes** displays constructions that have a record with at least one incorrect answer and a nonzero priority. Review sessions favor the corresponding exercise type.
+- For short sessions and Level 6, an entry's weight is 1 plus three times its total priority, plus 1 for each record whose review is due. Selection is weighted without replacement. Given a fixed time and random number generator, the result is reproducible.
+- **My Mistakes** displays entries that have a record with at least one incorrect answer and a nonzero priority. Review sessions favor the corresponding exercise type.
 
 In Settings, **Export Progress** downloads a JSON file containing results and the vocabulary selection. Import validates the version, records, and IDs, then replaces the data in a single transaction after confirmation. Reset deletes the results after confirmation. Exporting is useful for transferring data to another device or between application URLs.
 
-The old standalone HTML stores only aggregate counters and unresolved mistakes under keys based on numeric indices. Import accepts backups from the new PWA. Progress saved in the old HTML remains available there.
+IndexedDB schema v3 preserves the existing PWA records under their original IDs. Settings shows the earlier vocabulary history separately, and exports include it. Version 1 PWA backups remain importable. The old Priority selection becomes All because the new dataset has no priority field. The standalone HTML keeps its results in its own local storage.
 
 ## GitHub Pages
 

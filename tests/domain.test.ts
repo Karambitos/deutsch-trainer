@@ -1,146 +1,158 @@
 import 'fake-indexeddb/auto';
 import Dexie from 'dexie';
 import { describe, expect, it } from 'vitest';
-import { construction, scoped, vocabulary } from '../src/vocabulary';
-import { createSession, normalize } from '../src/quiz';
+import index from '../vocabulary/index.json';
+import { formAnswers, learningTranslations, perfectAnswers, scoped, scopes, vocabulary } from '../src/vocabulary';
+import { acceptsAnswer, createSession } from '../src/quiz';
 import { DAY, schedule } from '../src/review';
 import { makeBackup, TrainerDatabase, validateBackup } from '../src/database';
 
-const priority = scoped('priority');
-const all = scoped('all');
+const byId = (id: string) => vocabulary.find(entry => entry.id === id)!;
 const rng = () => 0.4;
+const legacyId = 'bitten-um-A';
+const sinken = byId('verb-sinken');
 
-describe('vocabulary audit', () => {
-  it('contains all unique constructions with valid data and provenance', () => {
-    expect(new Set(all.map(entry => entry.id)).size).toBe(all.length);
-    expect(new Set(all.map(entry => entry.translationUk)).size).toBe(all.length);
-    expect(new Set(all.map(construction)).size).toBe(all.length);
-    expect(new Set(all.flatMap(entry => entry.sourcePages))).toEqual(new Set([1, 2, 3, 4]));
-    expect(all).toHaveLength(114);
-    expect(priority).toHaveLength(31);
-    expect(all.filter(entry => entry.reflexiveCase === 'Dativ')).toHaveLength(8);
-    for (const entry of vocabulary) {
-      expect(entry.translationUk).toBeTruthy();
-      expect(entry.exampleDe).not.toContain('~');
-      expect(entry.exampleUk).toBeTruthy();
-      expect(['Akkusativ', 'Dativ', null]).toContain(entry.grammaticalCase);
-      expect(['Akkusativ', 'Dativ', null]).toContain(entry.reflexiveCase);
-      expect(Boolean(entry.preposition)).toBe(Boolean(entry.grammaticalCase));
-      expect(entry.gap.split('~')).toHaveLength(entry.preposition ? 2 : 1);
+describe('published vocabulary', () => {
+  it('keeps every ID, level, and the 23 source examples', () => {
+    expect(vocabulary).toHaveLength(189);
+    expect(new Set(vocabulary.map(entry => entry.id)).size).toBe(189);
+    expect(scopes.slice(1).map(scope => scoped(scope).length)).toEqual(index.files.map(file => file.entryCount));
+    expect(vocabulary.flatMap(entry => entry.examples)).toHaveLength(23);
+    expect(vocabulary.filter(entry => entry.needsReview)).toHaveLength(2);
+    expect(vocabulary.every(entry => entry.translations.primary && entry.source.pages.length)).toBe(true);
+    expect(vocabulary.some(entry => entry.examples.length === 0)).toBe(true);
+  });
+
+  it('keeps source translations for traceability and excludes known errors from answers', () => {
+    const rinnen = byId('verb-rinnen');
+    expect(learningTranslations(sinken)).toEqual(['опускатися', 'тонути']);
+    expect(learningTranslations(rinnen)).toEqual(['струменіти', 'текти', 'точитися']);
+    expect(sinken.translations.source).toContain('опускати');
+    expect(rinnen.translations.source).toContain('струминитися');
+    expect(learningTranslations(byId('verb-nennen'))).toEqual(['називати']);
+    for (const id of ['verb-sinken', 'verb-rinnen', 'verb-nennen']) {
+      const entry = byId(id);
+      const [question] = createSession([entry], 1, 'de-uk', 'all');
+      for (const correction of entry.corrections) expect(acceptsAnswer(question, correction.sourceValue)).toBe(false);
     }
   });
 
-  it('resolves cross-page duplicates and red markings', () => {
-    expect(all).toEqual(vocabulary);
-    expect(priority).toEqual(all.filter(entry => entry.priority));
-    expect(priority.find(entry => entry.id === 'sich-beschäftigen-mit-D')?.sourcePages).toEqual([1, 4]);
-    expect(priority.some(entry => entry.id === 'glauben-an-A')).toBe(false);
-    expect(priority.some(entry => entry.id === 'sich-ärgern-über-A')).toBe(true);
+  it('accepts corrected and variant forms without cross-pairing auxiliaries', () => {
+    expect(formAnswers(byId('verb-backen'), 'praeteritum3sg')).toEqual(['backte', 'buk']);
+    const [question] = createSession([byId('verb-erschrecken')], 4, 'mixed', 'all');
+    expect(question.answers).toEqual(['sein erschrocken', 'haben erschreckt']);
+    expect(acceptsAnswer(question, ' SEIN   erschrocken ')).toBe(true);
+    expect(acceptsAnswer(question, 'haben erschrocken')).toBe(false);
+    expect(perfectAnswers(byId('verb-fahren'))).toEqual(['haben gefahren', 'sein gefahren']);
   });
 });
 
 describe('quiz sessions', () => {
   it.each(['de-uk', 'uk-de', 'mixed'] as const)('covers all entries in %s', direction => {
-    const questions = createSession(all, 1, direction, 'all', [], 0, rng);
-    expect(questions).toHaveLength(all.length);
-    expect(new Set(questions.map(question => question.entry.id)).size).toBe(all.length);
+    const questions = createSession(vocabulary, 1, direction, 'all', [], 0, rng);
+    expect(questions).toHaveLength(189);
+    expect(new Set(questions.map(question => question.entry.id)).size).toBe(189);
     expect(new Set(questions.map(question => question.type)).size).toBe(direction === 'mixed' ? 2 : 1);
     for (const question of questions) {
-      const german = construction(question.entry);
-      expect(question.prompt).toBe(question.type === 'de-uk' ? german : question.entry.translationUk);
-      expect(question.answer).toBe(question.type === 'de-uk' ? question.entry.translationUk : german);
       expect(question.options).toHaveLength(4);
       expect(new Set(question.options).size).toBe(4);
-      expect(question.options?.filter(option => option === question.answer)).toHaveLength(1);
+      expect(question.options?.some(option => acceptsAnswer(question, option))).toBe(true);
     }
   });
 
-  it('pairs both directions exactly once for each selected entry', () => {
-    const questions = createSession(priority, 1, 'de-uk', 'both', [], 0, rng);
-    expect(questions).toHaveLength(priority.length * 2);
-    for (const direction of ['de-uk', 'uk-de']) {
-      const labels = new Set(priority.map(entry => direction === 'de-uk' ? entry.translationUk : construction(entry)));
-      for (const item of questions.filter(question => question.type === direction)) {
-        expect(item.options).toHaveLength(4);
-        expect(item.options?.every(option => labels.has(option))).toBe(true);
-      }
-    }
-    for (const entry of priority) {
-      expect(questions.filter(question => question.entry.id === entry.id).map(q => q.type).sort()).toEqual(['de-uk', 'uk-de']);
-    }
+  it('covers both directions exactly once per selected entry', () => {
+    const questions = createSession(vocabulary, 1, 'de-uk', 'both', [], 0, rng);
+    expect(questions).toHaveLength(378);
+    expect(new Set(questions.map(question => `${question.entry.id}:${question.type}`)).size).toBe(378);
   });
 
-  it.each([5, 10, 20] as const)('limits a short session to %d', length => {
-    expect(createSession(priority, 1, 'mixed', length, [], 0, rng)).toHaveLength(length);
+  it.each([5, 10, 20] as const)('respects short session length %d', length => {
+    expect(createSession(scoped('A1'), 1, 'mixed', length, [], 0, rng)).toHaveLength(length);
   });
 
-  it('skips ineligible questions and mixes all eight exercise types', () => {
-    for (const level of [2, 4]) {
-      const questions = createSession(all, level, 'mixed', 'all', [], 0, rng);
-      expect(questions).toHaveLength(all.filter(entry => entry.preposition).length);
-      for (const question of questions) {
-        expect(question.prompt).toContain('___');
-        expect(question.answer).toBe(question.entry.preposition);
-        if (level === 2) expect(new Set(question.options).size).toBe(4);
-      }
-    }
-    const cases = createSession(all, 3, 'mixed', 'all', [], 0, rng);
-    expect(cases).toHaveLength(all.length);
-    expect(cases.find(q => q.entry.id === 'sich-etwas-merken-d')?.answer).toBe('mir');
-    expect(createSession(priority, 5, 'mixed', 'all').every(q => !q.options && q.answer === q.entry.exampleDe)).toBe(true);
-    const mixed = createSession(all, 6, 'mixed', 'all', [], 0, rng);
+  it('accepts every matching German answer even if it is in another level', () => {
+    const entry = byId('verb-fliessen');
+    const [question] = createSession([entry], 1, 'uk-de', 'all', [], 0, rng);
+    expect(question.prompt).toBe('текти');
+    expect(question.options).toEqual(expect.arrayContaining(['fließen', 'rinnen']));
+    expect(acceptsAnswer(question, 'rinnen')).toBe(true);
+    expect(acceptsAnswer(question, 'fließen')).toBe(true);
+  });
+
+  it('rotates a translation by attempts and keeps the vocabulary ID and exercise', () => {
+    const [first] = createSession([sinken], 1, 'uk-de', 'all', [], 0, rng);
+    const attempt = schedule(first.entry.id, first.type, false, 0);
+    const [second] = createSession([sinken], 1, 'uk-de', 'all', [attempt], 0, rng);
+    expect([first.prompt, second.prompt]).toEqual(['опускатися', 'тонути']);
+    expect(second.entry.id).toBe(first.entry.id);
+    expect(second.type).toBe(first.type);
+    const [germanFirst] = createSession([sinken], 1, 'de-uk', 'all', [attempt], 0, rng);
+    expect(germanFirst.answers).toEqual(['опускатися', 'тонути']);
+  });
+
+  it('builds forms without examples and uses all 23 originals in a full sentence session', () => {
+    expect(createSession(scoped('C1'), 5, 'mixed', 'all')).toEqual([]);
+    const originals = vocabulary.flatMap(entry => entry.examples.map(example => example.id)).sort();
+    const examples = createSession(vocabulary, 5, 'mixed', 'all').map(question => question.example!.id).sort();
+    expect(examples).toEqual(originals);
+    for (const level of [2, 3, 4]) expect(createSession(vocabulary, level, 'mixed', 'all')).toHaveLength(189);
+    const mixed = createSession(vocabulary, 6, 'mixed', 'all', [], 0, rng);
     expect(new Set(mixed.map(question => question.type)).size).toBe(8);
-    expect(new Set(mixed.map(question => question.entry.id)).size).toBe(all.length);
-    expect(normalize('  ÜBER ')).toBe('über');
+    expect(new Set(mixed.map(question => question.entry.id)).size).toBe(189);
   });
 
-  it('reviews the failed exercise only within the selected scope', () => {
-    const marked = schedule(priority[0].id, 'case', false, 0);
-    const unmarked = schedule(all.find(entry => !entry.priority)!.id, 'de-uk', false, 0);
-    const questions = createSession(priority, 6, 'mixed', 'all', [marked, unmarked], 0, rng, true);
-    expect(questions).toHaveLength(1);
-    expect(questions[0].entry.id).toBe(marked.id);
-    expect(questions[0].type).toBe(marked.exercise);
+  it('offers the reflexive exercise even when its only eligible entry comes first', () => {
+    const [question] = createSession([byId('verb-sich-wenden')], 6, 'mixed', 'all', [], 0, rng);
+    expect(question).toMatchObject({ type: 'reflexive', answers: ['mich'] });
+  });
+
+  it('repeats the failed exercise on the same ID within the level', () => {
+    const missed = schedule(sinken.id, 'perfect', false, 0);
+    expect(createSession(scoped('B1'), 6, 'mixed', 'all', [missed], 0, rng, true))
+      .toEqual([expect.objectContaining({ entry: sinken, type: 'perfect' })]);
+    expect(createSession(scoped('A1'), 6, 'mixed', 'all', [missed], 0, rng, true)).toEqual([]);
   });
 });
 
 describe('progress persistence', () => {
-  const id = priority[0].id;
   it('uses ten minutes after errors and increasing day intervals after success', () => {
-    const wrong = schedule(id, 'de-uk', false, 0);
+    const wrong = schedule(sinken.id, 'uk-de', false, 0);
     expect(wrong).toMatchObject({ incorrect: 1, priority: 2, streak: 0, due: 600_000 });
-    const first = schedule(id, 'de-uk', true, wrong.due, wrong);
+    const first = schedule(sinken.id, 'uk-de', true, wrong.due, wrong);
     expect(first).toMatchObject({ incorrect: 1, correct: 1, priority: 1, streak: 1, due: wrong.due + DAY });
-    expect(schedule(id, 'de-uk', true, first.due, first)).toMatchObject({ priority: 0, streak: 2, due: first.due + 2 * DAY });
+    expect(schedule(sinken.id, 'uk-de', true, first.due, first)).toMatchObject({ priority: 0, streak: 2, due: first.due + 2 * DAY });
   });
 
-  it('validates backups and rejects duplicate records and invalid IDs', () => {
-    const progress = [schedule(id, 'de-uk', true, 0)];
-    expect(validateBackup(makeBackup(progress, 'all'))).toEqual({ scope: 'all', progress });
-    expect(() => validateBackup(makeBackup([...progress, ...progress], 'all'))).toThrow();
-    expect(() => validateBackup(makeBackup([{ ...progress[0], id: 'unknown' }], 'all'))).toThrow();
-    expect(() => validateBackup(makeBackup([{ ...progress[0], priority: -1 }], 'all'))).toThrow();
-    expect(() => validateBackup(makeBackup([null as never], 'all'))).toThrow();
+  it('validates current and old backup formats', () => {
+    const old = schedule(legacyId, 'prep-choice', true, 0);
+    const fresh = schedule(sinken.id, 'perfect', false, 0);
+    expect(validateBackup({ format: 'deutsch-trainer', version: 1, scope: 'priority', progress: [old] }))
+      .toEqual({ scope: 'all', progress: [old] });
+    expect(validateBackup(makeBackup([old, fresh], 'B2'))).toEqual({ scope: 'B2', progress: [old, fresh] });
+    expect(() => validateBackup(makeBackup([old, old], 'all'))).toThrow();
+    expect(() => validateBackup(makeBackup([{ ...fresh, id: 'verb-missing' }], 'all'))).toThrow();
+    expect(() => validateBackup(makeBackup([{ ...fresh, exercise: 'case' }], 'all'))).toThrow();
   });
 
-  it('preserves old records through an upgrade and records concurrent attempts', async () => {
-    const old = new Dexie('migration-test');
-    old.version(1).stores({ progress: '[id+exercise],id,due', settings: 'key' });
-    const first = schedule(id, 'de-uk', false, 1);
-    await old.table('progress').put(first);
-    await old.table('settings').put({ key: 'scope', value: 'all' });
+  it.each([1, 2])('keeps historical exercises through schema migration from %d', async version => {
+    const name = `migration-test-${version}`;
+    const old = new Dexie(name);
+    old.version(version).stores({ progress: version === 1 ? '[id+exercise],id,due' : '[id+exercise],id,due,priority', settings: 'key' });
+    const row = schedule(legacyId, 'uk-de', false, 1);
+    await old.table('progress').put(row);
+    await old.table('settings').put({ key: 'scope', value: 'priority' });
     old.close();
-    const db = new TrainerDatabase('migration-test');
-    expect(await db.load()).toEqual({ progress: [first], scope: 'all' });
-    await Promise.all([db.record(id, 'de-uk', true, 2), db.record(id, 'de-uk', true, 3)]);
-    expect(await db.progress.get([id, 'de-uk'])).toMatchObject({ incorrect: 1, correct: 2 });
+    const db = new TrainerDatabase(name);
+    expect(await db.load()).toEqual({ progress: [row], scope: 'all' });
+    await Promise.all([db.record(sinken.id, 'perfect', true, 2), db.record(sinken.id, 'perfect', true, 3)]);
+    expect(await db.progress.get([sinken.id, 'perfect'])).toMatchObject({ correct: 2 });
     db.close();
-    const reopened = new TrainerDatabase('migration-test');
-    expect((await reopened.load()).progress).toHaveLength(1);
+    const reopened = new TrainerDatabase(name);
+    const persisted = await reopened.load();
+    expect(persisted.progress).toHaveLength(2);
     await expect(reopened.importBackup({})).rejects.toThrow();
-    expect((await reopened.load()).progress).toHaveLength(1);
-    await reopened.importBackup(makeBackup([], 'priority'));
-    expect(await reopened.load()).toEqual({ scope: 'priority', progress: [] });
+    expect(await reopened.load()).toEqual(persisted);
+    expect(await reopened.importBackup(makeBackup(persisted.progress, 'B2'))).toEqual({ scope: 'B2', progress: persisted.progress });
     await reopened.delete();
   });
 });

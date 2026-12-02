@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { Alert, Button, LinearProgress, Paper, Stack, TextField, Typography } from '@mui/material';
-import { construction } from './vocabulary';
-import { normalize, type Question } from './quiz';
+import VerbForms from './VerbForms';
+import { acceptsAnswer, type Question } from './quiz';
 
 interface Props {
   question: Question;
@@ -18,14 +18,16 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
   const [saving, setSaving] = useState(false);
   const done = correct !== undefined;
   const self = question.type === 'sentence';
-  const caseLabel = question.type === 'case' && ['Akkusativ', 'Dativ'].includes(question.answer);
-  const translation = question.type === 'de-uk' || question.type === 'uk-de';
-  const hint = self ? 'Напиши переклад німецькою та звір його зі зразком.'
-    : translation ? 'Обери відповідну конструкцію або переклад.'
-    : caseLabel ? 'Обери відмінок додатка після прийменника.'
-    : question.type === 'reflexive' || (question.type === 'case' && !question.entry.preposition)
-      ? 'Встав зворотний займенник.'
-      : 'Заповни пропуск.';
+  const hints: Partial<Record<Question['type'], string>> = {
+    sentence: 'Напиши переклад німецькою та звір його зі зразком.',
+    'de-uk': 'Обери відповідний переклад.',
+    'uk-de': question.answers.length > 1 ? 'Обери будь-який із відповідних німецьких варіантів.' : 'Обери відповідне німецьке дієслово.',
+    present: 'Напиши форму Präsens для er/sie/es. Для відокремлюваних дієслів пиши префікс окремо.',
+    preterite: 'Напиши форму Präteritum для er/sie/es. Для відокремлюваних дієслів пиши префікс окремо.',
+    perfect: 'Напиши haben або sein, а потім Partizip II.',
+    reflexive: 'Впиши зворотний займенник.',
+  };
+  const hint = hints[question.type] ?? 'Заповни пропуск.';
 
   async function record(ok: boolean) {
     if (done || saving) return;
@@ -42,7 +44,7 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
     event.preventDefault();
     if (!value.trim() || done || assessment) return;
     if (self) setAssessment(true);
-    else void record(normalize(value) === normalize(question.answer));
+    else void record(acceptsAnswer(question, value));
   }
 
   return (
@@ -58,13 +60,12 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
           <Typography component="h2" variant="h5" lang={self || question.type === 'uk-de' ? 'uk' : 'de'}>
             {question.prompt}
           </Typography>
-          {question.hint && <Typography color="text.secondary">{question.hint}</Typography>}
           {question.options ? question.options.map(option => (
             <Button key={option} lang={question.type === 'de-uk' ? 'uk' : 'de'} variant="outlined"
-              color={done && option === question.answer ? 'success' : done && option === value ? 'error' : 'primary'}
-              disabled={saving || (done && option !== value && option !== question.answer)}
+              color={done && acceptsAnswer(question, option) ? 'success' : done && option === value ? 'error' : 'primary'}
+              disabled={saving || (done && option !== value && !acceptsAnswer(question, option))}
               aria-disabled={done || undefined} sx={{ justifyContent: 'flex-start', textAlign: 'left' }}
-              onClick={() => { if (!done) { setValue(option); void record(option === question.answer); } }}>{option}</Button>
+              onClick={() => { if (!done) { setValue(option); void record(acceptsAnswer(question, option)); } }}>{option}</Button>
           )) : (
             <Stack component="form" spacing={2} onSubmit={submit}>
               <TextField label={self ? 'Твій переклад' : 'Твоя відповідь'} value={value}
@@ -76,7 +77,7 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
             </Stack>
           )}
           {assessment && <Alert severity="info">
-            <Typography lang="de">{question.answer}</Typography>
+            <Typography lang="de">{question.answers[0]}</Typography>
             Порівняй зміст, порядок слів і граматику. Можливі інші правильні формулювання.
           </Alert>}
           {assessment && !done && <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap">
@@ -85,10 +86,11 @@ export default function Quiz({ question, index, count, title, save, next }: Prop
           </Stack>}
           {done && <Alert severity={correct ? 'success' : 'warning'} role="status">
             {self ? (correct ? 'Зараховано за самооцінкою.' : 'Позначено для повторення.')
-              : correct ? 'Правильно!' : `Правильна відповідь: ${question.answer}`}
+              : correct ? 'Правильно!' : `Відповідь: ${question.answers.join(' / ')}`}
             {!correct && question.rule && <Typography>{question.rule}</Typography>}
-            {!self && <Typography lang="de">{question.entry.exampleDe}</Typography>}
-            {translation && <Typography lang="de">{construction(question.entry)}</Typography>}
+            {!self && question.answers.length > 1 && correct && <Typography>{question.answers.join(' / ')}</Typography>}
+            {!self && question.example && <Typography lang="de">{question.example.de}</Typography>}
+            <VerbForms entry={question.entry} />
           </Alert>}
           {done && <Button variant="contained" onClick={next}>{index + 1 === count ? 'Підсумок' : 'Далі'}</Button>}
         </Stack>

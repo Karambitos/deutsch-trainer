@@ -18,7 +18,6 @@ const theme = createTheme({
   shape: { borderRadius: 14 },
   components: {
     MuiButton: { styleOverrides: { root: { minHeight: 46 } } },
-    MuiToggleButton: { styleOverrides: { root: { minHeight: 44 } } },
   },
 });
 

@@ -15,4 +15,12 @@ for (const file of ['index.html', 'manifest.webmanifest', 'icons/apple-touch-ico
   await readFile('dist/' + file);
   assert.ok(worker.includes(JSON.stringify(file)), `Missing precache asset: ${file}`);
 }
+const bundles = await Promise.all(assets.filter(file => file.endsWith('.js')).map(file => readFile('dist/assets/' + file, 'utf8')));
+const runtime = bundles.join(' ');
+for (const term of ['verb-sinken', 'verb-rinnen', 'verb-spielen-example-02']) {
+  assert.ok(runtime.includes(term), `Missing bundled vocabulary: ${term}`);
+}
+for (const term of ['vocabulary.raw.json', 'vocabulary-audit.md', 'originalText']) {
+  assert.ok(!runtime.includes(term), `Unexpected source payload: ${term}`);
+}
 console.log('PWA manifest and precache verified.');
