@@ -1,0 +1,1017 @@
+{
+  "verb-beginnen": [
+    {
+      "id": "verb-beginnen-authored-praesens",
+      "de": "Der Kurs beginnt um neun.",
+      "uk": "Курс починається о дев'ятій.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-beginnen-authored-praeteritum",
+      "de": "Die Sitzung begann pünktlich.",
+      "uk": "Засідання почалося вчасно.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-beginnen-authored-perfekt",
+      "de": "Der Film hat schon begonnen.",
+      "uk": "Фільм уже почався.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-bleiben": [
+    {
+      "id": "verb-bleiben-authored-praesens",
+      "de": "Ich bleibe heute zu Hause.",
+      "uk": "Я сьогодні залишаюся вдома.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bleiben-authored-praeteritum",
+      "de": "Er blieb im Büro.",
+      "uk": "Він залишився в офісі.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bleiben-authored-perfekt",
+      "de": "Wir sind länger geblieben.",
+      "uk": "Ми залишилися довше.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-bringen": [
+    {
+      "id": "verb-bringen-authored-praesens",
+      "de": "Ich bringe dir Kaffee.",
+      "uk": "Я принесу тобі каву.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bringen-authored-praeteritum",
+      "de": "Sie brachte die Kinder zur Schule.",
+      "uk": "Вона відвела дітей до школи.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-bringen-authored-perfekt",
+      "de": "Der Bote hat das Paket gebracht.",
+      "uk": "Кур'єр приніс посилку.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-denken": [
+    {
+      "id": "verb-denken-authored-praesens",
+      "de": "Ich denke an dich.",
+      "uk": "Я думаю про тебе.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-denken-authored-praeteritum",
+      "de": "Er dachte an seine Familie.",
+      "uk": "Він думав про свою родину.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-denken-authored-perfekt",
+      "de": "Ich habe daran gedacht.",
+      "uk": "Я про це подумав.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-essen": [
+    {
+      "id": "verb-essen-authored-praesens",
+      "de": "Wir essen zusammen.",
+      "uk": "Ми їмо разом.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-essen-authored-praeteritum",
+      "de": "Er aß eine Suppe.",
+      "uk": "Він їв суп.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-essen-authored-perfekt",
+      "de": "Ich habe schon gegessen.",
+      "uk": "Я вже поїв.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fahren": [
+    {
+      "id": "verb-fahren-authored-praesens",
+      "de": "Ich fahre mit dem Bus.",
+      "uk": "Я їду автобусом.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fahren-authored-praeteritum",
+      "de": "Sie fuhr nach Köln.",
+      "uk": "Вона поїхала до Кельна.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fahren-authored-perfekt",
+      "de": "Wir sind nach Hause gefahren.",
+      "uk": "Ми поїхали додому.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fangen": [
+    {
+      "id": "verb-fangen-authored-praesens",
+      "de": "Der Hund fängt den Ball.",
+      "uk": "Собака ловить м'яч.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fangen-authored-praeteritum",
+      "de": "Er fing einen Fisch.",
+      "uk": "Він спіймав рибу.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fangen-authored-perfekt",
+      "de": "Sie hat den Ball gefangen.",
+      "uk": "Вона спіймала м'яч.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-finden": [
+    {
+      "id": "verb-finden-authored-praesens",
+      "de": "Ich finde meinen Schlüssel nicht.",
+      "uk": "Я не знаходжу свого ключа.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-finden-authored-praeteritum",
+      "de": "Er fand eine Wohnung.",
+      "uk": "Він знайшов квартиру.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-finden-authored-perfekt",
+      "de": "Wir haben einen Parkplatz gefunden.",
+      "uk": "Ми знайшли місце для паркування.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-fliegen": [
+    {
+      "id": "verb-fliegen-authored-praesens",
+      "de": "Wir fliegen nach Berlin.",
+      "uk": "Ми летимо до Берліна.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fliegen-authored-praeteritum",
+      "de": "Der Vogel flog über das Dach.",
+      "uk": "Птах пролетів над дахом.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-fliegen-authored-perfekt",
+      "de": "Sie ist nach Spanien geflogen.",
+      "uk": "Вона полетіла до Іспанії.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-geben": [
+    {
+      "id": "verb-geben-authored-praesens",
+      "de": "Ich gebe dir meine Nummer.",
+      "uk": "Я даю тобі свій номер.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-geben-authored-praeteritum",
+      "de": "Er gab mir einen Tipp.",
+      "uk": "Він дав мені пораду.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-geben-authored-perfekt",
+      "de": "Sie hat mir das Geld gegeben.",
+      "uk": "Вона дала мені гроші.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-gehen": [
+    {
+      "id": "verb-gehen-authored-praesens",
+      "de": "Ich gehe zum Arzt.",
+      "uk": "Я йду до лікаря.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gehen-authored-praeteritum",
+      "de": "Er ging zu Fuß.",
+      "uk": "Він пішов пішки.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-gehen-authored-perfekt",
+      "de": "Wir sind einkaufen gegangen.",
+      "uk": "Ми пішли за покупками.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-haben": [
+    {
+      "id": "verb-haben-authored-praesens",
+      "de": "Ich habe einen Termin.",
+      "uk": "У мене є запис на прийом.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-haben-authored-praeteritum",
+      "de": "Sie hatte keine Zeit.",
+      "uk": "Вона не мала часу.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-haben-authored-perfekt",
+      "de": "Wir haben Glück gehabt.",
+      "uk": "Нам пощастило.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-heissen": [
+    {
+      "id": "verb-heissen-authored-praesens",
+      "de": "Wie heißt diese Straße?",
+      "uk": "Як називається ця вулиця?",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-heissen-authored-praeteritum",
+      "de": "Das Hotel hieß Adler.",
+      "uk": "Готель називався «Адлер».",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-heissen-authored-perfekt",
+      "de": "Wie hat der Film geheißen?",
+      "uk": "Як називався фільм?",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-helfen": [
+    {
+      "id": "verb-helfen-authored-praesens",
+      "de": "Ich helfe meinem Nachbarn.",
+      "uk": "Я допомагаю своєму сусідові.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-helfen-authored-praeteritum",
+      "de": "Sie half mir beim Umzug.",
+      "uk": "Вона допомогла мені з переїздом.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-helfen-authored-perfekt",
+      "de": "Du hast mir sehr geholfen.",
+      "uk": "Ти мені дуже допоміг.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-kennen": [
+    {
+      "id": "verb-kennen-authored-praesens",
+      "de": "Ich kenne diesen Arzt.",
+      "uk": "Я знаю цього лікаря.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kennen-authored-praeteritum",
+      "de": "Er kannte den Weg.",
+      "uk": "Він знав дорогу.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kennen-authored-perfekt",
+      "de": "Ich habe sie schon damals gekannt.",
+      "uk": "Я знав її ще тоді.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-kommen": [
+    {
+      "id": "verb-kommen-authored-praesens",
+      "de": "Wann kommst du nach Hause?",
+      "uk": "Коли ти прийдеш додому?",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kommen-authored-praeteritum",
+      "de": "Der Bus kam zu spät.",
+      "uk": "Автобус прибув запізно.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-kommen-authored-perfekt",
+      "de": "Sie ist gestern gekommen.",
+      "uk": "Вона прийшла вчора.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-koennen": [
+    {
+      "id": "verb-koennen-authored-praesens",
+      "de": "Ich kann dir helfen.",
+      "uk": "Я можу тобі допомогти.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-koennen-authored-praeteritum",
+      "de": "Er konnte nicht schlafen.",
+      "uk": "Він не міг спати.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-koennen-authored-perfekt",
+      "de": "Ich habe nicht kommen können.",
+      "uk": "Я не зміг прийти.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-lesen": [
+    {
+      "id": "verb-lesen-authored-praesens",
+      "de": "Ich lese die Nachricht.",
+      "uk": "Я читаю повідомлення.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-lesen-authored-praeteritum",
+      "de": "Sie las ein Buch.",
+      "uk": "Вона читала книжку.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-lesen-authored-perfekt",
+      "de": "Ich habe deine E-Mail gelesen.",
+      "uk": "Я прочитав твій електронний лист.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-moegen": [
+    {
+      "id": "verb-moegen-authored-praesens",
+      "de": "Ich mag diesen Kaffee.",
+      "uk": "Мені подобається ця кава.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-moegen-authored-praeteritum",
+      "de": "Er mochte die Stadt.",
+      "uk": "Йому подобалося місто.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-moegen-authored-perfekt",
+      "de": "Ich habe ihn immer gemocht.",
+      "uk": "Він мені завжди подобався.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-muessen": [
+    {
+      "id": "verb-muessen-authored-praesens",
+      "de": "Ich muss morgen arbeiten.",
+      "uk": "Я мушу завтра працювати.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-muessen-authored-praeteritum",
+      "de": "Sie musste zum Arzt.",
+      "uk": "Вона мусила піти до лікаря.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-muessen-authored-perfekt",
+      "de": "Wir haben lange warten müssen.",
+      "uk": "Ми мусили довго чекати.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-nehmen": [
+    {
+      "id": "verb-nehmen-authored-praesens",
+      "de": "Ich nehme jeden Morgen den Bus.",
+      "uk": "Я щоранку їжджу автобусом.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-nehmen-authored-praeteritum",
+      "de": "Er nahm den Schlüssel vom Tisch.",
+      "uk": "Він узяв ключ зі столу.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-nehmen-authored-perfekt",
+      "de": "Hast du deine Medikamente genommen?",
+      "uk": "Ти прийняв свої ліки?",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-rufen": [
+    {
+      "id": "verb-rufen-authored-praesens",
+      "de": "Ich rufe einen Arzt.",
+      "uk": "Я кличу лікаря.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-rufen-authored-praeteritum",
+      "de": "Sie rief um Hilfe.",
+      "uk": "Вона кликала на допомогу.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-rufen-authored-perfekt",
+      "de": "Er hat meinen Namen gerufen.",
+      "uk": "Він вигукнув моє ім'я.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schlafen": [
+    {
+      "id": "verb-schlafen-authored-praesens",
+      "de": "Das Kind schläft schon.",
+      "uk": "Дитина вже спить.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schlafen-authored-praeteritum",
+      "de": "Er schlief acht Stunden.",
+      "uk": "Він спав вісім годин.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schlafen-authored-perfekt",
+      "de": "Ich habe gut geschlafen.",
+      "uk": "Я добре спав.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schreiben": [
+    {
+      "id": "verb-schreiben-authored-praesens",
+      "de": "Ich schreibe meinem Vermieter.",
+      "uk": "Я пишу своєму орендодавцеві.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schreiben-authored-praeteritum",
+      "de": "Sie schrieb einen Brief.",
+      "uk": "Вона написала листа.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schreiben-authored-perfekt",
+      "de": "Ich habe dir geschrieben.",
+      "uk": "Я тобі написав.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-schwimmen": [
+    {
+      "id": "verb-schwimmen-authored-praesens",
+      "de": "Ich schwimme gern.",
+      "uk": "Я люблю плавати.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schwimmen-authored-praeteritum",
+      "de": "Er schwamm ans Ufer.",
+      "uk": "Він поплив до берега.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-schwimmen-authored-perfekt",
+      "de": "Wir sind ans andere Ufer geschwommen.",
+      "uk": "Ми перепливли на інший берег.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-sehen": [
+    {
+      "id": "verb-sehen-authored-praesens",
+      "de": "Ich sehe den Bus.",
+      "uk": "Я бачу автобус.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sehen-authored-praeteritum",
+      "de": "Sie sah einen Unfall.",
+      "uk": "Вона побачила аварію.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sehen-authored-perfekt",
+      "de": "Hast du den Film gesehen?",
+      "uk": "Ти бачив фільм?",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-sein": [
+    {
+      "id": "verb-sein-authored-praesens",
+      "de": "Ich bin zu Hause.",
+      "uk": "Я вдома.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sein-authored-praeteritum",
+      "de": "Er war krank.",
+      "uk": "Він був хворий.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sein-authored-perfekt",
+      "de": "Wir sind in Berlin gewesen.",
+      "uk": "Ми були в Берліні.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-singen": [
+    {
+      "id": "verb-singen-authored-praesens",
+      "de": "Sie singt im Chor.",
+      "uk": "Вона співає в хорі.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-singen-authored-praeteritum",
+      "de": "Er sang ein Lied.",
+      "uk": "Він заспівав пісню.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-singen-authored-perfekt",
+      "de": "Wir haben zusammen gesungen.",
+      "uk": "Ми співали разом.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-sprechen": [
+    {
+      "id": "verb-sprechen-authored-praesens",
+      "de": "Ich spreche mit meinem Kollegen.",
+      "uk": "Я розмовляю зі своїм колегою.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sprechen-authored-praeteritum",
+      "de": "Sie sprach mit dem Arzt.",
+      "uk": "Вона розмовляла з лікарем.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-sprechen-authored-perfekt",
+      "de": "Wir haben darüber gesprochen.",
+      "uk": "Ми про це поговорили.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-stehen": [
+    {
+      "id": "verb-stehen-authored-praesens",
+      "de": "Das Auto steht vor dem Haus.",
+      "uk": "Автомобіль стоїть перед будинком.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-stehen-authored-praeteritum",
+      "de": "Er stand an der Tür.",
+      "uk": "Він стояв біля дверей.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-stehen-authored-perfekt",
+      "de": "Ich habe lange in der Schlange gestanden.",
+      "uk": "Я довго стояв у черзі.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-treffen": [
+    {
+      "id": "verb-treffen-authored-praesens",
+      "de": "Ich treffe morgen meine Freunde.",
+      "uk": "Я завтра зустрінуся з друзями.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-treffen-authored-praeteritum",
+      "de": "Sie traf ihren Nachbarn.",
+      "uk": "Вона зустріла свого сусіда.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-treffen-authored-perfekt",
+      "de": "Wir haben uns gestern getroffen.",
+      "uk": "Ми зустрілися вчора.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-trinken": [
+    {
+      "id": "verb-trinken-authored-praesens",
+      "de": "Ich trinke viel Wasser.",
+      "uk": "Я п'ю багато води.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-trinken-authored-praeteritum",
+      "de": "Er trank einen Kaffee.",
+      "uk": "Він випив каву.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-trinken-authored-perfekt",
+      "de": "Sie hat Tee getrunken.",
+      "uk": "Вона випила чаю.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-tun": [
+    {
+      "id": "verb-tun-authored-praesens",
+      "de": "Was tust du dagegen?",
+      "uk": "Що ти робиш із цим?",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-tun-authored-praeteritum",
+      "de": "Er tat sein Bestes.",
+      "uk": "Він зробив усе можливе.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-tun-authored-perfekt",
+      "de": "Was hast du getan?",
+      "uk": "Що ти зробив?",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-wissen": [
+    {
+      "id": "verb-wissen-authored-praesens",
+      "de": "Ich weiß die Antwort.",
+      "uk": "Я знаю відповідь.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-wissen-authored-praeteritum",
+      "de": "Sie wusste nichts davon.",
+      "uk": "Вона нічого про це не знала.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-wissen-authored-perfekt",
+      "de": "Das habe ich nicht gewusst.",
+      "uk": "Я цього не знав.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ],
+  "verb-wollen": [
+    {
+      "id": "verb-wollen-authored-praesens",
+      "de": "Ich will Deutsch lernen.",
+      "uk": "Я хочу вивчати німецьку.",
+      "tense": "praesens",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-wollen-authored-praeteritum",
+      "de": "Er wollte früher gehen.",
+      "uk": "Він хотів піти раніше.",
+      "tense": "praeteritum",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    },
+    {
+      "id": "verb-wollen-authored-perfekt",
+      "de": "Ich habe dir helfen wollen.",
+      "uk": "Я хотів тобі допомогти.",
+      "tense": "perfekt",
+      "category": "everyday",
+      "origin": "generated",
+      "senseId": null
+    }
+  ]
+}
